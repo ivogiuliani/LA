@@ -120,26 +120,33 @@ def svg_area_weekly(weeks, vals, ymax, yticks, color):
     return "".join(parts)
 
 
-def svg_bars_weekly(weeks, vals, ymax, color):
+def svg_bars_weekly(weeks, vals, ymax, color, hilite=None):
+    """Barre settimanali. `hilite[i]` = True per le settimane del mese in
+    esame: piene, le altre in trasparenza. Ogni barra > 0 porta il suo
+    valore (rapporto nov 2026: con una sola etichetta sulla barra più alta
+    di 7 mesi, un 13 di luglio è stato letto come un giorno di novembre)."""
     W, H, pl, pr, pt, pb = 760, 130, 42, 10, 14, 24
     iw, ih = W - pl - pr, H - pt - pb
     n = len(vals)
+    hilite = hilite or [True] * n
     xb = lambda i: pl + iw * (i + 0.5) / n
     y = lambda v: pt + ih * (1 - v / ymax)
     bw = min(22, iw / n - 5)
     parts = [f'<svg viewBox="0 0 {W} {H}" width="{W}" '
              f'xmlns="http://www.w3.org/2000/svg">']
     parts.append(f'<text x="{pl-6}" y="{y(ymax)+4:.1f}" text-anchor="end" '
-                 f'font-size="10" fill="{C["mut"]}">{ymax}</text>')
-    top_i = max(range(n), key=lambda i: vals[i])
+                 f'font-size="10" fill="{C["mut"]}">{ymax:.0f}</text>')
     for i, v in enumerate(vals):
+        op = "1" if hilite[i] else "0.35"
         parts.append(f'<rect x="{xb(i)-bw/2:.1f}" y="{y(v):.1f}" '
                      f'width="{bw:.1f}" height="{max(0.5, y(0)-y(v)):.1f}" '
-                     f'rx="2" fill="{color}"/>')
-        if i in (top_i, n - 1) and v > 0:
-            parts.append(f'<text x="{xb(i):.1f}" y="{y(v)-5:.1f}" '
-                         f'text-anchor="middle" font-size="10" '
-                         f'font-weight="700" fill="{C["ink"]}">{v}</text>')
+                     f'rx="2" fill="{color}" fill-opacity="{op}"/>')
+        if v > 0:
+            parts.append(f'<text x="{xb(i):.1f}" y="{y(v)-4:.1f}" '
+                         f'text-anchor="middle" font-size="9" '
+                         f'font-weight="{700 if hilite[i] else 500}" '
+                         f'fill="{C["ink"] if hilite[i] else C["mut"]}">'
+                         f'{v}</text>')
     for i in range(0, n, 2):
         parts.append(f'<text x="{xb(i):.1f}" y="{H-6}" text-anchor="middle" '
                      f'font-size="9.5" fill="{C["mut"]}">{weeks[i]}</text>')
@@ -234,6 +241,11 @@ def main():
     weeks_lbl = [f"{m.day} {MESI[m.month][:3]}" for m in mondays]
     clicks_w = [round(wk[m][0]) for m in mondays]
     impr_w = [round(wk[m][1]) for m in mondays]
+    # settimane che cadono (anche in parte) nel mese in esame → evidenziate
+    week_in_month = [m + dt.timedelta(days=6) >= first_prev for m in mondays]
+    # ultimo giorno effettivamente presente nei dati GSC (lag 2-3 gg)
+    gsc_last_day = max((dt.date.fromisoformat(r["keys"][0]) for r in daily),
+                       default=last_prev)
 
     # mese chiuso vs precedente
     def month_tot(d0, d1):
@@ -323,11 +335,41 @@ def main():
     gsc_us_impr_share = round(
         gsc_us_row.get("impressions", 0) / gsc_impr_tot * 100)
 
-    # top pagine e query del mese
-    pages = gsc(s, {"startDate": str(first_prev), "endDate": str(last_prev),
-                    "dimensions": ["page"], "rowLimit": 12})
-    queries = gsc(s, {"startDate": str(first_prev), "endDate": str(last_prev),
-                      "dimensions": ["query"], "rowLimit": 10})
+    # sessioni da assistenti AI (canale GA4 "AI Assistant": ChatGPT, Gemini,
+    # Claude… riconosciuti dal referrer; app mobile e link copiati finiscono
+    # in Diretto) — dettaglio per sorgente, mese chiuso
+    ai_rows = ga4(s, {
+        "dateRanges": [{"startDate": str(first_prev),
+                        "endDate": str(last_prev)}],
+        "dimensions": [{"name": "sessionSource"}],
+        "metrics": [{"name": "sessions"}],
+        "dimensionFilter": {"filter": {
+            "fieldName": "sessionDefaultChannelGroup",
+            "stringFilter": {"matchType": "EXACT", "value": "AI Assistant"}}},
+        "orderBys": [{"metric": {"metricName": "sessions"}, "desc": True}],
+        "limit": 10})
+    ai_sessions = sum(int(r["metrics"][0]) for r in ai_rows)
+    ai_detail = ", ".join(f"{r['dims'][0]} {int(r['metrics'][0])}"
+                          for r in ai_rows)
+
+    # top pagine e query del mese. L'API ordina per click: con pochi click
+    # le query a 0 arrivano in ordine arbitrario (nov 2026: dieci "bel air…"
+    # in fila, 4% delle impression, lette come "tutto il traffico").
+    # Prendiamo più righe e ordiniamo noi: click, poi impression.
+    def by_traffic(rows):
+        return sorted(rows, key=lambda r: (r.get("clicks", 0),
+                                           r.get("impressions", 0)),
+                      reverse=True)
+    pages = by_traffic(gsc(s, {"startDate": str(first_prev),
+                               "endDate": str(last_prev),
+                               "dimensions": ["page"], "rowLimit": 100}))[:12]
+    queries_all = gsc(s, {"startDate": str(first_prev),
+                          "endDate": str(last_prev),
+                          "dimensions": ["query"], "rowLimit": 500})
+    queries = by_traffic(queries_all)[:12]
+    q_impr_shown = sum(r.get("impressions", 0) for r in queries)
+    q_impr_all = sum(r.get("impressions", 0) for r in queries_all)
+    q_clicks_all = sum(r.get("clicks", 0) for r in queries_all)
 
     # ── HTML ──
     def delta_str(cur_v, prev_v):
@@ -371,7 +413,7 @@ def main():
     legend = "".join(
         f'<span><i style="background:{c}"></i>{n}</span>'
         for n, c in [("Organico", C["s1"]), ("Diretto", C["s2"]),
-                     ("Referral", C["s3"]), ("AI", C["s4"]),
+                     ("Referral", C["s3"]), ("Assistenti AI", C["s4"]),
                      ("Altro", C["sx"])])
 
     fraunces = (FONT_DIR / "fraunces-var.woff2").as_uri()
@@ -446,8 +488,14 @@ il {today:%d/%m/%Y} da Google Analytics 4 e Search Console (API).</p>
 <div class="chart">{svg_area_weekly(weeks_lbl, impr_w,
                                     ymax_i, yticks, C["s1"])}</div>
 <h2>Click per settimana</h2>
+<p class="sub">Settimane lun–dom da maggio; in pieno colore quelle che
+toccano {mese_nome} (la prima può iniziare nel mese precedente, l'ultima
+settimana incompleta non compare). Il riquadro conta invece solo i giorni
+dal 1° al {last_prev.day}: stessa fonte, dati Search Console fino al
+{gsc_last_day:%d/%m}.</p>
 <div class="chart">{svg_bars_weekly(weeks_lbl, clicks_w,
-                                    max(clicks_w + [5]) * 1.3, C["s1"])}</div>
+                                    max(clicks_w + [5]) * 1.3, C["s1"],
+                                    week_in_month)}</div>
 
 <h2>Sessioni per canale, mese per mese</h2>
 <div class="chart"><div class="legend">{legend}</div>
@@ -457,7 +505,10 @@ il {today:%d/%m/%Y} da Google Analytics 4 e Search Console (API).</p>
 <p class="sub">Sessioni dagli USA: <b>{us_sessions}</b> ({us_share}% del
 totale) — di cui California: <b>{ca_sessions}</b> ({ca_share_us}% delle
 sessioni USA). Impression Google generate da ricerche USA:
-{gsc_us_impr_share}%.</p>
+{gsc_us_impr_share}%. Sessioni arrivate da assistenti AI (ChatGPT, Gemini,
+Claude…): <b>{ai_sessions}</b>{f" ({esc(ai_detail)})" if ai_detail else ""}
+— GA4 le riconosce dal referrer; i click dalle app mobile o da link copiati
+finiscono in "Diretto".</p>
 <table style="width:100%;border-collapse:separate;border-spacing:8px 0;
 margin:0 -8px"><tr>
 <td style="width:55%;vertical-align:top">
@@ -465,7 +516,12 @@ margin:0 -8px"><tr>
 <th class="n">%</th></tr>{country_rows}</table></td>
 <td style="width:45%;vertical-align:top">
 <table class="data"><tr><th>Stati USA</th><th class="n">Sessioni</th></tr>
-{state_rows}</table></td>
+{state_rows}</table>
+<p class="sub" style="font-size:8pt;margin-top:6px">Virginia, Iowa, Oregon
+e Washington ospitano i grandi data center (AWS, Google, Microsoft): le
+sessioni da questi Stati senza click corrispondenti da Google sono in gran
+parte traffico automatico (crawler, agenti AI, monitoraggi), non persone.</p>
+</td>
 </tr></table>
 
 <h2>Pagine più viste in ricerca — {mese_nome}</h2>
@@ -473,13 +529,19 @@ margin:0 -8px"><tr>
 <th class="n">Impression</th><th class="n">Pos.</th></tr>{page_rows}</table>
 
 <h2>Query principali — {mese_nome}</h2>
+<p class="sub">Ordinate per click e poi per impression. Le {len(queries)}
+query mostrate valgono {q_impr_shown:,} impression su {q_impr_all:,}
+attribuite a query ({len(queries_all)} query distinte); Google nasconde
+per privacy le ricerche rare, dove finisce gran parte dei click
+({q_clicks_all} click attribuiti a query su {m_click} totali).</p>
 <table class="data"><tr><th>Query</th><th class="n">Click</th>
 <th class="n">Impression</th><th class="n">Pos.</th></tr>{query_rows}</table>
 
-<div class="foot">Rapporto generato automaticamente il primo del mese.
-Fonti: Google Analytics Data API (proprietà 526743497) e Search Console
-API (https://myvilla.la/), service account myvilla-report. Settimane
-complete lun–dom.</div>
+<div class="foot">Rapporto generato automaticamente nei primi giorni del
+mese, a dati Search Console consolidati (ultimo giorno disponibile:
+{gsc_last_day:%d/%m/%Y}). Fonti: Google Analytics Data API (proprietà
+526743497) e Search Console API (https://myvilla.la/), service account
+myvilla-report. Settimane complete lun–dom.</div>
 """
 
     OUT_DIR.mkdir(parents=True, exist_ok=True)
@@ -508,6 +570,7 @@ in allegato il rapporto SEO di {mese_nome} per myvilla.la. In sintesi:
 - Click: {m_click} ({delta_str(m_click, p_click)})
 - Quota di traffico da ricerca organica: {organic_share}% delle sessioni
 - Sessioni dagli USA: {us_sessions} ({us_share}% del totale), di cui California {ca_sessions} ({ca_share_us}% delle sessioni USA)
+- Sessioni da assistenti AI (ChatGPT, Gemini, Claude...): {ai_sessions}{f" ({ai_detail})" if ai_detail else ""}
 - Articoli pubblicati dal journal: {n_art}
 - Pagina piu vista in ricerca: {top_page or "homepage"}
 
