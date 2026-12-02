@@ -6,7 +6,8 @@ name: GEO Monitor (AI citation share)
 # e committa _system/research/geo/** con [skip ci].
 # Costo: Claude gira via ABBONAMENTO (Claude Code CLI headless, policy
 # 2026-09-16: nessuna API a consumo) — pesa sul budget del piano Max
-# (finestre di 5 ore), non sulla carta. Gemini ~$0.04/query.
+# (finestre di 5 ore), non sulla carta. Dal 2026-12-02 il run schedulato
+# usa solo Claude; Gemini (~$0.04/query, crediti esauriti) solo a mano.
 # Trigger manuale: tab Actions → "GEO Monitor" → Run workflow.
 
 on:
@@ -82,14 +83,14 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PYTHONUNBUFFERED: "1"
         run: |
-          # Claude via abbonamento (nessun costo a consumo, ma ogni query con
-          # web search pesa sul budget 5h del piano); Gemini ≈ $0.04/query.
-          # Settimanale = solo Gemini; il PRIMO lunedì del mese = entrambi i
-          # motori per il confronto completo. Override manuale via inputs.
+          # 2026-12-02 (decisione Ivo: niente monitoraggio a pagamento):
+          # il run settimanale usa SOLO Claude via abbonamento (costo zero a
+          # consumo; 20 query/settimana pesano poco sul budget 5h del piano).
+          # Gemini resta disponibile solo su trigger manuale (inputs.engine):
+          # i crediti prepagati AI Studio sono esauriti dal 2026-11-09
+          # (HTTP 402) e ogni run gemini produceva 20 errori e nessun dato.
           ENGINE="${{ github.event.inputs.engine }}"
-          if [ -z "$ENGINE" ]; then
-            if [ "$(date -u +%d)" -le 7 ]; then ENGINE="both"; else ENGINE="gemini"; fi
-          fi
+          if [ -z "$ENGINE" ]; then ENGINE="claude"; fi
           LIMIT="${{ github.event.inputs.limit }}";   LIMIT="${LIMIT:-0}"
           echo "engine=$ENGINE limit=$LIMIT"
           python3 _system/scripts/geo_monitor.py --engine "$ENGINE" --limit "$LIMIT"
