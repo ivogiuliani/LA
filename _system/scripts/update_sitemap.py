@@ -58,6 +58,8 @@ STATIC_ENTRIES = [
     {"loc": f"{BASE_URL}/italian-villa-california-builder.html", "file": "italian-villa-california-builder.html", "lastmod": None, "changefreq": "monthly", "priority": "0.9"},
     {"loc": f"{BASE_URL}/icf-concrete-home-builder-los-angeles.html", "file": "icf-concrete-home-builder-los-angeles.html", "lastmod": None, "changefreq": "monthly", "priority": "0.9"},
     {"loc": f"{BASE_URL}/beverly-hills-custom-home.html", "file": "beverly-hills-custom-home.html", "lastmod": None, "changefreq": "monthly", "priority": "0.9"},
+    # 2026-12-02: pillar Bel Air
+    {"loc": f"{BASE_URL}/bel-air-custom-home.html", "file": "bel-air-custom-home.html", "lastmod": None, "changefreq": "monthly", "priority": "0.9"},
     {"loc": f"{BASE_URL}/pacific-palisades-rebuild.html", "file": "pacific-palisades-rebuild.html", "lastmod": None, "changefreq": "monthly", "priority": "0.9"},
     # 2026-11-13: pillar sul cemento a vista (fair-faced / architectural concrete)
     {"loc": f"{BASE_URL}/fair-faced-concrete-homes-los-angeles.html", "file": "fair-faced-concrete-homes-los-angeles.html", "lastmod": None, "changefreq": "monthly", "priority": "0.9"},

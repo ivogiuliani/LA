@@ -31,6 +31,13 @@ PILLARS = [
         "match": lambda s, sec: any(t in s for t in (
             "italian", "mediterranean", "tuscan", "palazzo", "villa", "como")),
     },
+    {   # 2026-12-02: pillar Bel Air
+        "file": "bel-air-custom-home.html",
+        "key": "BELAIR",
+        "match": lambda s, sec: any(t in s for t in (
+            "bel-air", "belair", "stone-canyon", "moraga", "holmby",
+            "hillside", "getty", "sepulveda")),
+    },
     {
         "file": "beverly-hills-custom-home.html",
         "key": "BEVERLY",

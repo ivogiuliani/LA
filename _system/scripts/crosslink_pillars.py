@@ -43,6 +43,14 @@ PILLARS = {
         "blurb": "reinforced concrete &amp; ICF custom villas: approach, "
                  "materials, process.",
     },
+    # 2026-12-02: pillar Bel Air (le query "bel air custom home / hillside
+    # construction" arrivavano sulla pagina Beverly Hills a pos. 11-22)
+    "belair": {
+        "url": f"{BASE}/bel-air-custom-home.html",
+        "title": "Custom Home Architects in Bel Air",
+        "blurb": "hillside villas in reinforced concrete: fire zone, HCR "
+                 "grading rules, insurability by design.",
+    },
     # 2026-11-13: pillar sul cemento a vista
     "fairfaced": {
         "url": f"{BASE}/fair-faced-concrete-homes-los-angeles.html",
@@ -71,7 +79,10 @@ def pick_pillar(slug, section):
     if any(t in s for t in ("italian", "mediterranean", "tuscan", "palazzo",
                             "villa-cresta", "como")):
         return "italian"
-    if any(t in s for t in ("beverly-hills", "bel-air", "hidden-hills",
+    if any(t in s for t in ("bel-air", "belair", "stone-canyon",
+                            "bel-air-crest", "moraga")):
+        return "belair"
+    if any(t in s for t in ("beverly-hills", "hidden-hills",
                             "holmby", "aman", "spec-mansion")):
         return "beverly"
     if section == "market":

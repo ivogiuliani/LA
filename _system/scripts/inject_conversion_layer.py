@@ -81,6 +81,7 @@ PAGE_TYPES = {
     "privacy.html": "privacy",
     "malibu-custom-home-builder.html": "pillar",
     "beverly-hills-custom-home.html": "pillar",
+    "bel-air-custom-home.html": "pillar",
     "italian-villa-california-builder.html": "pillar",
     "icf-concrete-home-builder-los-angeles.html": "pillar",
     "pacific-palisades-rebuild.html": "pillar",

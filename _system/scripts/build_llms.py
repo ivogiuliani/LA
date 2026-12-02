@@ -43,6 +43,7 @@ OUT = ROOT_DIR / "llms.txt"
 LANDINGS = [
     "malibu-custom-home-builder.html",
     "beverly-hills-custom-home.html",
+    "bel-air-custom-home.html",
     "pacific-palisades-rebuild.html",
     "italian-villa-california-builder.html",
     "icf-concrete-home-builder-los-angeles.html",
