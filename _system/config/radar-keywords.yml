@@ -106,27 +106,27 @@ clusters:
   luxury_real_estate:
     id: "E"
     label: "Luxury Real Estate LA"
-    priority: 2
+    # 2026-12-02: priorità 2 → 3 e keyword riscritte. Le query da
+    # compravendita ("record sale", "celebrity home", "trophy home") portavano
+    # impression di intento sbagliato (Search Console nov 2026: "bel air home
+    # buyer/valuation"), non committenti. Il mercato resta in scope solo
+    # nell'angolo "costruire/progettare": lotti, nuove costruzioni, costi.
+    priority: 3
     keywords:
-      - "Malibu luxury home market 2026"
-      - "Beverly Hills real estate luxury 2026"
-      - "Bel Air new construction market"
-      - "Westside LA luxury real estate"
-      - "ultra luxury home sale Los Angeles"
-      - "high end home sale Malibu"
-      - "Montecito luxury real estate"
-      - "Newport Coast luxury home"
-      # ── expanded 2026-06-01 for section balance (more market angles) ──
-      - "Brentwood luxury home sale 2026"
-      - "Pacific Palisades luxury listing 2026"
-      - "Holmby Hills estate sale"
-      - "Calabasas luxury real estate market"
-      - "LA luxury housing market trends 2026"
-      - "California mansion record sale 2026"
-      - "celebrity home sale Los Angeles 2026"
+      - "new construction luxury home Bel Air 2026"
+      - "new construction luxury home Beverly Hills 2026"
+      - "Malibu new construction luxury home 2026"
+      - "teardown lot sale Beverly Hills Bel Air"
+      - "hillside lot Bel Air sale new home"
+      - "vacant lot Malibu custom home"
+      - "architect-designed spec home Los Angeles 2026"
+      - "luxury home construction cost Los Angeles 2026"
+      - "cost per square foot luxury home Westside LA"
+      - "Brentwood new construction luxury 2026"
+      - "Holmby Hills new build estate"
+      - "Montecito new construction luxury home"
       - "luxury new construction premium California"
-      - "spec mansion Los Angeles 2026"
-      - "trophy home Beverly Hills"
+      - "Westside LA luxury real estate"
 
   # ── Cluster H: Climate, Resilience & Sustainability ──
   #   Feeds the "Climate & Resilience" journal section (previously

@@ -73,6 +73,10 @@ journal_criteria:
 # già ≥ cap articoli che la trattano, NON se ne generano altri (il candidato
 # viene scartato in filter_candidates). Le keyword commerciali sotto-coperte
 # non hanno cap → spazio per crescere; la loro copertura viene dalle PILLAR.
+# 2026-12-02: il cap si applica agli articoli degli ultimi N giorni, non a
+# tutto lo storico (altrimenti il cluster assicurativo restava bloccato per
+# sempre: in set-nov 2026 solo 3 articoli insurance su 38).
+keyword_cap_window_days: 120
 keyword_caps:
   "insurable home": 6
   "fair plan": 4

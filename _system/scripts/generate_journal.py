@@ -379,8 +379,25 @@ def _saturated_keywords(journal_config):
     caps = journal_config.get("keyword_caps") or {}
     if not caps:
         return set()
-    slugs = [p.stem.lower() for p in BLOG_DIR.glob("*.html")] \
-        if BLOG_DIR.exists() else []
+    # 2026-12-02: il cap conta solo gli articoli degli ultimi N giorni
+    # (keyword_cap_window_days, default 120). Contando TUTTO lo storico,
+    # "wildfire"/"fair plan"/"insurable home" erano sature per sempre e il
+    # cluster assicurativo — il più commerciale — non produceva più nulla
+    # (set-nov 2026: 3 articoli insurance su 38). Finestra = copertura
+    # continua a ritmo sano, senza tornare alla cannibalizzazione.
+    window = int(journal_config.get("keyword_cap_window_days") or 120)
+    cutoff = (datetime.now() - timedelta(days=window)).strftime("%Y-%m-%d")
+    slugs = []
+    for p in (BLOG_DIR.glob("*.html") if BLOG_DIR.exists() else []):
+        j = p.with_suffix(".json")
+        d = ""
+        if j.exists():
+            try:
+                d = (json.load(open(j)).get("_date") or "")[:10]
+            except Exception:
+                d = ""
+        if not d or d >= cutoff:   # senza data: prudenza, conta
+            slugs.append(p.stem.lower())
     saturated = set()
     for kw, cap in caps.items():
         token = str(kw).lower().replace(" ", "-")
