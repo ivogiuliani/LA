@@ -387,11 +387,11 @@
     "result": null
   },
   "ibhs.org": {
-    "cached_at": 1792547560.4799685,
+    "cached_at": 1796381542.6900485,
     "result": {
       "email": "aaycock@ibhs.org",
-      "source": "contact_page",
-      "path": "/contact-us",
+      "source": "article_scraped",
+      "path": "/newsroom",
       "score": 7,
       "in_mailto": true
     }
@@ -1009,7 +1009,7 @@
     "result": null
   },
   "homesandgardens.com": {
-    "cached_at": 1794282429.469231,
+    "cached_at": 1796381563.2899709,
     "result": null
   },
   "travelbinger.com": {
@@ -2819,5 +2819,37 @@
   "sfgate.com": {
     "cached_at": 1796359549.674515,
     "result": null
+  },
+  "newsminimalist.com": {
+    "cached_at": 1796381472.2755613,
+    "result": null
+  },
+  "copyrightbookshop.be": {
+    "cached_at": 1796381473.0844014,
+    "result": {
+      "email": "info@copyrightbookshop.be",
+      "source": "article_scraped",
+      "path": "/en/shop/tadao-ando-a-philosophy-of-life-and-architecture/",
+      "score": 11,
+      "in_mailto": true
+    }
+  },
+  "middletownlifemagazine.com": {
+    "cached_at": 1796381579.2226865,
+    "result": null
+  },
+  "green-keys.info": {
+    "cached_at": 1796381599.7982998,
+    "result": null
+  },
+  "abc10.com": {
+    "cached_at": 1796381603.2146811,
+    "result": {
+      "email": "desk@abc10.com",
+      "source": "contact_page",
+      "path": "/contact",
+      "score": 7,
+      "in_mailto": true
+    }
   }
 }

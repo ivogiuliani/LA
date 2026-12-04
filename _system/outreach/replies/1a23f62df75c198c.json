@@ -1,0 +1,31 @@
+{
+  "thread_id": "1a23f62df75c198c",
+  "outreach_message_id": "1a23f62df75c198c",
+  "outreach_subject": "A European angle on your Bourse de Commerce by Tadao Ando: Architecture, Plans and An piece",
+  "outreach_to": "archeyesmagazine@archeyes.com",
+  "outreach_sent_at": "2026-12-04T04:49:33+00:00",
+  "replies": [
+    {
+      "thread_id": "1a23f62df75c198c",
+      "gmail_message_id": "1a23f62f1d61e6d0",
+      "rfc822_message_id": "<6b124662.94640876.1e620f.2334.GMR@mx.google.com>",
+      "from_address": "mailer-daemon@googlemail.com",
+      "from_name": "Mail Delivery Subsystem",
+      "subject": "Delivery Status Notification (Failure)",
+      "body": "** Messaggio bloccato **\r\n\r\nIl messaggio che hai inviato a archeyesmagazine@archeyes.com è stato bloccato. Per ulteriori informazioni, vedi i dettagli tecnici riportati di seguito.\r\n\r\nUlteriori informazioni: https://aka.ms/EXOSmtpErrors\r\n(attenzione: questo link indirizza a un sito di terze parti)\r\n\r\nLa risposta del server remoto è:\r\n550 5.4.1 Recipient address rejected: Access denied. For more information see https://aka.ms/EXOSmtpErrors [CW2PEPF000056BE.GBRP265.PROD.OUTLOOK.COM 2026-12-04T04:49:38.117Z 08DF50D7BC3F32EF]",
+      "snippet": "Messaggio bloccato Il messaggio che hai inviato a archeyesmagazine@archeyes.com è stato bloccato. Per ulteriori informazioni, vedi i dettagli tecnici riportati di seguito. ULTERIORI INFORMAZIONI Questo",
+      "received_at": "2026-12-04T04:49:38+00:00",
+      "kind": "bounce",
+      "kind_reason": "Sender local part 'mailer-daemon' matches bounce pattern",
+      "label_ids": [
+        "CATEGORY_UPDATES",
+        "INBOX"
+      ],
+      "outreach_message_id": "1a23f62df75c198c",
+      "outreach_subject": "A European angle on your Bourse de Commerce by Tadao Ando: Architecture, Plans and An piece",
+      "outreach_to": "archeyesmagazine@archeyes.com",
+      "outreach_sent_at": "2026-12-04T04:49:33+00:00"
+    }
+  ],
+  "last_checked_at": "2026-12-04T10:53:47+00:00"
+}

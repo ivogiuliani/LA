@@ -1,0 +1,31 @@
+{
+  "thread_id": "1a23f637f0f5ad15",
+  "outreach_message_id": "1a23f637f0f5ad15",
+  "outreach_subject": "A note on your modern villa design guide",
+  "outreach_to": "info@royalstn.com",
+  "outreach_sent_at": "2026-12-04T04:50:14+00:00",
+  "replies": [
+    {
+      "thread_id": "1a23f637f0f5ad15",
+      "gmail_message_id": "1a23f63b87ee7817",
+      "rfc822_message_id": "<6b124694.df1e9971.3a6d5a.084e.GMR@mx.google.com>",
+      "from_address": "mailer-daemon@googlemail.com",
+      "from_name": "Mail Delivery Subsystem",
+      "subject": "Delivery Status Notification (Failure)",
+      "body": "** Indirizzo non trovato **\r\n\r\nIl tuo messaggio non è stato recapitato a info@royalstn.com perché l'indirizzo risulta inesistente o non può ricevere email.\r\n\r\n\r\n\r\nLa risposta del server remoto è:\r\n550 No such recipient here",
+      "snippet": "Indirizzo non trovato Il tuo messaggio non è stato recapitato a info@royalstn.com perché l&#39;indirizzo risulta inesistente o non può ricevere email. La risposta del server remoto è: 550 No such",
+      "received_at": "2026-12-04T04:50:28+00:00",
+      "kind": "bounce",
+      "kind_reason": "Sender local part 'mailer-daemon' matches bounce pattern",
+      "label_ids": [
+        "CATEGORY_UPDATES",
+        "INBOX"
+      ],
+      "outreach_message_id": "1a23f637f0f5ad15",
+      "outreach_subject": "A note on your modern villa design guide",
+      "outreach_to": "info@royalstn.com",
+      "outreach_sent_at": "2026-12-04T04:50:14+00:00"
+    }
+  ],
+  "last_checked_at": "2026-12-04T10:53:48+00:00"
+}

@@ -236,6 +236,24 @@
       ],
       "last_bounced_at": "2026-11-15T02:57:28+00:00",
       "reason": "550 Requested action not taken: mailbox unavailable For explanation visit https://postmaster.mail.com/en/case?c=r1601&i=ip&v=209.85.216.50&r=1MkmvZ-1wjl5j1CIh-00qYM"
+    },
+    "archeyesmagazine@archeyes.com": {
+      "first_bounced_at": "2026-12-04T04:49:38+00:00",
+      "bounce_count": 1,
+      "source_threads": [
+        "1a23f62df75c198c"
+      ],
+      "last_bounced_at": "2026-12-04T04:49:38+00:00",
+      "reason": "550 5.4.1 Recipient address rejected: Access denied. For more information see https://aka.ms/EXOSmtpErrors [CW2PEPF000056BE.GBRP265.PROD.OUTLOOK.COM 2026-12-04T04:4"
+    },
+    "info@royalstn.com": {
+      "first_bounced_at": "2026-12-04T04:50:28+00:00",
+      "bounce_count": 1,
+      "source_threads": [
+        "1a23f637f0f5ad15"
+      ],
+      "last_bounced_at": "2026-12-04T04:50:28+00:00",
+      "reason": "550 No such recipient here"
     }
   }
 }
