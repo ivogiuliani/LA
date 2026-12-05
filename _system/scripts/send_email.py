@@ -294,6 +294,20 @@ def _load_do_not_contact() -> dict[str, Any]:
     return {}
 
 
+_NON_PITCH_LOCAL_RE = _re.compile(
+    r"(^|[._-])(letters?|lettertotheeditor|letterstotheeditor|subscriptions?|"
+    r"subscribe|circulation|delivery|corrections?|readers?editor|obits?|"
+    r"obituaries|classifieds?|careers|jobs|privacy|legal|billing|accounts?)"
+    r"($|[._-])"
+)
+
+
+def is_non_pitch_inbox(address: str) -> bool:
+    """True se la parte locale indica una casella non editoriale."""
+    local = (address or "").strip().lower().split("@", 1)[0]
+    return bool(local) and bool(_NON_PITCH_LOCAL_RE.search(local))
+
+
 def is_suppressed(address: str) -> bool:
     """True se l'indirizzo è nella suppression list privata (opt-out/STOP)."""
     return (address or "").strip().lower() in _load_do_not_contact()
@@ -462,6 +476,16 @@ def send_raw(
     if is_suppressed(to):
         return _refuse("do_not_contact",
                        f"Address {to!r} is on the do-not-contact list.")
+
+    # Caselle di servizio delle testate (lettere dei lettori, abbonamenti,
+    # rettifiche, necrologi…): non ricevono pitch e rispondono "remove me
+    # from your mailing list" (Guardian letters desk, 1/12/2026). Solo per
+    # il primo contatto a freddo (kind "outreach").
+    if kind == "outreach" and is_non_pitch_inbox(to):
+        return _refuse("non_pitch_inbox",
+                       f"Address {to!r} looks like a non-editorial inbox "
+                       f"(letters/subscriptions/corrections…): pitch the "
+                       f"desk or the journalist instead.")
 
     # Tetto giornaliero per kind (UTC). lead_alert è esente.
     bstate = kind_budget_state(kind, cfg)

@@ -643,7 +643,7 @@ def _rescue_template_body(contact: dict, author_name: str) -> str:
         f"Hi {first},\n\n"
         f"Came across your piece on {pub} — really appreciated the angle "
         f"you took on it. Wanted to introduce ourselves briefly.\n\n"
-        f"At My Villa we're building Italian-style homes in LA in "
+        f"At My Villa we design Italian-style homes for LA in "
         f"reinforced concrete (cemento a vista) — what your beat is now "
         f"discussing in California has been baseline Mediterranean "
         f"construction practice for generations. We thought the cultural "

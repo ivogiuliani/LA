@@ -6,7 +6,7 @@
 ---
 
 MY VILLA — Italian-Designed Luxury Villas in Los Angeles | Fire-Resilient Concrete Homes
-[META description]: My Villa builds Italian-designed, fire-resilient luxury villas in Los Angeles. Reinforced concrete construction, biophilic design, and museum-grade finishes. Rebuilding luxury homes in Pacific Palisades, Malibu, Topanga, Altadena, and fire-affected LA neighborhoods.
+[META description]: My Villa designs Italian-designed, fire-resilient luxury villas in Los Angeles. Reinforced concrete construction, biophilic design, and museum-grade finishes. Rebuilding luxury homes in Pacific Palisades, Malibu, Topanga, Altadena, and fire-affected LA neighborhoods.
 
 [META keywords]: luxury villas Los Angeles, Italian design villa LA, fire-resilient homes California, reinforced concrete villa, custom luxury homes Los Angeles, biophilic architecture, museum-grade concrete, precast concrete homes, My Villa LA, ville di lusso Los Angeles, Pacific Palisades rebuild, Malibu fire rebuild, Topanga Canyon luxury home, Altadena rebuild villa, Bel Air fire-resistant home, Brentwood luxury rebuild, Calabasas fireproof villa, Hollywood Hills fire-resilient home, Mandeville Canyon rebuild, Temescal Canyon villa, Los Angeles wildfire reconstruction, fire-proof luxury homes LA, rebuild after fire Los Angeles
 

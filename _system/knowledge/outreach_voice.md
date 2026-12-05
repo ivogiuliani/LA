@@ -248,6 +248,10 @@ BAD subjects:
   studio"** — it sounds misleading given our local track record is
   still forming. Just say "My Villa" and let the mission speak.
 - **Do NOT claim LA projects**: never claim completed LA projects.
+- **Do NOT say "My Villa builds", "we build", "we're building" or
+  "delivers"**: My Villa is an architecture and design studio, not a
+  builder. Say "designs" / "we design" / "designed in exposed
+  reinforced concrete". Construction is by licensed local contractors.
 - **Do NOT propose multiple angles**: one angle only.
 - **Do NOT propose technical mappings** (Eurocode ↔ WPH Plus, etc.) —
   too much reporting effort for a first email.

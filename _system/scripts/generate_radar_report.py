@@ -741,6 +741,8 @@ _PUBLICATION_DISPLAY_OVERRIDES = {
     "myvilla": "MyVilla",
     "sfchronicle": "SF Chronicle",
     "latimes": "LA Times",
+    "theguardian": "Guardian",
+    "guardian": "Guardian",
     "wsj": "WSJ",
     "nytimes": "NY Times",
     "nypost": "NY Post",
@@ -1271,7 +1273,7 @@ def generate_viral_reply_drafts(viral_items, model=_HEAVY_MODEL):
             },
         })
 
-    prompt = f"""You are the ENGAGEMENT FILTER + reply writer for My Villa, which builds luxury reinforced-concrete villas in Los Angeles. Goal: QUALITY traffic only — reach potential BUYERS and build relationships with useful PARTNERS. We want FEW high-value comments, not volume.
+    prompt = f"""You are the ENGAGEMENT FILTER + reply writer for My Villa, an architecture and design studio for luxury reinforced-concrete villas in Los Angeles (not a builder: construction is by licensed local contractors under our design direction). Goal: QUALITY traffic only — reach potential BUYERS and build relationships with useful PARTNERS. We want FEW high-value comments, not volume.
 
 STEP 1 — QUALIFY each post. Set "lead_type":
 - "buyer": commenting here plausibly reaches ultra-high-net-worth people building / buying / rebuilding luxury homes in our geographies (Malibu, Beverly Hills, Bel Air, Brentwood, Calabasas, Pacific Palisades, Hidden Hills, Montecito) — e.g. luxury listings, trophy properties, high-end LA architecture, fire-resilient/insurable luxury homes, HNW post-fire rebuilds.
