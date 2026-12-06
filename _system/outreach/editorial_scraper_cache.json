@@ -169,7 +169,7 @@
     "result": null
   },
   "uphelp.org": {
-    "cached_at": 1792456483.267979,
+    "cached_at": 1796524462.6256332,
     "result": {
       "email": "media@uphelp.org",
       "source": "contact_page",
@@ -1419,7 +1419,7 @@
     "result": null
   },
   "britannica.com": {
-    "cached_at": 1786515041.04165,
+    "cached_at": 1796524468.1237276,
     "result": null
   },
   "genroom.io": {
@@ -1947,11 +1947,11 @@
     "result": null
   },
   "starwestinsurance.com": {
-    "cached_at": 1789020606.0799932,
+    "cached_at": 1796524467.6439974,
     "result": {
-      "email": "james@starwestinsurance.com",
+      "email": "jb@starwestinsurance.com",
       "source": "article_scraped",
-      "path": "/high-value-home-insurance-specialist-in-california/",
+      "path": "/high-value-home-insurance-la-jolla/",
       "score": 7,
       "in_mailto": true
     }
@@ -2859,5 +2859,29 @@
   "memesita.com": {
     "cached_at": 1796439960.9711838,
     "result": null
+  },
+  "homeinsighto.com": {
+    "cached_at": 1796524454.6951373,
+    "result": null
+  },
+  "luxurypricedrops.com": {
+    "cached_at": 1796524454.7903113,
+    "result": {
+      "email": "contact@luxurypricedrops.com",
+      "source": "article_scraped",
+      "path": "/us/los-angeles/market-data/",
+      "score": 14,
+      "in_mailto": true
+    }
+  },
+  "atamanstudio.com": {
+    "cached_at": 1796524468.409291,
+    "result": {
+      "email": "info@atamanstudio.com",
+      "source": "article_scraped",
+      "path": "/resources/2026-california-building-codes/",
+      "score": 11,
+      "in_mailto": true
+    }
   }
 }
