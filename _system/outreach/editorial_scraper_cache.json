@@ -1507,8 +1507,14 @@
     }
   },
   "spfa.com": {
-    "cached_at": 1786946886.1637099,
-    "result": null
+    "cached_at": 1796611547.3734994,
+    "result": {
+      "email": "info@spfa.com",
+      "source": "article_scraped",
+      "path": "/news/2026/12/bronze-and-black-house-wins-labc-annual-architectural-awards",
+      "score": 6,
+      "in_mailto": false
+    }
   },
   "akiyajapan.com": {
     "cached_at": 1787638196.7715964,
@@ -2883,5 +2889,9 @@
       "score": 11,
       "in_mailto": true
     }
+  },
+  "kioncentralcoast.com": {
+    "cached_at": 1796611558.2432885,
+    "result": null
   }
 }
