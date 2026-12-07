@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T18:37:38+00:00",
+  "updated_at": "2026-12-07T18:42:48+00:00",
   "mentions": {
     "https://villahomedecor.com/": {
       "first_seen": "2026-09-16",
@@ -260,6 +260,42 @@
       "via": "brave",
       "query": "\"myvilla.la\" -site:myvilla.la",
       "last_checked": "2026-11-16T15:06:40+00:00",
+      "http": 200,
+      "about_us": false,
+      "linked": false,
+      "rel": null,
+      "anchor": null
+    },
+    "https://admiral.travel/ro/countries/malaysia/langkawi/myvilla-langkawi-hotel": {
+      "first_seen": "2026-12-07",
+      "title": "Hotel MYVILLA LANGKAWI HOTEL 3* LANGKAWI - Rezervare cu un singur clic pe ADMIRAL.TRAVEL",
+      "via": "brave",
+      "query": "\"myvilla.la\"",
+      "last_checked": "2026-12-07T18:42:47+00:00",
+      "http": 200,
+      "about_us": false,
+      "linked": false,
+      "rel": null,
+      "anchor": null
+    },
+    "https://www.google.com.ng/travel/hotels/entity/CiUIoLrkis2ggf6VARDO2YOAwq6MkcgBGg0vZy8xMW50aHJ0bnhrEAI": {
+      "first_seen": "2026-12-07",
+      "title": "my villa",
+      "via": "brave",
+      "query": "\"My Villa\" Mezzalama",
+      "last_checked": "2026-12-07T18:42:48+00:00",
+      "http": 200,
+      "about_us": false,
+      "linked": false,
+      "rel": null,
+      "anchor": null
+    },
+    "https://www.archdaily.com/1189778/villa-moira-abraham-john-architects": {
+      "first_seen": "2026-12-07",
+      "title": "Villa Moira / Abraham John Architects | ArchDaily",
+      "via": "brave",
+      "query": "\"My Villa\" Malibu concrete",
+      "last_checked": "2026-12-07T18:42:48+00:00",
       "http": 200,
       "about_us": false,
       "linked": false,
