@@ -8758,6 +8758,66 @@
       "action_type": "user_dismissed",
       "url": "https://robbreport.com/listing/luxurious-new-construction-with-gourmet-kitchen-experience/",
       "note": "auto-sent pitch to art@howardhanna.com"
+    },
+    {
+      "date_first_reported": "2026-12-08",
+      "source": "user_dismissed",
+      "title": "Exquisite Mediterranean villa with ocean views and luxury amenities",
+      "score": null,
+      "cluster": null,
+      "action_type": "user_dismissed",
+      "url": "https://robbreport.com/listing/exquisite-mediterranean-villa-with-ocean-views-and-luxury-amenities/",
+      "note": "auto-sent pitch to ann@villagesite.com"
+    },
+    {
+      "date_first_reported": "2026-12-08",
+      "source": "user_dismissed",
+      "title": "500 Bel Air Rd",
+      "score": null,
+      "cluster": null,
+      "action_type": "user_dismissed",
+      "url": "https://robbreport.com/listing/500-bel-air-rd/",
+      "note": "auto-sent pitch to editorial@robbreport.com"
+    },
+    {
+      "date_first_reported": "2026-12-08",
+      "source": "user_dismissed",
+      "title": "Halle Berry Just Sold Her Longtime Home in the Hollywood Hills for $10.5 Million",
+      "score": null,
+      "cluster": null,
+      "action_type": "user_dismissed",
+      "url": "https://robbreport.com/shelter/celebrity-homes/halle-berry-house-hollywood-hills-sunset-strip-1238891909/",
+      "note": "auto-sent pitch to queued:wendy.bowman@robbreport.com"
+    },
+    {
+      "date_first_reported": "2026-12-08",
+      "source": "user_dismissed",
+      "title": "The Hacienda at Ceàgo in Photos",
+      "score": null,
+      "cluster": null,
+      "action_type": "user_dismissed",
+      "url": "https://robbreport.com/shelter/celebrity-homes/gallery/hacienda-at-ceago-in-photos-1238878595/",
+      "note": "auto-sent pitch to queued:wendy.bowman@robbreport.com"
+    },
+    {
+      "date_first_reported": "2026-12-08",
+      "source": "user_dismissed",
+      "title": "Adam Charlap Hyman Designs a Paris Pied-à-Terre — Arts & Voices",
+      "score": null,
+      "cluster": null,
+      "action_type": "user_dismissed",
+      "url": "https://artsandvoices.com/articles/designer-adam-charlap-hyman-builds-a-paris-pied-a-terre-that-slips-through-centu",
+      "note": "auto-sent pitch to your@email.com"
+    },
+    {
+      "date_first_reported": "2026-12-08",
+      "source": "user_dismissed",
+      "title": "Most of 13 states reviewed lack comprehensive statewide rules for wildfire-resis",
+      "score": null,
+      "cluster": null,
+      "action_type": "user_dismissed",
+      "url": "https://www.thecooldown.com/green-home/wildfire-resistant-new-home-statewide-building-codes/",
+      "note": "auto-sent pitch to queued:leigh.cook@thecooldown.com"
     }
   ],
   "reported": [

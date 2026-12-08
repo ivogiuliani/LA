@@ -161,7 +161,7 @@
     "result": null
   },
   "hoodline.com": {
-    "cached_at": 1794888486.0190656,
+    "cached_at": 1796714241.4758062,
     "result": null
   },
   "therealdeal.com": {
@@ -1235,11 +1235,11 @@
     }
   },
   "thecooldown.com": {
-    "cached_at": 1791938311.8615358,
+    "cached_at": 1796714248.6422136,
     "result": {
       "email": "hello@thecooldown.com",
       "source": "article_scraped",
-      "path": "/green-home/los-angeles-wildfire-safety-campaign-standing-homes/",
+      "path": "/green-home/wildfire-resistant-new-home-statewide-building-codes/",
       "score": 14,
       "in_mailto": true
     }
@@ -2892,6 +2892,20 @@
   },
   "kioncentralcoast.com": {
     "cached_at": 1796611558.2432885,
+    "result": null
+  },
+  "artsandvoices.com": {
+    "cached_at": 1796714236.9074976,
+    "result": {
+      "email": "hello@artsandvoices.com",
+      "source": "article_scraped",
+      "path": "/articles/designer-adam-charlap-hyman-builds-a-paris-pied-a-terre-that-slips-through-centu",
+      "score": 9,
+      "in_mailto": false
+    }
+  },
+  "express-gazette.com": {
+    "cached_at": 1796714248.5687578,
     "result": null
   }
 }
