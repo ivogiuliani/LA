@@ -5,10 +5,19 @@
   <link href="https://myvilla.la/blog/" rel="alternate" type="text/html"/>
   <link href="https://myvilla.la/feed.xml" rel="self" type="application/atom+xml"/>
   <id>https://myvilla.la/blog/</id>
-  <updated>2026-12-07T00:00:00Z</updated>
+  <updated>2026-12-09T00:00:00Z</updated>
   <author><name>My Villa</name><uri>https://myvilla.la</uri></author>
   <icon>https://myvilla.la/img/logos/apple-touch-icon.png</icon>
   <rights>© My Villa</rights>
+  <entry>
+    <title>Water-Jet Cut Facades: Luxury Design Craft in Los Angeles</title>
+    <link href="https://myvilla.la/blog/water-jet-cut-facades-luxury-design-craft-los-angeles.html" rel="alternate" type="text/html"/>
+    <id>https://myvilla.la/blog/water-jet-cut-facades-luxury-design-craft-los-angeles.html</id>
+    <published>2026-12-09T00:00:00Z</published>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <summary>What gives a Los Angeles facade real craft? Water-Jet Cut Facades turn stone and concrete into screens of light — the design logic behind SPF's Morgan Phoa Residence.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://myvilla.la/blog/assets/img/water-jet-cut-facades-luxury-design-craft-los-angeles-hero.jpg"/>
+  </entry>
   <entry>
     <title>Mediterranean Villa in California Wine Country: A $24.75M Tuscan Build</title>
     <link href="https://myvilla.la/blog/mediterranean-villa-california-wine-country-tuscan-estate.html" rel="alternate" type="text/html"/>
@@ -269,14 +278,5 @@
     <updated>2026-10-02T00:00:00Z</updated>
     <summary>Planning a house in the Ando mold? Luxury concrete homes in Malibu are copied by image, not craft. What the $200M Paradise Cove record actually priced.</summary>
     <link rel="enclosure" type="image/jpeg" href="https://myvilla.la/blog/assets/img/luxury-concrete-homes-malibu-200m-ando-imitation-problem-hero.jpg"/>
-  </entry>
-  <entry>
-    <title>Luxury Home Architecture in California: Reading the 2026 Awards</title>
-    <link href="https://myvilla.la/blog/luxury-home-architecture-california-2026-residential-design-awards.html" rel="alternate" type="text/html"/>
-    <id>https://myvilla.la/blog/luxury-home-architecture-california-2026-residential-design-awards.html</id>
-    <published>2026-09-28T00:00:00Z</published>
-    <updated>2026-09-28T00:00:00Z</updated>
-    <summary>Commissioning luxury home architecture in California? The 2026 Residential Design Awards, judged by five FAIA architects, show how peers read a house.</summary>
-    <link rel="enclosure" type="image/jpeg" href="https://myvilla.la/blog/assets/img/luxury-home-architecture-california-2026-residential-design-awards-hero.jpg"/>
   </entry>
 </feed>

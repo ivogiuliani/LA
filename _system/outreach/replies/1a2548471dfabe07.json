@@ -1,0 +1,32 @@
+{
+  "thread_id": "1a2548471dfabe07",
+  "outreach_message_id": "1a2548471dfabe07",
+  "outreach_subject": "A European angle on your Adam Charlap Hyman Designs a Paris Pied-à-Terre — Arts & Voi piece",
+  "outreach_to": "your@email.com",
+  "outreach_sent_at": "2026-12-08T07:18:15+00:00",
+  "replies": [
+    {
+      "thread_id": "1a2548471dfabe07",
+      "gmail_message_id": "1a254847dcc9eec1",
+      "rfc822_message_id": "<6b17af3a.db603282.21c19c.041b.GMR@mx.google.com>",
+      "from_address": "mailer-daemon@googlemail.com",
+      "from_name": "Mail Delivery Subsystem",
+      "subject": "Delivery Status Notification (Failure)",
+      "body": "** Indirizzo non trovato **\r\n\r\nIl tuo messaggio non è stato recapitato a your@email.com perché l'indirizzo risulta inesistente o non può ricevere email.\r\n\r\nUlteriori informazioni: https://postmaster.mail.com/en/case?c=r1601&i=ip&v=209.85.215.169&r=1MfIUn-1y6s1R0dnX-00fJ9x\r\n(attenzione: questo link indirizza a un sito di terze parti)\r\n\r\nLa risposta del server remoto è:\r\n550 Requested action not taken: mailbox unavailable For explanation visit https://postmaster.mail.com/en/case?c=r1601&i=ip&v=209.85.215.169&r=1MfIUn-1y6s1R0dnX-00fJ9x",
+      "snippet": "Indirizzo non trovato Il tuo messaggio non è stato recapitato a your@email.com perché l&#39;indirizzo risulta inesistente o non può ricevere email. ULTERIORI INFORMAZIONI Questo link ti indirizzerà a",
+      "received_at": "2026-12-08T07:18:18+00:00",
+      "kind": "bounce",
+      "kind_reason": "Sender local part 'mailer-daemon' matches bounce pattern",
+      "label_ids": [
+        "IMPORTANT",
+        "CATEGORY_UPDATES",
+        "INBOX"
+      ],
+      "outreach_message_id": "1a2548471dfabe07",
+      "outreach_subject": "A European angle on your Adam Charlap Hyman Designs a Paris Pied-à-Terre — Arts & Voi piece",
+      "outreach_to": "your@email.com",
+      "outreach_sent_at": "2026-12-08T07:18:15+00:00"
+    }
+  ],
+  "last_checked_at": "2026-12-09T06:04:13+00:00"
+}

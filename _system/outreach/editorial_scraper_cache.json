@@ -191,11 +191,11 @@
     "result": null
   },
   "liveinsurancenews.com": {
-    "cached_at": 1793148110.3601143,
+    "cached_at": 1796796203.9769316,
     "result": {
       "email": "webservice@liveinsurancenews.com",
       "source": "article_scraped",
-      "path": "/exit-ramp-californias-fair-plan/8577319/",
+      "path": "/californias-fair-plan-claims-growth-but-thousand-oaks-homeowners-are-not-so-sure/8578421/",
       "score": 2,
       "in_mailto": false
     }
@@ -405,7 +405,7 @@
     "result": null
   },
   "latentinsure.com": {
-    "cached_at": 1787292678.7216163,
+    "cached_at": 1796796231.1807194,
     "result": null
   },
   "theunion.com": {
@@ -2907,5 +2907,35 @@
   "express-gazette.com": {
     "cached_at": 1796714248.5687578,
     "result": null
+  },
+  "commonedge.org": {
+    "cached_at": 1796796180.4812849,
+    "result": null
+  },
+  "revistaoeste.com": {
+    "cached_at": 1796796190.644469,
+    "result": null
+  },
+  "outlookindia.com": {
+    "cached_at": 1796796216.7395074,
+    "result": null
+  },
+  "gltjp.com": {
+    "cached_at": 1796796220.1504571,
+    "result": null
+  },
+  "a7magazine.com": {
+    "cached_at": 1796796228.3952935,
+    "result": null
+  },
+  "realtywire.com": {
+    "cached_at": 1796796231.5061355,
+    "result": {
+      "email": "tips@realtywire.com",
+      "source": "contact_page",
+      "path": "/contact",
+      "score": 20,
+      "in_mailto": true
+    }
   }
 }

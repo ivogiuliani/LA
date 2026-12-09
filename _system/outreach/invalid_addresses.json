@@ -254,6 +254,15 @@
       ],
       "last_bounced_at": "2026-12-04T04:50:28+00:00",
       "reason": "550 No such recipient here"
+    },
+    "your@email.com": {
+      "first_bounced_at": "2026-12-08T07:18:18+00:00",
+      "bounce_count": 1,
+      "source_threads": [
+        "1a2548471dfabe07"
+      ],
+      "last_bounced_at": "2026-12-08T07:18:18+00:00",
+      "reason": "550 Requested action not taken: mailbox unavailable For explanation visit https://postmaster.mail.com/en/case?c=r1601&i=ip&v=209.85.215.169&r=1MfIUn-1y6s1R0dnX-00fJ"
     }
   }
 }
