@@ -34,7 +34,7 @@
     "result": null
   },
   "archdaily.com": {
-    "cached_at": 1795664371.4143107,
+    "cached_at": 1796896476.2111237,
     "result": null
   },
   "malibutimes.com": {
@@ -787,7 +787,7 @@
     }
   },
   "com.au": {
-    "cached_at": 1793061682.0756295,
+    "cached_at": 1796896476.8627105,
     "result": null
   },
   "einnews.com": {
@@ -2937,5 +2937,71 @@
       "score": 20,
       "in_mailto": true
     }
+  },
+  "re-thinkingthefuture.com": {
+    "cached_at": 1796896477.6027708,
+    "result": null
+  },
+  "magazinec.com": {
+    "cached_at": 1796896490.985261,
+    "result": {
+      "email": "hello@magazinec.com",
+      "source": "contact_page",
+      "path": "/contact-us",
+      "score": 9,
+      "in_mailto": false
+    }
+  },
+  "architectureartdesigns.com": {
+    "cached_at": 1796896502.76569,
+    "result": {
+      "email": "contact@architectureartdesigns.com",
+      "source": "article_scraped",
+      "path": "/prodromos-and-desi-residence-by-vardastudio-architects-designers-in-paphos-cyprus/",
+      "score": 9,
+      "in_mailto": false
+    }
+  },
+  "archive.is": {
+    "cached_at": 1796896515.6343708,
+    "result": null
+  },
+  "uniondemocrat.com": {
+    "cached_at": 1796896516.103997,
+    "result": {
+      "email": "editor@uniondemocrat.com",
+      "source": "article_scraped",
+      "path": "/lifestyle/article_adf1df52-d87e-463e-9798-d1d3f44d7e16.html",
+      "score": 18,
+      "in_mailto": true
+    }
+  },
+  "s3da-design.com": {
+    "cached_at": 1796896516.247841,
+    "result": {
+      "email": "hello@s3da-design.com",
+      "source": "article_scraped",
+      "path": "/ibhs-wildfire-ratings/",
+      "score": 14,
+      "in_mailto": true
+    }
+  },
+  "usconstructioncali.com": {
+    "cached_at": 1796896516.3499994,
+    "result": {
+      "email": "info@usconstructioncali.com",
+      "source": "article_scraped",
+      "path": "/wildfire-prepared-home/",
+      "score": 11,
+      "in_mailto": true
+    }
+  },
+  "themortgagereports.com": {
+    "cached_at": 1796896527.0994222,
+    "result": null
+  },
+  "multihousingnews.com": {
+    "cached_at": 1796896527.9693322,
+    "result": null
   }
 }
