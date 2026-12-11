@@ -8978,6 +8978,16 @@
       "action_type": "user_dismissed",
       "url": "https://usconstructioncali.com/wildfire-prepared-home/",
       "note": "auto-sent pitch to info@usconstructioncali.com"
+    },
+    {
+      "date_first_reported": "2026-12-11",
+      "source": "user_dismissed",
+      "title": "Former YouTube Exec Lists California Estate in Clint Eastwood's Tehama Enclave",
+      "score": null,
+      "cluster": null,
+      "action_type": "user_dismissed",
+      "url": "https://www.mansionglobal.com/articles/former-youtube-exec-lists-california-estate-in-clint-eastwoods-tehama-enclave-494e6f1f",
+      "note": "auto-published journal: fire-resistant-luxury-homes-california-retrofit-vs-built-in"
     }
   ],
   "reported": [

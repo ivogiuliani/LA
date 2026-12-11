@@ -5,10 +5,19 @@
   <link href="https://myvilla.la/blog/" rel="alternate" type="text/html"/>
   <link href="https://myvilla.la/feed.xml" rel="self" type="application/atom+xml"/>
   <id>https://myvilla.la/blog/</id>
-  <updated>2026-12-09T00:00:00Z</updated>
+  <updated>2026-12-11T00:00:00Z</updated>
   <author><name>My Villa</name><uri>https://myvilla.la</uri></author>
   <icon>https://myvilla.la/img/logos/apple-touch-icon.png</icon>
   <rights>© My Villa</rights>
+  <entry>
+    <title>Fire-Resistant Luxury Homes in California: Retrofit vs. Built-In</title>
+    <link href="https://myvilla.la/blog/fire-resistant-luxury-homes-california-retrofit-vs-built-in.html" rel="alternate" type="text/html"/>
+    <id>https://myvilla.la/blog/fire-resistant-luxury-homes-california-retrofit-vs-built-in.html</id>
+    <published>2026-12-11T00:00:00Z</published>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <summary>Commissioning in a fire zone? What a Tehama listing reveals about fire-resistant luxury homes in California, and the 12 measures insurers must reward.</summary>
+    <link rel="enclosure" type="image/png" href="https://myvilla.la/blog/assets/img/fire-resistant-luxury-homes-california-retrofit-vs-built-in-hero.png"/>
+  </entry>
   <entry>
     <title>Water-Jet Cut Facades: Luxury Design Craft in Los Angeles</title>
     <link href="https://myvilla.la/blog/water-jet-cut-facades-luxury-design-craft-los-angeles.html" rel="alternate" type="text/html"/>
@@ -269,14 +278,5 @@
     <updated>2026-10-04T00:00:00Z</updated>
     <summary>Can you still buy an insurable home in California? State Farm and Allstate filed to write new policies again in 2026. What underwriters will price first.</summary>
     <link rel="enclosure" type="image/jpeg" href="https://myvilla.la/blog/assets/img/insurable-home-california-state-farm-allstate-reopen-2026-hero.jpg"/>
-  </entry>
-  <entry>
-    <title>Luxury Concrete Homes in Malibu: The $200M Ando Imitation Problem</title>
-    <link href="https://myvilla.la/blog/luxury-concrete-homes-malibu-200m-ando-imitation-problem.html" rel="alternate" type="text/html"/>
-    <id>https://myvilla.la/blog/luxury-concrete-homes-malibu-200m-ando-imitation-problem.html</id>
-    <published>2026-10-02T00:00:00Z</published>
-    <updated>2026-10-02T00:00:00Z</updated>
-    <summary>Planning a house in the Ando mold? Luxury concrete homes in Malibu are copied by image, not craft. What the $200M Paradise Cove record actually priced.</summary>
-    <link rel="enclosure" type="image/jpeg" href="https://myvilla.la/blog/assets/img/luxury-concrete-homes-malibu-200m-ando-imitation-problem-hero.jpg"/>
   </entry>
 </feed>
