@@ -8988,6 +8988,16 @@
       "action_type": "user_dismissed",
       "url": "https://www.mansionglobal.com/articles/former-youtube-exec-lists-california-estate-in-clint-eastwoods-tehama-enclave-494e6f1f",
       "note": "auto-published journal: fire-resistant-luxury-homes-california-retrofit-vs-built-in"
+    },
+    {
+      "date_first_reported": "2026-12-12",
+      "source": "user_dismissed",
+      "title": "Tadao Ando Architecture Archive | 安藤忠雄建築の個人アーカイブ",
+      "score": null,
+      "cluster": null,
+      "action_type": "user_dismissed",
+      "url": "https://tadao-ando-archive.com/",
+      "note": "auto-sent pitch to contact@archdigest.com"
     }
   ],
   "reported": [
