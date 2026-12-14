@@ -610,7 +610,7 @@
     }
   },
   "e-a-a.com": {
-    "cached_at": 1796439966.2726758,
+    "cached_at": 1797240996.5595222,
     "result": null
   },
   "calmatters.org": {
@@ -3035,5 +3035,15 @@
   "thebayareabrief.com": {
     "cached_at": 1797153139.6164627,
     "result": null
+  },
+  "palibuilds.com": {
+    "cached_at": 1797240996.9581072,
+    "result": {
+      "email": "info@palibuilds.com",
+      "source": "article_scraped",
+      "path": "/allstate-in-californias-high-fire-risk-areas-a-homeowner-and-community-guide/",
+      "score": 11,
+      "in_mailto": true
+    }
   }
 }

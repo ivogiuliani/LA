@@ -5,10 +5,19 @@
   <link href="https://myvilla.la/blog/" rel="alternate" type="text/html"/>
   <link href="https://myvilla.la/feed.xml" rel="self" type="application/atom+xml"/>
   <id>https://myvilla.la/blog/</id>
-  <updated>2026-12-11T00:00:00Z</updated>
+  <updated>2026-12-14T00:00:00Z</updated>
   <author><name>My Villa</name><uri>https://myvilla.la</uri></author>
   <icon>https://myvilla.la/img/logos/apple-touch-icon.png</icon>
   <rights>© My Villa</rights>
+  <entry>
+    <title>Malibu Luxury Home Transformation: From 'Ugliest' to $16.5M</title>
+    <link href="https://myvilla.la/blog/malibu-luxury-home-transformation-ugliest-house-16-5m.html" rel="alternate" type="text/html"/>
+    <id>https://myvilla.la/blog/malibu-luxury-home-transformation-ugliest-house-16-5m.html</id>
+    <published>2026-12-14T00:00:00Z</published>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <summary>Renovate or rebuild a dated Malibu house? A Malibu luxury home transformation took the 'ugliest house' to $16.5M. Here is what it teaches about commissioning.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://myvilla.la/blog/assets/img/malibu-luxury-home-transformation-ugliest-house-16-5m-hero.jpg"/>
+  </entry>
   <entry>
     <title>Fire-Resistant Luxury Homes in California: Retrofit vs. Built-In</title>
     <link href="https://myvilla.la/blog/fire-resistant-luxury-homes-california-retrofit-vs-built-in.html" rel="alternate" type="text/html"/>
@@ -269,14 +278,5 @@
     <updated>2026-10-05T00:00:00Z</updated>
     <summary>How is luxury new construction in Malibu priced when it goes to auction? Anacapa tests it: an architect's read on its knoll siting and natural finishes.</summary>
     <link rel="enclosure" type="image/jpeg" href="https://myvilla.la/blog/assets/img/luxury-new-construction-malibu-anacapa-auction-hero.jpg"/>
-  </entry>
-  <entry>
-    <title>Insurable Home in California: State Farm and Allstate Move to Reopen</title>
-    <link href="https://myvilla.la/blog/insurable-home-california-state-farm-allstate-reopen-2026.html" rel="alternate" type="text/html"/>
-    <id>https://myvilla.la/blog/insurable-home-california-state-farm-allstate-reopen-2026.html</id>
-    <published>2026-10-04T00:00:00Z</published>
-    <updated>2026-10-04T00:00:00Z</updated>
-    <summary>Can you still buy an insurable home in California? State Farm and Allstate filed to write new policies again in 2026. What underwriters will price first.</summary>
-    <link rel="enclosure" type="image/jpeg" href="https://myvilla.la/blog/assets/img/insurable-home-california-state-farm-allstate-reopen-2026-hero.jpg"/>
   </entry>
 </feed>

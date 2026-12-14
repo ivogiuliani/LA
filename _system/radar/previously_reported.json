@@ -8998,6 +8998,26 @@
       "action_type": "user_dismissed",
       "url": "https://tadao-ando-archive.com/",
       "note": "auto-sent pitch to contact@archdigest.com"
+    },
+    {
+      "date_first_reported": "2026-12-14",
+      "source": "user_dismissed",
+      "title": "Malibu’s Ugliest House Becomes A $16.5M Masterpiece",
+      "score": null,
+      "cluster": null,
+      "action_type": "user_dismissed",
+      "url": "https://www.e-a-a.com/malibus-ugliest-house-becomes-a-16-5m-masterpiece/",
+      "note": "auto-published journal: malibu-luxury-home-transformation-ugliest-house-16-5m"
+    },
+    {
+      "date_first_reported": "2026-12-14",
+      "source": "user_dismissed",
+      "title": "Allstate in California's High Fire Risk Areas: A Homeowner and Community Guide -",
+      "score": null,
+      "cluster": null,
+      "action_type": "user_dismissed",
+      "url": "https://palibuilds.com/allstate-in-californias-high-fire-risk-areas-a-homeowner-and-community-guide/",
+      "note": "auto-sent pitch to frank@palibuilds.com"
     }
   ],
   "reported": [
