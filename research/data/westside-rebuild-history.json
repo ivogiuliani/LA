@@ -765,5 +765,64 @@
     }
    }
   }
+ },
+ {
+  "retrieved": "2026-12-14",
+  "totals": {
+   "permits_total": 3031,
+   "single_family_dwellings": 2054,
+   "wildfire_rebuild_flagged": 1963,
+   "status": {
+    "In plan check": 1010,
+    "Issued (under construction)": 1879,
+    "Completed (CofO / finaled)": 136,
+    "Withdrawn / inactive": 6
+   },
+   "construction_class": {
+    "Type V (wood-frame)": 2781,
+    "Type I/II (non-combustible)": 13,
+    "Type III/IV (mixed / heavy timber)": 4,
+    "Other": 0,
+    "Not stated": 233
+   }
+  },
+  "by_area": {
+   "Pacific Palisades": {
+    "permits_total": 2459,
+    "status": {
+     "In plan check": 705,
+     "Issued (under construction)": 1638,
+     "Completed (CofO / finaled)": 110,
+     "Withdrawn / inactive": 6
+    }
+   },
+   "Brentwood": {
+    "permits_total": 151,
+    "status": {
+     "In plan check": 74,
+     "Issued (under construction)": 72,
+     "Completed (CofO / finaled)": 5,
+     "Withdrawn / inactive": 0
+    }
+   },
+   "Bel Air / Beverly Crest": {
+    "permits_total": 123,
+    "status": {
+     "In plan check": 97,
+     "Issued (under construction)": 24,
+     "Completed (CofO / finaled)": 2,
+     "Withdrawn / inactive": 0
+    }
+   },
+   "Encino / Tarzana": {
+    "permits_total": 298,
+    "status": {
+     "In plan check": 134,
+     "Issued (under construction)": 145,
+     "Completed (CofO / finaled)": 19,
+     "Withdrawn / inactive": 0
+    }
+   }
+  }
  }
 ]
