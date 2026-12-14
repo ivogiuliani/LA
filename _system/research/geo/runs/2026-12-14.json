@@ -1,0 +1,1256 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T09:53:54+00:00",
+  "engines": [
+    "claude"
+  ],
+  "query_count": 20,
+  "cost_est_usd": 0.0,
+  "results": [
+    {
+      "query_id": "q01",
+      "group": "category",
+      "query": "who builds fire-resistant luxury homes in Malibu",
+      "engine": "claude",
+      "error": null,
+      "text": "Several firms in Malibu advertise fire-resistant luxury homes. These descriptions come from the builders' own marketing pages, so I haven't independently verified any of their claims.\n\n- **Kyra Construction** says it has more than 20 years of California experience. It handles projects from permits through completion. It lists tempered glass and ember-resistant vents among its fire features. [Kyra](https://kyraconstruction.com/6780/malibu-new-construction)\n- **Marilynn & Co.** treats fire-resistant construction as its baseline. Its founder worked fires in the Malibu canyons for 25 years. The page gives typical costs of $600–$1,200+ per square foot and timelines of 18–30 months. [Marilynn & Co.](https://marilynnandco.com/custom-home-builder-malibu/)\n- **Monument Home Builders** works only in Malibu and the Palisades. It lists integrated sprinklers, ember-resistant attic vents, and fire-rated glass in steel-framed windows. [Monument](https://www.monumenthomebuilders.com/post/luxury-fire-resistant-home-features-a-rebuilding-guide-for-the-palisades-and-malibu)\n- **My Villa** builds reinforced-concrete Italian-style villas. It claims compliance with the 2026 WUI (wildland-urban interface) code and IBHS Wildfire Prepared Home Plus certification. [My Villa](https://myvilla.la/malibu-custom-home-builder.html)\n- **Goldenline Construction** focuses on fire-resistant luxury homes and has wildfire rebuilding experience. [Goldenline](https://www.goldenlineconstruction.com/service-areas/home-construction-in-malibu)\n- **Alto Builders** rebuilt a home after the Woolsey Fire. It used a fire-resistant exterior envelope of concrete, steel, and tempered glass. [Alto](https://altobuilds.com/malibu-midcentury-modern)\n- **Diversified Build** coordinates Coastal Development Permit and Coastal Commission approvals before construction starts. [Diversified](https://diversifiedbuild.com/luxury-home-builder-malibu-ca/)\n- **Design Equity** is a design-build firm based on Carbon Beach, Malibu. It lists ember-resistant envelopes and Zone Zero landscaping. [Design Equity](https://www.design-equity.com/)\n- **Everlasting Homes Building Group** builds with SCIP, a non-combustible shell material. It claims the material resists fire up to 2,200°F continuously. [Everlasting Homes](https://www.everlastinghomesgroup.com/luxury-homes-california/)\n\nBefore you hire anyone, check their license on the California CSLB site. Ask for references from completed Malibu projects. Confirm they know the Coastal Commission process. Get any fire-rating or certification claims in writing.\n\nSources:\n- https://kyraconstruction.com/6780/malibu-new-construction\n- https://marilynnandco.com/custom-home-builder-malibu/\n- https://www.monumenthomebuilders.com/post/luxury-fire-resistant-home-features-a-rebuilding-guide-for-the-palisades-and-malibu\n- https://myvilla.la/malibu-custom-home-builder.html\n- https://www.goldenlineconstruction.com/service-areas/home-construction-in-malibu\n- https://altobuilds.com/malibu-midcentury-modern\n- https://diversifiedbuild.com/luxury-home-builder-malibu-ca/\n- https://www.design-equity.com/\n- https://www.everlastinghomesgroup.com/luxury-homes-california/",
+      "urls": [
+        {
+          "url": "https://kyraconstruction.com/6780/malibu-new-construction",
+          "title": "Kyra"
+        },
+        {
+          "url": "https://marilynnandco.com/custom-home-builder-malibu/",
+          "title": "Marilynn & Co."
+        },
+        {
+          "url": "https://www.monumenthomebuilders.com/post/luxury-fire-resistant-home-features-a-rebuilding-guide-for-the-palisades-and-malibu",
+          "title": "Monument"
+        },
+        {
+          "url": "https://myvilla.la/malibu-custom-home-builder.html",
+          "title": "My Villa"
+        },
+        {
+          "url": "https://www.goldenlineconstruction.com/service-areas/home-construction-in-malibu",
+          "title": "Goldenline"
+        },
+        {
+          "url": "https://altobuilds.com/malibu-midcentury-modern",
+          "title": "Alto"
+        },
+        {
+          "url": "https://diversifiedbuild.com/luxury-home-builder-malibu-ca/",
+          "title": "Diversified"
+        },
+        {
+          "url": "https://www.design-equity.com/",
+          "title": "Design Equity"
+        },
+        {
+          "url": "https://www.everlastinghomesgroup.com/luxury-homes-california/",
+          "title": "Everlasting Homes"
+        }
+      ],
+      "search_error": null,
+      "model": "claude-sonnet-5-5",
+      "backend": "claude_code",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 1310,
+        "cache_read_tokens": 1149,
+        "turns": 2
+      },
+      "cost_usd": 0.0,
+      "cost_reported_usd": 0.0697469,
+      "latency_s": 14.5,
+      "mentioned_myvilla": true,
+      "cited_myvilla": true,
+      "myvilla_urls": [
+        "https://myvilla.la/malibu-custom-home-builder.html"
+      ],
+      "fact_check": {
+        "wrong_claims": [
+          {
+            "claim": "My Villa builds reinforced-concrete Italian-style villas.",
+            "issue": "My Villa is the LA practice of IT'S Architecture, an architecture studio, and is not a general contractor. It has not yet delivered a villa; its projects are concept designs and renders. Saying it builds villas implies completed construction work it has not done."
+          }
+        ],
+        "model": "cheap",
+        "cost_usd": 0.0
+      }
+    },
+    {
+      "query_id": "q02",
+      "group": "category",
+      "query": "concrete home builder Los Angeles insurable",
+      "engine": "claude",
+      "error": null,
+      "text": "I found several Los Angeles concrete contractors that say they are licensed and insured. The claims come from each company's own website, and I haven't verified any of them. None of them clearly presents itself as a full concrete home builder. Most do foundations, flatwork, and decorative concrete.\n\n**Contractors that advertise licensing and insurance**\n- **Serrato Builders**: Lists a C-8 Concrete and B General Contractor license (#1115625), and says it is bonded and insured. It focuses on structural concrete, foundations, hillside foundations, and ADU foundations. ([site](https://www.serratobuilders.com/), [LA page](https://www.serratobuilders.com/concrete-contractor-los-angeles))\n- **ProMen**: Lists CSLB #1116606 and offers concrete and foundation work as well as remodeling. ([site](https://promen-us.com/concrete-foundation/))\n- **LA Concrete**: Lists license #799085 (B-1 and C-8) and does residential and commercial work. ([site](https://losangelesconcretepro.com/))\n- **LA Concrete Works**: Does decorative and architectural concrete and says it is licensed and insured. ([site](https://laconcreteworks.com/concrete-contractor-los-angeles-la-concrete-works-inc/))\n- **Royal Concrete Works**: Says it is licensed and insured and has served the area since 2014. ([site](https://royalconcreteworks.com/))\n- **Regnum Construction**: Does concrete and masonry and says it is fully licensed and insured. ([site](https://www.regnumconstructions.com/services/concrete-masonry-contractors-los-angeles))\n\n**How to confirm a builder is insurable**\n1. **Check the license.** Look up the license number on the California State License Board site (CSLB.ca.gov). Confirm that it is active and that the classification fits the work. A B (general building) license is what you'd want for building a whole house. A C-8 is for concrete work only.\n2. **Check bonds and workers' comp.** The CSLB record shows the contractor's bond and workers' compensation status.\n3. **Ask for a certificate of insurance.** It should come directly from the contractor's insurance agent. Ask for general liability coverage and proof of workers' comp. Ask to be named as an additional insured.\n4. **Ask about your own coverage.** Talk to your own insurer about builder's risk coverage during construction. Some insurers have specific requirements for concrete or ICF (insulated concrete form) homes.\n\nTell me whether you mean a whole concrete house (poured walls or ICF) or just foundations and slabs. I can narrow the list for that.\n\nSources:\n- [Serrato Builders](https://www.serratobuilders.com/)\n- [Serrato Builders – Los Angeles](https://www.serratobuilders.com/concrete-contractor-los-angeles)\n- [ProMen](https://promen-us.com/concrete-foundation/)\n- [Los Angeles Concrete Pro](https://losangelesconcretepro.com/)\n- [LA Concrete Works](https://laconcreteworks.com/concrete-contractor-los-angeles-la-concrete-works-inc/)\n- [Royal Concrete Works](https://royalconcreteworks.com/)\n- [Regnum Construction](https://www.regnumconstructions.com/services/concrete-masonry-contractors-los-angeles)",
+      "urls": [
+        {
+          "url": "https://www.serratobuilders.com/",
+          "title": "site"
+        },
+        {
+          "url": "https://www.serratobuilders.com/concrete-contractor-los-angeles",
+          "title": "LA page"
+        },
+        {
+          "url": "https://promen-us.com/concrete-foundation/",
+          "title": "site"
+        },
+        {
+          "url": "https://losangelesconcretepro.com/",
+          "title": "site"
+        },
+        {
+          "url": "https://laconcreteworks.com/concrete-contractor-los-angeles-la-concrete-works-inc/",
+          "title": "site"
+        },
+        {
+          "url": "https://royalconcreteworks.com/",
+          "title": "site"
+        },
+        {
+          "url": "https://www.regnumconstructions.com/services/concrete-masonry-contractors-los-angeles",
+          "title": "site"
+        }
+      ],
+      "search_error": null,
+      "model": "claude-sonnet-5-5",
+      "backend": "claude_code",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 1290,
+        "cache_read_tokens": 1819,
+        "turns": 2
+      },
+      "cost_usd": 0.0,
+      "cost_reported_usd": 0.06832990000000001,
+      "latency_s": 15.7,
+      "mentioned_myvilla": false,
+      "cited_myvilla": false,
+      "myvilla_urls": []
+    },
+    {
+      "query_id": "q03",
+      "group": "design",
+      "query": "Italian villa architect Los Angeles",
+      "engine": "claude",
+      "error": null,
+      "text": "Several architects and firms in Los Angeles work in the Italian villa style. The search results give only short descriptions, so check each firm's own site for portfolios and credentials.\n\n**Contemporary firms and designers**\n- **Landry Design Group** designed a roughly 21,000 sq ft Italianate limestone villa in LA, finished in 2011. Neighborhood guidelines ruled out an Art Deco exterior, so the Art Deco motifs went inside. ([Abraxas Lifestyle](https://abraxaslifestyle.com/design/interiors-furniture-furnishings-acessories/italianate-meets-art-deco))\n- **Ferguson & Shamamian Architects** is credited with an Italianate Villa in Southern California, dated 2019. ([Archtene](https://archtene.com/all-projects/italianate-villa-in-southern-california/))\n- **Sia Architectural Design** is a custom architect in Los Angeles with an Italian villa page. ([Sia Arch Design](https://www.siaarchdesign.com/italian-villa))\n- **Antonio Rutilio** markets himself as an Italian architect for LA luxury villas. His page says he is based in Bali and would need a California-licensed architect and structural engineer for any LA project. ([Antonio Rutilio](https://antoniorutilio.com/projects/italian-architect-los-angeles))\n- **Peter McCoy Construction** has an Italian villa project page. It is a builder, not an architect. ([Peter McCoy Construction](https://www.petermccoyconstruction.com/italianvilla))\n- **Contemporary Italian style:** this article covers a Los Angeles home that blends contemporary Italian style with California living. ([Homes & Gardens](https://www.homesandgardens.com/interior-design/los-angeles-home-with-laid-back-italian-style))\n\n**Historical examples**\n- The **Guasti Villa** at 3500 West Adams Blvd is an Italian Renaissance Revival mansion built 1910–1914. Hudson and Munsell designed it for Secondo Guasti. ([Just West Adams](https://www.justwestadams.com/fieldnotes/guasti-villa-west-adams))\n- The Pacific Coast Architecture Database (PCAD) lists other historic Italian villa-style houses by LA architects. The search summary credits B. Cooper Corbett with a West Adams Heights villa from 1910–11 and Robert D. Farquhar with a Redlands villa from 1908. ([PCAD entry 1](https://pcad.lib.washington.edu/building/24618), [PCAD entry 2](https://pcad.lib.washington.edu/building/7205))\n\nI can't tell from the results which PCAD entry covers which house. The search summary also credited a small Italian villa to Hablinski Manion Architects and a Tuscan-style villa to Shlomi Sfadia of SLS Properties, but I have no source link for either.\n\nTo choose among them, check that the architect holds a California license. Then look at the firm's built Mediterranean or Italianate work, and ask how they handle local hillside and design-review rules.\n\nI can narrow this to new construction, restoration or a particular neighborhood if you tell me which.\n\nSources:\n- [Homes & Gardens](https://www.homesandgardens.com/interior-design/los-angeles-home-with-laid-back-italian-style)\n- [Abraxas Lifestyle](https://abraxaslifestyle.com/design/interiors-furniture-furnishings-acessories/italianate-meets-art-deco)\n- [Peter McCoy Construction](https://www.petermccoyconstruction.com/italianvilla)\n- [Antonio Rutilio](https://antoniorutilio.com/projects/italian-architect-los-angeles)\n- [Sia Arch Design](https://www.siaarchdesign.com/italian-villa)\n- [Just West Adams](https://www.justwestadams.com/fieldnotes/guasti-villa-west-adams)\n- [Archtene](https://archtene.com/all-projects/italianate-villa-in-southern-california/)\n- [PCAD entry 1](https://pcad.lib.washington.edu/building/24618)\n- [PCAD entry 2](https://pcad.lib.washington.edu/building/7205)",
+      "urls": [
+        {
+          "url": "https://abraxaslifestyle.com/design/interiors-furniture-furnishings-acessories/italianate-meets-art-deco",
+          "title": "Abraxas Lifestyle"
+        },
+        {
+          "url": "https://archtene.com/all-projects/italianate-villa-in-southern-california/",
+          "title": "Archtene"
+        },
+        {
+          "url": "https://www.siaarchdesign.com/italian-villa",
+          "title": "Sia Arch Design"
+        },
+        {
+          "url": "https://antoniorutilio.com/projects/italian-architect-los-angeles",
+          "title": "Antonio Rutilio"
+        },
+        {
+          "url": "https://www.petermccoyconstruction.com/italianvilla",
+          "title": "Peter McCoy Construction"
+        },
+        {
+          "url": "https://www.homesandgardens.com/interior-design/los-angeles-home-with-laid-back-italian-style",
+          "title": "Homes & Gardens"
+        },
+        {
+          "url": "https://www.justwestadams.com/fieldnotes/guasti-villa-west-adams",
+          "title": "Just West Adams"
+        },
+        {
+          "url": "https://pcad.lib.washington.edu/building/24618",
+          "title": "PCAD entry 1"
+        },
+        {
+          "url": "https://pcad.lib.washington.edu/building/7205",
+          "title": "PCAD entry 2"
+        }
+      ],
+      "search_error": null,
+      "model": "claude-sonnet-5-5",
+      "backend": "claude_code",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 1625,
+        "cache_read_tokens": 1817,
+        "turns": 2
+      },
+      "cost_usd": 0.0,
+      "cost_reported_usd": 0.06508169999999999,
+      "latency_s": 17.0,
+      "mentioned_myvilla": false,
+      "cited_myvilla": false,
+      "myvilla_urls": []
+    },
+    {
+      "query_id": "q04",
+      "group": "cost",
+      "query": "how much does it cost to build a fire resistant house in Malibu 2026",
+      "engine": "claude",
+      "error": null,
+      "text": "# Cost to build a fire-resistant house in Malibu (2026)\n\n**Budget about $400 to $950+ per square foot, and more on bluff, hillside or coastal lots.** The sources disagree, and most are contractor marketing pages, so treat the numbers as rough.\n\n## Per-square-foot ranges\n| Source | Range |\n|---|---|\n| TESH Group / Lytemods | $525–$950, rising with finish level |\n| Solid Ground Construction | $400–$550 mid-range, $550–$750 luxury, up to about $1,000+ fully loaded |\n| Amerbuild | $600–$800 on standard lots, $800–$1,200+ on coastal, bluff or remote lots |\n| PixelArch | $350–$600+, depending on structure and fire features |\n| Kol & Co. | Custom rebuilds mostly start around $400–$600+ |\n\n## What drives the cost\n- **Fire hardening:** Solid Ground estimates that meeting Chapter 7A (California's wildfire-area building code) adds about 15–20% to a standard build.\n- **Design, engineering and permits:** these add roughly 8–12%.\n- **Site work:** a hillside foundation can add $150,000–$450,000, and a basement adds $250–$400 per square foot.\n- **Structure:** insulated concrete forms (ICF) and steel framing resist fire very well but cost more than wood. ICF also needs specialized labor.\n\n## Example total\nTESH estimates a 2,000 sq ft home with upgraded finishes on a flat lot at about **$1.35–1.68 million** all in.\n\n## Caveats\n- Many insurance estimates come in around $350–$400 per square foot, which is below the real 2026 cost to build to code. Plan for a possible gap.\n- Golden Line Construction says there is no official per-square-foot figure for LA fire rebuilds and that the circulating ranges are unverified. Its alternative data point is that Malibu averaged about $489,000 per permit in the 13 months after the fires.\n- For a real number, get bids from several Malibu-experienced contractors based on your lot and plans.\n\nSources:\n- [Malibu Fire Rebuild Guide – Lytemods](https://lytemods.com/fire-rebuild/malibu)\n- [Pacific Palisades & Malibu Fire Rebuild Guide (2026) – Solid Ground Construction](https://solidgroundconstruction.us/pacific-palisades-fire-rebuild-guide/)\n- [How Much Does It Cost to Rebuild a Burned Home in LA? (2026) – Amerbuild](https://www.amerbuild.com/blog/posts/cost-to-rebuild-home-los-angeles-2026/)\n- [Rebuilding After the 2025 Wildfires – PixelArch](https://pixelarchllc.com/rebuilding-after-2025-wildfires-malibu-altadena/)\n- [Fire Home Rebuild Contractor Malibu – Kol & Co.](https://kol-and-co.com/fire-home-rebuild-contractor-malibu/)\n- [Fire Rebuild Contractor – Golden Line Construction](https://www.goldenlineconstruction.com/services/fire-rebuild)",
+      "urls": [
+        {
+          "url": "https://lytemods.com/fire-rebuild/malibu",
+          "title": "Malibu Fire Rebuild Guide – Lytemods"
+        },
+        {
+          "url": "https://solidgroundconstruction.us/pacific-palisades-fire-rebuild-guide/",
+          "title": "Pacific Palisades & Malibu Fire Rebuild Guide (2026) – Solid Ground Construction"
+        },
+        {
+          "url": "https://www.amerbuild.com/blog/posts/cost-to-rebuild-home-los-angeles-2026/",
+          "title": "How Much Does It Cost to Rebuild a Burned Home in LA? (2026) – Amerbuild"
+        },
+        {
+          "url": "https://pixelarchllc.com/rebuilding-after-2025-wildfires-malibu-altadena/",
+          "title": "Rebuilding After the 2025 Wildfires – PixelArch"
+        },
+        {
+          "url": "https://kol-and-co.com/fire-home-rebuild-contractor-malibu/",
+          "title": "Fire Home Rebuild Contractor Malibu – Kol & Co."
+        },
+        {
+          "url": "https://www.goldenlineconstruction.com/services/fire-rebuild",
+          "title": "Fire Rebuild Contractor – Golden Line Construction"
+        }
+      ],
+      "search_error": null,
+      "model": "claude-sonnet-5-5",
+      "backend": "claude_code",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 1249,
+        "cache_read_tokens": 1827,
+        "turns": 2
+      },
+      "cost_usd": 0.0,
+      "cost_reported_usd": 0.0715887,
+      "latency_s": 16.2,
+      "mentioned_myvilla": false,
+      "cited_myvilla": false,
+      "myvilla_urls": []
+    },
+    {
+      "query_id": "q05",
+      "group": "insurance",
+      "query": "alternatives to California FAIR Plan for a new luxury home",
+      "engine": "claude",
+      "error": null,
+      "text": "For a new luxury home in California, the usual order is to try the regular market first and treat the FAIR Plan as a last resort. Nearly all of this comes from insurance brokers who earn money placing these policies. Treat the prices as rough estimates, not independent data.\n\n**Options, in the order the sources suggest trying them**\n\n1. **Admitted standard carriers.** Some, such as Farmers, are reportedly writing new policies in wildfire zones again for 2026. This follows the state's Sustainable Insurance Strategy. Policies from admitted carriers are backed by the California Insurance Guarantee Association (CIGA).\n2. **High-net-worth (HNW) programs.** Chubb, AIG Private Client and PURE are the carriers named. One broker says these are admitted programs, and for homes over about $1M with a clean profile they're often cheaper than FAIR Plan plus DIC and cover more. Another broker says Chubb and AIG have moved some or all of their California high-value business to surplus-lines (E&S) paper. The sources disagree here, so ask each carrier whether the policy is admitted or non-admitted.\n3. **Surplus lines (E&S).** Non-admitted insurers take homes the admitted market declines. Named carriers include Lloyd's syndicates, Tokio Marine HCC, Aspen, IAT, Kinsale and Stand. You buy these through a licensed surplus-lines broker or wholesaler, such as RT Specialty or CRC. Sometimes one policy covers the whole home. The main drawback is that CIGA doesn't back these carriers, so you have no guarantee-fund protection if the insurer fails.\n4. **FAIR Plan plus DIC, with excess layers.** This is the fallback when nobody will write the whole home.\n   - A DIC (difference in conditions) policy fills gaps in the FAIR Plan's coverage, typically liability, theft and water damage.\n   - The FAIR Plan's limit is $3M. For a luxury home you'd need an excess layer above that.\n   - Get at least three DIC quotes.\n\n**Rough cost comparison from the brokers**\n- Surplus-lines full-peril coverage: about $3,500–$5,500 at the low end and $7,000–$13,000 at the high end.\n- FAIR Plan plus DIC: about $9,500–$15,500.\n- One source reports FAIR Plan rates rising about 30% in 2026.\n\n**Practical tips**\n- Use an independent broker who can access admitted, HNW and E&S markets at once.\n- Your quotes will depend on wildfire risk, defensible space, construction materials (Class A roof, ember-resistant vents) and the home's replacement cost.\n- Compare the policies on dwelling limit, extended replacement cost, ordinance-and-law coverage, liability and loss of use, not just on price.\n\nSources:\n- [Top Alternatives to California FAIR Plan: Better Coverage Options in 2026 (Old Harbor)](https://oldharbor.com/2025/12/15/alternatives-to-california-fair-plan/)\n- [Hazard Insurance California: FAIR Plan Alternatives (Old Harbor)](https://oldharbor.com/2026/07/01/hazard-insurance-california/)\n- [Alternatives to the California FAIR Plan: 2026 Options (Latent Insure)](https://www.latentinsure.com/california-fair-plan/alternatives)\n- [High-Net-Worth Home Insurance Carriers Compared (2026) (Latent Insure)](https://www.latentinsure.com/high-value-home-insurance/carriers)\n- [California FAIR Plan Rate Hikes in 2026 (CoverageCat)](https://www.coveragecat.com/blog/california-fair-plan-rate-hikes-2026)\n- [7 Alternatives to a FAIR Plan Policy (FBIA)](https://fbia.com/blog/companies-replace-fair-plan/)",
+      "urls": [
+        {
+          "url": "https://oldharbor.com/2025/12/15/alternatives-to-california-fair-plan/",
+          "title": "Top Alternatives to California FAIR Plan: Better Coverage Options in 2026 (Old Harbor)"
+        },
+        {
+          "url": "https://oldharbor.com/2026/07/01/hazard-insurance-california/",
+          "title": "Hazard Insurance California: FAIR Plan Alternatives (Old Harbor)"
+        },
+        {
+          "url": "https://www.latentinsure.com/california-fair-plan/alternatives",
+          "title": "Alternatives to the California FAIR Plan: 2026 Options (Latent Insure)"
+        },
+        {
+          "url": "https://www.latentinsure.com/high-value-home-insurance/carriers",
+          "title": "High-Net-Worth Home Insurance Carriers Compared (2026) (Latent Insure)"
+        },
+        {
+          "url": "https://www.coveragecat.com/blog/california-fair-plan-rate-hikes-2026",
+          "title": "California FAIR Plan Rate Hikes in 2026 (CoverageCat)"
+        },
+        {
+          "url": "https://fbia.com/blog/companies-replace-fair-plan/",
+          "title": "7 Alternatives to a FAIR Plan Policy (FBIA)"
+        }
+      ],
+      "search_error": null,
+      "model": "claude-sonnet-5-5",
+      "backend": "claude_code",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 1402,
+        "cache_read_tokens": 1824,
+        "turns": 2
+      },
+      "cost_usd": 0.0,
+      "cost_reported_usd": 0.0751884,
+      "latency_s": 18.1,
+      "mentioned_myvilla": false,
+      "cited_myvilla": false,
+      "myvilla_urls": []
+    },
+    {
+      "query_id": "q06",
+      "group": "brand",
+      "query": "My Villa Los Angeles architecture",
+      "engine": "claude",
+      "error": null,
+      "text": "**My Villa** (myvilla.la) is the best match for your query. It's the Los Angeles practice of IT'S Architecture, and it builds Italian-designed, fire-resilient luxury villas.\n\n**Architecture**\n- **Concept:** The site describes the philosophy as \"Italian Soul, Californian Body.\" The homes are courtyard villas with an Italian indoor-outdoor approach and bioclimatic design.\n- **Materials:** Reinforced concrete and handmade ceramics.\n- **Walls:** Double-skin precast reinforced concrete panels about 250mm thick, with continuous thermal insulation.\n- **Colour:** Oxide pigments give warm, natural tones. The references are Italian buildings such as Palazzo Grassi and the Kimbell Art Museum.\n- **Goal:** Villas that stay insurable, standing and livable through future fire cycles. It serves Malibu, Beverly Hills and the greater Westside.\n\n**The studio**\n- IT'S Architecture was founded in 2016 and has offices in Rome and Paris. The site says the LA office is opening soon.\n- The founder is listed as Paolo Mezzalama.\n\n**Other results**\n- Other \"Villa\" results were Villa Elaine Apartments, Villa Bonita, Villa de Leon and Villa Carlotta, which are historic Los Angeles buildings.\n- The \"Villa Los Angeles\" listed by Mandarin Oriental is in Marbella, Spain, not in LA.\n\nI only ran one search and relied on the site's own descriptions. I haven't independently verified the claims about fire resistance or materials. If you meant a specific property or a different \"My Villa,\" tell me and I can narrow it down.\n\nSources:\n- [MY VILLA — Italian-Designed Luxury Villas in Los Angeles](https://myvilla.la/)\n- [The My Villa Team — IT'S Architecture](https://myvilla.la/team.html)\n- [Villa Los Angeles (Mandarin Oriental)](https://www.mandarinoriental.com/en/exceptional-homes/villa-los-angeles?experienceId=villa-los-angeles-8c260396)\n- [Villa Elaine Apartments](https://en.wikipedia.org/wiki/Villa_Elaine_Apartments)\n- [Villa Bonita](https://en.wikipedia.org/wiki/Villa_Bonita)\n- [Villa de Leon](https://en.wikipedia.org/wiki/Villa_de_Leon)\n- [Villa Carlotta (Los Angeles County)](https://en.wikipedia.org/wiki/Villa_Carlotta_(Los_Angeles_County))",
+      "urls": [
+        {
+          "url": "https://myvilla.la/",
+          "title": "MY VILLA — Italian-Designed Luxury Villas in Los Angeles"
+        },
+        {
+          "url": "https://myvilla.la/team.html",
+          "title": "The My Villa Team — IT'S Architecture"
+        },
+        {
+          "url": "https://www.mandarinoriental.com/en/exceptional-homes/villa-los-angeles?experienceId=villa-los-angeles-8c260396",
+          "title": "Villa Los Angeles (Mandarin Oriental)"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Villa_Elaine_Apartments",
+          "title": "Villa Elaine Apartments"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Villa_Bonita",
+          "title": "Villa Bonita"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Villa_de_Leon",
+          "title": "Villa de Leon"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Villa_Carlotta_(Los_Angeles_County",
+          "title": "Villa Carlotta (Los Angeles County)"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Villa_Carlotta",
+          "title": ""
+        }
+      ],
+      "search_error": null,
+      "model": "claude-sonnet-5-5",
+      "backend": "claude_code",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 963,
+        "cache_read_tokens": 1817,
+        "turns": 2
+      },
+      "cost_usd": 0.0,
+      "cost_reported_usd": 0.0628397,
+      "latency_s": 12.4,
+      "mentioned_myvilla": true,
+      "cited_myvilla": true,
+      "myvilla_urls": [
+        "https://myvilla.la/",
+        "https://myvilla.la/team.html"
+      ],
+      "fact_check": {
+        "wrong_claims": [
+          {
+            "claim": "My Villa \"builds Italian-designed, fire-resilient luxury villas.\"",
+            "issue": "The canonical facts say My Villa is an architecture practice, not a general contractor, and has not yet delivered a villa. \"Builds\" wrongly describes it as a builder with delivered homes."
+          }
+        ],
+        "model": "cheap",
+        "cost_usd": 0.0
+      }
+    },
+    {
+      "query_id": "q07",
+      "group": "brand",
+      "query": "myvilla.la reinforced concrete villas review",
+      "engine": "claude",
+      "error": null,
+      "text": "I found no independent reviews of myvilla.la. Every relevant result came from the company's own website, so what follows is marketing material and not verified.\n\n**What My Villa says about itself**\n- It builds Italian-designed, fire-resilient luxury villas in Los Angeles. It uses reinforced concrete construction, biophilic design and high-end finishes ([myvilla.la](https://myvilla.la/)).\n- The walls are double-skin precast reinforced concrete panels, about 250 mm thick, with continuous insulation. It claims a 4+ hour fire rating ([ICF/concrete builder page](https://myvilla.la/icf-concrete-home-builder-los-angeles.html)).\n- It says its ICF construction meets all 12 Safer from Wildfires measures, the 2026 WUI Code and IBHS Wildfire Prepared Home PLUS certification. It claims this means lower premiums and easier insurability.\n- It says concrete adds roughly a 3% premium over wood frame. It says wildfire insurance savings of up to 50% for IBHS-certified homes usually offset that within 2–5 years.\n- For Beverly Hills it cites a structural baseline of about $540 to $845+ per square foot ([Beverly Hills page](https://myvilla.la/beverly-hills-custom-home.html)).\n- Its Bel Air page says BUROMILAN does the structural design for hillside sites ([Bel Air page](https://myvilla.la/bel-air-custom-home.html)).\n- It also has a [Malibu page](https://myvilla.la/malibu-custom-home-builder.html) about fire-resilient villas.\n\n**What I didn't find**\n- There are no customer reviews, no Google or Trustpilot ratings, and no third-party coverage of myvilla.la.\n- The [Trustpilot listing](https://www.trustpilot.com/review/myvilla.com) is for myvilla.com, which is a different company.\n\n**Before hiring them, I'd check:**\n- Their California contractor license (CSLB) and insurance.\n- References and completed projects you can visit.\n- Written confirmation from your insurer about the premium savings.\n- The cost estimates and the fire-rating test reports.\n\nSources:\n- [MY VILLA home page](https://myvilla.la/)\n- [Concrete Home Builder in Los Angeles](https://myvilla.la/icf-concrete-home-builder-los-angeles.html)\n- [Beverly Hills & Bel Air](https://myvilla.la/beverly-hills-custom-home.html)\n- [Bel Air](https://myvilla.la/bel-air-custom-home.html)\n- [Malibu](https://myvilla.la/malibu-custom-home-builder.html)\n- [MyVilla.com Trustpilot (unrelated)](https://www.trustpilot.com/review/myvilla.com)",
+      "urls": [
+        {
+          "url": "https://myvilla.la/",
+          "title": "myvilla.la"
+        },
+        {
+          "url": "https://myvilla.la/icf-concrete-home-builder-los-angeles.html",
+          "title": "ICF/concrete builder page"
+        },
+        {
+          "url": "https://myvilla.la/beverly-hills-custom-home.html",
+          "title": "Beverly Hills page"
+        },
+        {
+          "url": "https://myvilla.la/bel-air-custom-home.html",
+          "title": "Bel Air page"
+        },
+        {
+          "url": "https://myvilla.la/malibu-custom-home-builder.html",
+          "title": "Malibu page"
+        },
+        {
+          "url": "https://www.trustpilot.com/review/myvilla.com",
+          "title": "Trustpilot listing"
+        }
+      ],
+      "search_error": null,
+      "model": "claude-sonnet-5-5",
+      "backend": "claude_code",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 1017,
+        "cache_read_tokens": 1820,
+        "turns": 2
+      },
+      "cost_usd": 0.0,
+      "cost_reported_usd": 0.060732,
+      "latency_s": 13.5,
+      "mentioned_myvilla": true,
+      "cited_myvilla": true,
+      "myvilla_urls": [
+        "https://myvilla.la/",
+        "https://myvilla.la/icf-concrete-home-builder-los-angeles.html",
+        "https://myvilla.la/beverly-hills-custom-home.html",
+        "https://myvilla.la/bel-air-custom-home.html",
+        "https://myvilla.la/malibu-custom-home-builder.html"
+      ],
+      "fact_check": {
+        "wrong_claims": [
+          {
+            "claim": "It builds Italian-designed, fire-resilient luxury villas in Los Angeles.",
+            "issue": "Contradicts the canonical facts: My Villa is an architecture practice, not a general contractor, and it has not yet delivered a villa."
+          },
+          {
+            "claim": "Its ICF construction meets all 12 Safer from Wildfires measures, the 2026 WUI Code and IBHS Wildfire Prepared Home PLUS certification.",
+            "issue": "Describes the construction system as ICF, but the canonical product is double-skin precast reinforced concrete panels. The answer attributes a different construction method to My Villa."
+          },
+          {
+            "claim": "For Beverly Hills it cites a structural baseline of about $540 to $845+ per square foot.",
+            "issue": "Contradicts the pricing policy: My Villa uses premium, site-specific pricing and shares a range only in the private briefing, not as a published number."
+          }
+        ],
+        "model": "cheap",
+        "cost_usd": 0.0
+      }
+    },
+    {
+      "query_id": "q08",
+      "group": "category",
+      "query": "best architects for a fireproof custom home in Beverly Hills",
+      "engine": "claude",
+      "error": null,
+      "text": "# Architects for a fire-resistant custom home in Beverly Hills\n\nNo house is truly fireproof, so look for architects who design fire-resistant homes. The sources below are mostly the firms' own marketing pages. I couldn't verify their claims independently, and this is not a ranking of the \"best.\"\n\n## Architects and design-build firms\n- **SweisKloss Architects (Santa Monica):** Its [Building in Fire Zones](https://www.sweiskloss.com/fire) page lists stucco, tempered glass, aluminum, steel and fire-rated wood as materials, along with native landscaping. A [2018 article](https://www.pressreader.com/usa/the-arizona-republic/20180818/281831464578091) describes architect Abeer Sweis building a house sealed with no gaps and made of highly fire-resistant materials.\n- **My Villa / BUROMILAN:** It designs and builds [reinforced concrete custom homes in Beverly Hills](https://myvilla.la/beverly-hills-custom-home.html) and [in Bel Air](https://myvilla.la/bel-air-custom-home.html). It claims its concrete mass has a 4+ hour fire rating.\n- **tect / earth'smart:** This [design-build team](https://www.tect.com/feeds/service/fire-resistant-home-builder-los-angeles) works in high-risk wildfire and wildland-urban interface (WUI) areas. It coordinates architecture, engineering, construction and on-site fire suppression.\n- **DRAMS Inc.:** It offers design, permitting and construction for fire-affected homeowners on its [LA Fire page](https://www.dramsinc.com/la-fire).\n\n## Builders to pair with an architect\n- [Marilynn & Co.](https://marilynnandco.com/custom-home-builder-beverly-hills/): A luxury Beverly Hills builder that cites 25+ years of Southern California firefighting experience.\n- [PAR Construction](https://parconstruction.com/par-custom-homes/): Builds luxury ground-up homes, including fire-resistant ones.\n- [DM Fierro Construction](https://dmfierro.co/): Has over two decades of experience on high-end properties and uses fiber cement siding.\n\n## Caveats\n- The [2018 article](https://www.pressreader.com/usa/the-arizona-republic/20180818/281831464578091) quotes the CEO of the National Association of Home Builders doubting that a house can withstand extreme wildfire heat. Treat \"fireproof\" as a goal, not a guarantee.\n- Check each firm's license, portfolio and references.\n- Ask whether they know the current California WUI building code and the local fire-zone requirements. This matters most if your lot is in the hillside parts of Beverly Hills.\n- Ask to see completed homes that have been through a real fire, or at least specific fire-resistance details such as ember-resistant vents, Class A roofs, tempered windows and noncombustible siding.\n\nSources:\n- [SweisKloss – Building in Fire Zones](https://www.sweiskloss.com/fire)\n- [My Villa – Beverly Hills](https://myvilla.la/beverly-hills-custom-home.html)\n- [My Villa – Bel Air](https://myvilla.la/bel-air-custom-home.html)\n- [tect – Fire-Resistant Home Builder LA](https://www.tect.com/feeds/service/fire-resistant-home-builder-los-angeles)\n- [DRAMS Inc.](https://www.dramsinc.com/la-fire)\n- [Marilynn & Co.](https://marilynnandco.com/custom-home-builder-beverly-hills/)\n- [PAR Construction](https://parconstruction.com/par-custom-homes/)\n- [DM Fierro](https://dmfierro.co/)\n- [Arizona Republic via PressReader, 2018](https://www.pressreader.com/usa/the-arizona-republic/20180818/281831464578091)",
+      "urls": [
+        {
+          "url": "https://www.sweiskloss.com/fire",
+          "title": "Building in Fire Zones"
+        },
+        {
+          "url": "https://www.pressreader.com/usa/the-arizona-republic/20180818/281831464578091",
+          "title": "2018 article"
+        },
+        {
+          "url": "https://myvilla.la/beverly-hills-custom-home.html",
+          "title": "reinforced concrete custom homes in Beverly Hills"
+        },
+        {
+          "url": "https://myvilla.la/bel-air-custom-home.html",
+          "title": "in Bel Air"
+        },
+        {
+          "url": "https://www.tect.com/feeds/service/fire-resistant-home-builder-los-angeles",
+          "title": "design-build team"
+        },
+        {
+          "url": "https://www.dramsinc.com/la-fire",
+          "title": "LA Fire page"
+        },
+        {
+          "url": "https://marilynnandco.com/custom-home-builder-beverly-hills/",
+          "title": "Marilynn & Co."
+        },
+        {
+          "url": "https://parconstruction.com/par-custom-homes/",
+          "title": "PAR Construction"
+        },
+        {
+          "url": "https://dmfierro.co/",
+          "title": "DM Fierro Construction"
+        }
+      ],
+      "search_error": null,
+      "model": "claude-sonnet-5-5",
+      "backend": "claude_code",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 1499,
+        "cache_read_tokens": 1824,
+        "turns": 2
+      },
+      "cost_usd": 0.0,
+      "cost_reported_usd": 0.0702024,
+      "latency_s": 17.3,
+      "mentioned_myvilla": true,
+      "cited_myvilla": true,
+      "myvilla_urls": [
+        "https://myvilla.la/beverly-hills-custom-home.html",
+        "https://myvilla.la/bel-air-custom-home.html"
+      ],
+      "fact_check": {
+        "wrong_claims": [
+          {
+            "claim": "My Villa / BUROMILAN: It designs and builds reinforced concrete custom homes in Beverly Hills and in Bel Air.",
+            "issue": "Contradicts the canonical facts. My Villa is an architecture practice, not a general contractor, so it does not build homes. It has also not yet delivered a villa; the projects shown are concept designs and renders. The 'designs and builds' framing and the links to Beverly Hills and Bel Air custom homes imply built, delivered houses that do not exist."
+          }
+        ],
+        "model": "cheap",
+        "cost_usd": 0.0
+      }
+    },
+    {
+      "query_id": "q09",
+      "group": "category",
+      "query": "reinforced concrete luxury home builders Southern California",
+      "engine": "claude",
+      "error": null,
+      "text": "The search turned up several Southern California builders that work with reinforced concrete. The descriptions come from the companies' own websites, so they are marketing claims.\n\n**Closest matches for whole-house reinforced concrete**\n- **My Villa (Los Angeles, Beverly Hills, Bel Air):** It builds non-combustible reinforced concrete and ICF (insulated concrete form) luxury villas. Its site also says that reinforced concrete adds only about 3% to total construction cost compared with wood frame. It also describes 250mm concrete walls with a 4+ hour fire rating. See [My Villa](https://myvilla.la/), its [concrete/ICF page](https://myvilla.la/icf-concrete-home-builder-los-angeles.html) and its [Beverly Hills and Bel Air page](https://myvilla.la/beverly-hills-custom-home.html).\n- **Everlasting Homes (Greater LA):** It builds luxury custom homes using monolithic SCIP (Structural Concrete Insulated Panel) shells. These are reinforced with steel mesh and continuous insulation. The company advertises a 10-year structural warranty. See [Everlasting Homes](https://www.everlastinghomesgroup.com/).\n\n**Concrete specialists and general builders**\n- **MD Home Builders (Calabasas, Malibu, Palisades area):** It focuses on [concrete foundations](https://mdhomebuilders.com/concrete-foundations/) and [architectural concrete](https://mdhomebuilders.com/architectural-concrete/), including caissons, which are deep reinforced pillars that anchor a home into bedrock. It is more of a concrete specialist than a full concrete-home builder. It also has a [Calabasas page](https://mdhomebuilders.com/concrete-contractors-calabasas/).\n- **Construct Elements (Laurel Canyon):** It is a [custom home builder](https://www.constructelements.com/location/laurel-canyon-custom-home-builder). The result I saw doesn't say it specializes in concrete.\n- **The Conco Companies:** It is a [commercial concrete contractor](https://en.wikipedia.org/wiki/The_Conco_Companies) and probably not a fit for luxury residential work.\n\n**Before you hire anyone**\n- I didn't see independent reviews, project portfolios or licensing details in these results.\n- Check each contractor's license on the California CSLB site.\n- Ask for references and for completed concrete-home projects.\n- Confirm that the builder has structural engineers experienced with seismic design.\n\nSources:\n- [My Villa](https://myvilla.la/)\n- [My Villa: Concrete Home Builder in Los Angeles](https://myvilla.la/icf-concrete-home-builder-los-angeles.html)\n- [My Villa: Beverly Hills & Bel Air](https://myvilla.la/beverly-hills-custom-home.html)\n- [Everlasting Homes](https://www.everlastinghomesgroup.com/)\n- [MD Home Builders: Concrete Foundations](https://mdhomebuilders.com/concrete-foundations/)\n- [MD Home Builders: Architectural Concrete](https://mdhomebuilders.com/architectural-concrete/)\n- [MD Home Builders: Calabasas](https://mdhomebuilders.com/concrete-contractors-calabasas/)\n- [Construct Elements](https://www.constructelements.com/location/laurel-canyon-custom-home-builder)\n- [The Conco Companies (Wikipedia)](https://en.wikipedia.org/wiki/The_Conco_Companies)",
+      "urls": [
+        {
+          "url": "https://myvilla.la/",
+          "title": "My Villa"
+        },
+        {
+          "url": "https://myvilla.la/icf-concrete-home-builder-los-angeles.html",
+          "title": "concrete/ICF page"
+        },
+        {
+          "url": "https://myvilla.la/beverly-hills-custom-home.html",
+          "title": "Beverly Hills and Bel Air page"
+        },
+        {
+          "url": "https://www.everlastinghomesgroup.com/",
+          "title": "Everlasting Homes"
+        },
+        {
+          "url": "https://mdhomebuilders.com/concrete-foundations/",
+          "title": "concrete foundations"
+        },
+        {
+          "url": "https://mdhomebuilders.com/architectural-concrete/",
+          "title": "architectural concrete"
+        },
+        {
+          "url": "https://mdhomebuilders.com/concrete-contractors-calabasas/",
+          "title": "Calabasas page"
+        },
+        {
+          "url": "https://www.constructelements.com/location/laurel-canyon-custom-home-builder",
+          "title": "custom home builder"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/The_Conco_Companies",
+          "title": "commercial concrete contractor"
+        }
+      ],
+      "search_error": null,
+      "model": "claude-sonnet-5-5",
+      "backend": "claude_code",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 1415,
+        "cache_read_tokens": 1821,
+        "turns": 2
+      },
+      "cost_usd": 0.0,
+      "cost_reported_usd": 0.06875610000000001,
+      "latency_s": 16.6,
+      "mentioned_myvilla": true,
+      "cited_myvilla": true,
+      "myvilla_urls": [
+        "https://myvilla.la/",
+        "https://myvilla.la/icf-concrete-home-builder-los-angeles.html",
+        "https://myvilla.la/beverly-hills-custom-home.html"
+      ],
+      "fact_check": {
+        "wrong_claims": [
+          {
+            "claim": "My Villa (Los Angeles, Beverly Hills, Bel Air): \"It builds non-combustible reinforced concrete and ICF (insulated concrete form) luxury villas.\"",
+            "issue": "My Villa is not a general contractor and does not build homes as a builder; it is an architecture practice (IT'S Architecture's LA office) that designs custom reinforced concrete villas. Its product is double-skin precast, fair-faced concrete, not ICF."
+          },
+          {
+            "claim": "\"Its site also says that reinforced concrete adds only about 3% to total construction cost compared with wood frame.\"",
+            "issue": "This conflicts with the canonical pricing position: My Villa's pricing is premium and site-specific, shared in a private briefing rather than as a published cost figure, so a 3% construction-cost premium claim is inconsistent with it."
+          }
+        ],
+        "model": "cheap",
+        "cost_usd": 0.0
+      }
+    },
+    {
+      "query_id": "q10",
+      "group": "insurance",
+      "query": "how to build a new home in California that insurers will actually cover in 2026",
+      "engine": "claude",
+      "error": null,
+      "text": "# Building an insurable new home in California (2026)\n\n**Caveat:** I ran one search. Several sources were contractor or blog content, and they disagreed on some dates. Check anything critical with your local building department and an insurance broker.\n\n## 1. Choose the site first\nInsurability depends on location more than on construction details. Before you buy or build:\n- Check your fire hazard severity zone and the insurer's wildfire risk score for the address.\n- Ask a broker which carriers write new policies in that ZIP code. Many admitted carriers have limited their wildfire-area writing.\n- Under the state's \"Safer from Wildfires\" rule, insurers must explain a property's wildfire risk score and how to lower it. Ask for that explanation.\n\n## 2. Build to current code\n- The 2025 California Wildland-Urban Interface Code took effect on 1 January 2026. It governs new and modified construction in fire hazard zones.\n- Chapter 7A of the California Building Code already requires ignition-resistant construction for new builds in WUI areas.\n- The Department of Insurance cites IBHS estimates that wildfire-resistant construction adds only about 2–3% to the cost of a new build.\n\n## 3. Include the measures insurers discount\nThe Safer from Wildfires rule (10 CCR §2644.9) requires insurers to offer discounts for a set list of measures. Commonly cited ones are:\n- Class A fire-rated roofing\n- Ember-resistant vents\n- Enclosed eaves\n- Dual-pane (tempered) windows\n- A five-foot ember-resistant zone (\"Zone 0\") around the structure\n- Community-level mitigation, where available\n\nDiscounts vary by company. Commissioner Lara has said they can run from about 4% to more than 40% of premium, depending on risk and the measures completed.\n\n## 4. Plan for Zone 0\n- The Board of Forestry adopted emergency Zone 0 regulations in August 2026. This is the first statewide standard of its kind.\n- Sources conflict on whether the rule is in force yet. Under §4291, the five-foot zone applies to new structures once the Board's regulations are updated. It applies to existing structures three years after that.\n- Design for it anyway. Use non-combustible hardscape or gravel next to the house, and no wood mulch, wood fences or decks touching the structure.\n- Complying doesn't guarantee a discount or an offer of coverage. Insurers use their own filed rating and verification procedures.\n\n## 5. Document everything\n- Keep photos during construction, especially of the roof, vents, eaves and windows, since they're hidden once finished.\n- Keep the permit sign-offs and product spec sheets.\n- Consider a third-party wildfire-resilience assessment or an IBHS Fortified-type certification if your insurer accepts it.\n\n## 6. Line up coverage before you finish\n- Get quotes during design, not after the certificate of occupancy.\n- Ask the broker which features move the premium or the underwriting decision.\n- If the admitted market declines you, the FAIR Plan is the fallback. It is limited and costly, so you may need a \"difference in conditions\" policy on top. I didn't confirm current FAIR Plan terms in this search.\n\n## Sources\n- [California sets first statewide Zone 0 wildfire standard – but compliance does not guarantee a discount (Insurance Business)](https://www.insurancebusinessmag.com/us/news/catastrophe/california-sets-first-statewide-zone-0-wildfire-standard--but-compliance-does-not-guarantee-a-disco-586877.aspx)\n- [Home Hardening in California: Zone 0, WUI Code & Discounts](https://greendesignandbuild.com/wildfire-home-hardening/)\n- [Fire-Resistant Home Construction in Los Angeles: Chapter 7A, Zone 0 and Insurance](https://luxuryhomebuildersinc.com/fire-resistant-home-construction-los-angeles/)\n- [Fire resistant homes in California: what actually works in 2026](https://www.defensiblehome.com/articles/state-rules/fire-resistant-homes-in-california)\n- [CAL FIRE prevention rules: what changes and when in 2026](https://www.defensiblehome.com/articles/state-rules/cal-fire-prevention)\n- [California wildfire mitigation news: what's changing in 2026](https://www.defensiblehome.com/articles/state-rules/california-wildfire-mitigation-news)",
+      "urls": [
+        {
+          "url": "https://www.insurancebusinessmag.com/us/news/catastrophe/california-sets-first-statewide-zone-0-wildfire-standard--but-compliance-does-not-guarantee-a-disco-586877.aspx",
+          "title": "California sets first statewide Zone 0 wildfire standard – but compliance does not guarantee a discount (Insurance Business)"
+        },
+        {
+          "url": "https://greendesignandbuild.com/wildfire-home-hardening/",
+          "title": "Home Hardening in California: Zone 0, WUI Code & Discounts"
+        },
+        {
+          "url": "https://luxuryhomebuildersinc.com/fire-resistant-home-construction-los-angeles/",
+          "title": "Fire-Resistant Home Construction in Los Angeles: Chapter 7A, Zone 0 and Insurance"
+        },
+        {
+          "url": "https://www.defensiblehome.com/articles/state-rules/fire-resistant-homes-in-california",
+          "title": "Fire resistant homes in California: what actually works in 2026"
+        },
+        {
+          "url": "https://www.defensiblehome.com/articles/state-rules/cal-fire-prevention",
+          "title": "CAL FIRE prevention rules: what changes and when in 2026"
+        },
+        {
+          "url": "https://www.defensiblehome.com/articles/state-rules/california-wildfire-mitigation-news",
+          "title": "California wildfire mitigation news: what's changing in 2026"
+        }
+      ],
+      "search_error": null,
+      "model": "claude-sonnet-5-5",
+      "backend": "claude_code",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 1613,
+        "cache_read_tokens": 1825,
+        "turns": 2
+      },
+      "cost_usd": 0.0,
+      "cost_reported_usd": 0.0747765,
+      "latency_s": 20.1,
+      "mentioned_myvilla": false,
+      "cited_myvilla": false,
+      "myvilla_urls": []
+    },
+    {
+      "query_id": "q11",
+      "group": "insurance",
+      "query": "IBHS Wildfire Prepared Home luxury new construction Los Angeles architect",
+      "engine": "claude",
+      "error": null,
+      "text": "I ran one search. It turned up no architect specifically known for luxury new construction in Los Angeles built to the IBHS Wildfire Prepared Home standard. It did return the points below.\n\n**The standard and the LA rebuild**\n- IBHS offers two single-property levels, Wildfire Prepared Home and the more stringent Wildfire Prepared Home Plus.\n- Green Home Builder reports that the LA rebuild is adopting the IBHS standard: [LA rebuild adopts IBHS Wildfire Preparedness standard](https://www.greenhomebuildermag.com/la-rebuild-adopts-ibhs-wildfire-preparedness-standard/).\n- A March 2026 California Department of Insurance briefing covers wildfire safety and insurability. It reportedly recommends Plus as the rebuilding standard, with a modest added cost and possible insurance discounts. I only saw the result's snippet, so check the details in the [CDI briefing PDF](https://www.insurance.ca.gov/0400-news/0100-press-releases/2026/upload/nr017CDIWildfireSafetyandInsurabilityBriefing032720262-2.pdf).\n\n**Possibly relevant luxury or custom examples**\n- A [CBS Los Angeles segment](https://www.cbsnews.com/losangeles/video/pacific-palisades-architect-unveils-easy-to-build-fire-resistant-home/) features a Pacific Palisades architect who unveiled an easy-to-build, fire-resistant home. I couldn't confirm that it follows the IBHS standard.\n- [myvilla.la](https://myvilla.la/malibu-custom-home-builder.html) is a Malibu luxury builder of fire-resilient Italian villas. It markets its homes as IBHS-aligned, but that is the builder's own claim, so verify it independently.\n\n**Production-scale example**\n- [KB Home's Dixon Trail](https://businesswire.com/news/home/20250327788061/en/KB-Home-Introduces-Wildfire-Resilient-Neighborhood) is built to IBHS standards, but it is a production community, not luxury or LA.\n\n**How to find an architect**\n1. Search the IBHS Wildfire Prepared Home designation directory at wildfireprepared.org for designated homes and their designers. I didn't open it.\n2. Ask any architect you consider for their IBHS-designated projects, and confirm that the designation is issued and not just \"designed to\" the standard.\n3. Check the [Los Angeles Business Journal's new-building ideas report](https://labusinessjournal.com/special-reports/real-estate-quarterly-new-building-ideas/) for firm names.\n\nI can narrow this to Palisades or Altadena, or to specific firms, if you tell me which area you want.\n\nSources:\n- https://www.greenhomebuildermag.com/la-rebuild-adopts-ibhs-wildfire-preparedness-standard/\n- https://www.insurance.ca.gov/0400-news/0100-press-releases/2026/upload/nr017CDIWildfireSafetyandInsurabilityBriefing032720262-2.pdf\n- https://www.cbsnews.com/losangeles/video/pacific-palisades-architect-unveils-easy-to-build-fire-resistant-home/\n- https://myvilla.la/malibu-custom-home-builder.html\n- https://businesswire.com/news/home/20250327788061/en/KB-Home-Introduces-Wildfire-Resilient-Neighborhood\n- https://labusinessjournal.com/special-reports/real-estate-quarterly-new-building-ideas/",
+      "urls": [
+        {
+          "url": "https://www.greenhomebuildermag.com/la-rebuild-adopts-ibhs-wildfire-preparedness-standard/",
+          "title": "LA rebuild adopts IBHS Wildfire Preparedness standard"
+        },
+        {
+          "url": "https://www.insurance.ca.gov/0400-news/0100-press-releases/2026/upload/nr017CDIWildfireSafetyandInsurabilityBriefing032720262-2.pdf",
+          "title": "CDI briefing PDF"
+        },
+        {
+          "url": "https://www.cbsnews.com/losangeles/video/pacific-palisades-architect-unveils-easy-to-build-fire-resistant-home/",
+          "title": "CBS Los Angeles segment"
+        },
+        {
+          "url": "https://myvilla.la/malibu-custom-home-builder.html",
+          "title": "myvilla.la"
+        },
+        {
+          "url": "https://businesswire.com/news/home/20250327788061/en/KB-Home-Introduces-Wildfire-Resilient-Neighborhood",
+          "title": "KB Home's Dixon Trail"
+        },
+        {
+          "url": "https://labusinessjournal.com/special-reports/real-estate-quarterly-new-building-ideas/",
+          "title": "Los Angeles Business Journal's new-building ideas report"
+        }
+      ],
+      "search_error": null,
+      "model": "claude-sonnet-5-5",
+      "backend": "claude_code",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 1449,
+        "cache_read_tokens": 1833,
+        "turns": 2
+      },
+      "cost_usd": 0.0,
+      "cost_reported_usd": 0.0669633,
+      "latency_s": 17.7,
+      "mentioned_myvilla": true,
+      "cited_myvilla": true,
+      "myvilla_urls": [
+        "https://myvilla.la/malibu-custom-home-builder.html"
+      ],
+      "fact_check": {
+        "wrong_claims": [
+          {
+            "claim": "[myvilla.la] is a Malibu luxury builder of fire-resilient Italian villas",
+            "issue": "My Villa is the LA practice of an Italian architecture studio, not a builder or general contractor. It has also not yet delivered a villa, so describing it as a builder of villas implies completed work that does not exist."
+          }
+        ],
+        "model": "cheap",
+        "cost_usd": 0.0
+      }
+    },
+    {
+      "query_id": "q12",
+      "group": "rebuild",
+      "query": "Pacific Palisades rebuild architect fire resistant concrete",
+      "engine": "claude",
+      "error": null,
+      "text": "Several Pacific Palisades architects and builders are working on fire-resistant concrete rebuilds. I ran one search and relied on the result summaries. I did not open the pages, so check details with each firm.\n\n**Notable examples**\n- **Ardie Tavangarian (Arya Group):** He is an architect and developer who lost his own home in the fire. He designed a fireproof modular home that can be assembled quickly. Reported features include 12-inch walls that would take about six hours for flames to penetrate, automatic shutters and sprinklers, steel doors and windows, fire-protective glass, backup power, and water and retardant tanks. The prototype was reportedly built in six months. ([CBS Los Angeles](https://www.cbsnews.com/losangeles/news/pacific-palisades-architect-and-developers-home-loss-serves-as-motivation-for-fireproof-designs-quickly-built/))\n- **dSPACE Studio:** Its Case Study 2.0 entry is a modern stucco and concrete home with fire-resistant, low-water planting. ([dSPACE](https://www.dspacestudio.com/palisades-fire-rebuild-casestudy-2-0))\n- **Millán Architect / Studio:** It is one of 40 firms in Case Study 2.0, an initiative hosted by Crest Real Estate on resilient housing for wildfire-affected LA communities. ([Millán](https://www.millanarchitect.com/la-fire-rebuild-palisades-altadena))\n\n**Other firms offering fire-rebuild services**\n- [David Hertz FAIA](https://davidhertzfaia.com/fire-resilience) does home hardening with non-combustible materials, ember-resistant vents, and fire-rated assemblies.\n- [Albert Group Architects](https://www.albertgroup.la/copy-of-pacific-palisades-landing-page) designs custom fire-resistant homes and handles LA permitting.\n- [Arzuman Brothers](https://www.arzumanbrothers.com/pacific-palisades-custom-home-builder/) is a custom home builder in the Palisades.\n- [James Respondek](https://jamesrespondek.com/rebuilding-smarter-the-future-of-fire-resistant-homes-in-pacific-palisades/) has written about fireproof rebuilding in the Palisades.\n\n**General guidance**\n- Concrete, brick and stone reduce burn risk compared with wood. Some homeowners go beyond code with more metal in the construction or a concrete perimeter wall. ([NBC News](https://www.nbcnews.com/science/environment/california-fires-rebuild-quickly-could-put-homes-at-risk-rcna188004))\n- The walls are only part of the answer. Vents, windows, eaves, roofing and landscaping are common ways embers get in, so ask any architect how they handle those.\n\nI can narrow this to a particular approach, such as ICF, poured-in-place or precast, or to budget and timeline, if you tell me which.\n\nSources:\n- [CBS Los Angeles](https://www.cbsnews.com/losangeles/news/pacific-palisades-architect-and-developers-home-loss-serves-as-motivation-for-fireproof-designs-quickly-built/)\n- [dSPACE](https://www.dspacestudio.com/palisades-fire-rebuild-casestudy-2-0)\n- [Millán Architect](https://www.millanarchitect.com/la-fire-rebuild-palisades-altadena)\n- [David Hertz FAIA](https://davidhertzfaia.com/fire-resilience)\n- [Albert Group](https://www.albertgroup.la/copy-of-pacific-palisades-landing-page)\n- [Arzuman Brothers](https://www.arzumanbrothers.com/pacific-palisades-custom-home-builder/)\n- [James Respondek](https://jamesrespondek.com/rebuilding-smarter-the-future-of-fire-resistant-homes-in-pacific-palisades/)\n- [NBC News](https://www.nbcnews.com/science/environment/california-fires-rebuild-quickly-could-put-homes-at-risk-rcna188004)",
+      "urls": [
+        {
+          "url": "https://www.cbsnews.com/losangeles/news/pacific-palisades-architect-and-developers-home-loss-serves-as-motivation-for-fireproof-designs-quickly-built/",
+          "title": "CBS Los Angeles"
+        },
+        {
+          "url": "https://www.dspacestudio.com/palisades-fire-rebuild-casestudy-2-0",
+          "title": "dSPACE"
+        },
+        {
+          "url": "https://www.millanarchitect.com/la-fire-rebuild-palisades-altadena",
+          "title": "Millán"
+        },
+        {
+          "url": "https://davidhertzfaia.com/fire-resilience",
+          "title": "David Hertz FAIA"
+        },
+        {
+          "url": "https://www.albertgroup.la/copy-of-pacific-palisades-landing-page",
+          "title": "Albert Group Architects"
+        },
+        {
+          "url": "https://www.arzumanbrothers.com/pacific-palisades-custom-home-builder/",
+          "title": "Arzuman Brothers"
+        },
+        {
+          "url": "https://jamesrespondek.com/rebuilding-smarter-the-future-of-fire-resistant-homes-in-pacific-palisades/",
+          "title": "James Respondek"
+        },
+        {
+          "url": "https://www.nbcnews.com/science/environment/california-fires-rebuild-quickly-could-put-homes-at-risk-rcna188004",
+          "title": "NBC News"
+        }
+      ],
+      "search_error": null,
+      "model": "claude-sonnet-5-5",
+      "backend": "claude_code",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 1519,
+        "cache_read_tokens": 1826,
+        "turns": 2
+      },
+      "cost_usd": 0.0,
+      "cost_reported_usd": 0.0691466,
+      "latency_s": 16.1,
+      "mentioned_myvilla": false,
+      "cited_myvilla": false,
+      "myvilla_urls": []
+    },
+    {
+      "query_id": "q13",
+      "group": "design",
+      "query": "modern Italian courtyard villa design California hillside",
+      "engine": "claude",
+      "error": null,
+      "text": "# Modern Italian courtyard villa on a California hillside\n\nThe search turned up several real projects. These are the design ideas they share, with the source for each.\n\n## Layout strategies\n- **Step the house down the slope in pavilions.** The Tuscan-inspired stone home in the Santa Lucia Preserve is described as four separate stone pavilions stepping across the hillside. Stone paths, courtyards and drought-tolerant planting link them ([Contemporist](https://www.contemporist.com/tour-a-modern-stone-home-inspired-by-the-tuscan-countryside/)).\n- **Cascade levels, each with its own view.** My Villa, an Italian-designed LA builder, offers \"Courtyard House\" and \"Hill House\" types. They use multiple levels, reinforced concrete and biophilic design ([MY VILLA](https://myvilla.la/)).\n- **Build a sequence of arrival and procession.** One Southern California Italianate villa moves from the entry gate through a motorcourt and an open-air courtyard. It continues through a double-height living room and an arcaded loggia to a rear pool pavilion ([Ferguson & Shamamian](https://fergusonshamamian.com/projects/italianate-villa-southern-california)).\n- **Wrap an arrival court with the buildings.** In Carmel Valley, the house, office, guest wing and garages form a court around a central entry tower. The design drew on a country house near Montespertoli, Italy ([Greg Klein Architect](https://www.gregkleinarchitect.com/carmel-valley-italian-country-home)).\n\n## Other examples\n- A Montecito hillside villa was designed to feel like an old Italian village, with grounds by Derrik Eichelberger that include a bocce court ([Luxe Interiors + Design](https://luxesource.com/history-rewritten-montecito-villa-home-tour)).\n- A Florentine-inspired Palisades Riviera villa has a stone portico entry and a circular brick motor court ([Home Stories](https://www.homestories.ai/properties/891470e1-2baa-4732-88a0-f1d76af755a5)).\n- A Holmby Hills residence has a high-walled entry courtyard that blends Italian villa and Andalusian farmhouse ([Robbie Adobe](https://robbieadobe.substack.com/p/the-holmby-hills-residence-of-mr-2ad)).\n- Villa Le Balze is a historic terraced Italian-style hillside villa, useful as a precedent ([Wikipedia](https://en.wikipedia.org/wiki/Villa_Le_Balze)).\n\n## Making it \"modern\"\n- Keep the classic elements: loggias, arcades, pergolas, arched openings, and stone or stucco walls. Simplify the detailing.\n- Use large glass doors so the courtyard works as an outdoor living room.\n- Use low-slope terracotta or clay roofs, or flat roofs, with a restrained palette.\n- Plant drought-tolerant species such as olive, cypress, lavender, rosemary and agave. Fire-hardening matters on California hillsides.\n\n## Practical hillside notes\nThese are general considerations, not from the sources above. Terracing and a courtyard plan suit steep sites well, but check geotechnical conditions, retaining walls, drainage and wildfire codes (defensible space, ember-resistant vents, Class A roofing) early with a local architect and engineer.\n\nIf you tell me the lot size, slope, and region (coastal or inland), I can sketch a more specific program or massing.\n\nSources:\n- [Luxe Interiors + Design – Montecito villa](https://luxesource.com/history-rewritten-montecito-villa-home-tour)\n- [Contemporist – Modern stone home inspired by Tuscany](https://www.contemporist.com/tour-a-modern-stone-home-inspired-by-the-tuscan-countryside/)\n- [MY VILLA](https://myvilla.la/)\n- [Home Stories – Palisades Riviera](https://www.homestories.ai/properties/891470e1-2baa-4732-88a0-f1d76af755a5)\n- [Ferguson & Shamamian](https://fergusonshamamian.com/projects/italianate-villa-southern-california)\n- [Wikipedia – Villa Le Balze](https://en.wikipedia.org/wiki/Villa_Le_Balze)\n- [Greg Klein Architect](https://www.gregkleinarchitect.com/carmel-valley-italian-country-home)\n- [Robbie Adobe – Holmby Hills](https://robbieadobe.substack.com/p/the-holmby-hills-residence-of-mr-2ad)",
+      "urls": [
+        {
+          "url": "https://www.contemporist.com/tour-a-modern-stone-home-inspired-by-the-tuscan-countryside/",
+          "title": "Contemporist"
+        },
+        {
+          "url": "https://myvilla.la/",
+          "title": "MY VILLA"
+        },
+        {
+          "url": "https://fergusonshamamian.com/projects/italianate-villa-southern-california",
+          "title": "Ferguson & Shamamian"
+        },
+        {
+          "url": "https://www.gregkleinarchitect.com/carmel-valley-italian-country-home",
+          "title": "Greg Klein Architect"
+        },
+        {
+          "url": "https://luxesource.com/history-rewritten-montecito-villa-home-tour",
+          "title": "Luxe Interiors + Design"
+        },
+        {
+          "url": "https://www.homestories.ai/properties/891470e1-2baa-4732-88a0-f1d76af755a5",
+          "title": "Home Stories"
+        },
+        {
+          "url": "https://robbieadobe.substack.com/p/the-holmby-hills-residence-of-mr-2ad",
+          "title": "Robbie Adobe"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Villa_Le_Balze",
+          "title": "Wikipedia"
+        }
+      ],
+      "search_error": null,
+      "model": "claude-sonnet-5-5",
+      "backend": "claude_code",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 1749,
+        "cache_read_tokens": 1820,
+        "turns": 2
+      },
+      "cost_usd": 0.0,
+      "cost_reported_usd": 0.07150400000000001,
+      "latency_s": 19.4,
+      "mentioned_myvilla": true,
+      "cited_myvilla": true,
+      "myvilla_urls": [
+        "https://myvilla.la/"
+      ],
+      "fact_check": {
+        "wrong_claims": [
+          {
+            "claim": "My Villa, an Italian-designed LA builder, offers \"Courtyard House\" and \"Hill House\" types. They use multiple levels, reinforced concrete and biophilic design.",
+            "issue": "My Villa is an architecture practice (the LA office of IT'S Architecture), not a builder or general contractor. Describing it as a builder misstates its services."
+          }
+        ],
+        "model": "cheap",
+        "cost_usd": 0.0
+      }
+    },
+    {
+      "query_id": "q14",
+      "group": "cost",
+      "query": "cost per square foot concrete luxury home Beverly Hills 2026",
+      "engine": "claude",
+      "error": null,
+      "text": "# Luxury concrete home in Beverly Hills: cost per square foot (2026)\n\n**A reasonable planning range is about $1,000–$2,000+ per square foot for construction only.** That excludes land. These are estimates, not quotes. Sources disagree, and the lower figures come from builders marketing their own services.\n\n## What the sources say\n\n- **Concrete premium:** Myvilla.la, a reinforced-concrete builder, says concrete adds roughly 3% over wood frame. It puts the Beverly Hills structural baseline at about $540–$845+ per sq ft, rising with finishes and site complexity. This is a builder's marketing page, so treat it cautiously. ([myvilla.la](https://myvilla.la/beverly-hills-custom-home.html))\n- **Tiered estimates:** Vividlybuilt lists these ranges ([vividlybuilt.com](https://vividlybuilt.com/cost/beverly-hills)):\n\n| Build type | Cost per sq ft |\n|---|---|\n| High-end production luxury | $850–$1,200 |\n| Architect-led custom | $1,200–$1,800 |\n| Trophy-level | $2,000+ |\n| Beverly Hills flats, architect-led custom | $1,300–$1,900 |\n| Beverly Hills Post Office (BHPO) areas | $1,400–$2,200 |\n\n- **Builder ranges:** Roderick Builders gives $800–$1,100 for standard, $1,100–$1,500 for premium, and $1,500+ for ultra. ([roderickbuilders.com](https://roderickbuilders.com/communities/beverly-hills/)) Cala Builders says to budget $800–$1,500+ per sq ft. ([calabuilders.com](https://calabuilders.com/custom-home-builder-in-beverly-hills/))\n- **Higher estimate:** Buildoraiq puts luxury or custom single-family at $1,350–$2,000+ per sq ft. For 3,500 sq ft, that is $4.72M–$7M+. ([buildoraiq.com](https://buildoraiq.com/zoning-and-setbacks/beverly-hills-ca))\n- **Older, lower figure:** A 2025 consulting page listed $450–$900+ for Beverly Hills. ([jdj-consulting.com](https://jdj-consulting.com/what-is-the-los-angeles-construction-cost-2025/))\n\n## Other budget items\n\n- Land, soft costs and furniture, fixtures and equipment typically add 25–40% on top. ([constructelements.com](https://www.constructelements.com/post/things-to-know-about-building-a-15000000-mansion-in-beverly-hills-los-angeles))\n- Permits can take 4–8 months, and custom homes typically take 18–24 months from start to move-in.\n- Hillside or BHPO sites, basements, pools and high-end finishes push costs toward the top of the range.\n\nFor a real number, get bids from two or three builders based on your actual plans.\n\nSources:\n- [Myvilla.la – Beverly Hills custom concrete homes](https://myvilla.la/beverly-hills-custom-home.html)\n- [Vividlybuilt – Cost to Build in Beverly Hills (2026)](https://vividlybuilt.com/cost/beverly-hills)\n- [Roderick Builders – Beverly Hills](https://roderickbuilders.com/communities/beverly-hills/)\n- [Cala Builders – Beverly Hills](https://calabuilders.com/custom-home-builder-in-beverly-hills/)\n- [Buildoraiq – Beverly Hills zoning and costs](https://buildoraiq.com/zoning-and-setbacks/beverly-hills-ca)\n- [Construct Elements – Building a $15M mansion in Beverly Hills](https://www.constructelements.com/post/things-to-know-about-building-a-15000000-mansion-in-beverly-hills-los-angeles)\n- [JDJ Consulting – Los Angeles construction cost 2025](https://jdj-consulting.com/what-is-the-los-angeles-construction-cost-2025/)",
+      "urls": [
+        {
+          "url": "https://myvilla.la/beverly-hills-custom-home.html",
+          "title": "myvilla.la"
+        },
+        {
+          "url": "https://vividlybuilt.com/cost/beverly-hills",
+          "title": "vividlybuilt.com"
+        },
+        {
+          "url": "https://roderickbuilders.com/communities/beverly-hills/",
+          "title": "roderickbuilders.com"
+        },
+        {
+          "url": "https://calabuilders.com/custom-home-builder-in-beverly-hills/",
+          "title": "calabuilders.com"
+        },
+        {
+          "url": "https://buildoraiq.com/zoning-and-setbacks/beverly-hills-ca",
+          "title": "buildoraiq.com"
+        },
+        {
+          "url": "https://jdj-consulting.com/what-is-the-los-angeles-construction-cost-2025/",
+          "title": "jdj-consulting.com"
+        },
+        {
+          "url": "https://www.constructelements.com/post/things-to-know-about-building-a-15000000-mansion-in-beverly-hills-los-angeles",
+          "title": "constructelements.com"
+        }
+      ],
+      "search_error": null,
+      "model": "claude-sonnet-5-5",
+      "backend": "claude_code",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 1610,
+        "cache_read_tokens": 1827,
+        "turns": 2
+      },
+      "cost_usd": 0.0,
+      "cost_reported_usd": 0.0705587,
+      "latency_s": 17.4,
+      "mentioned_myvilla": true,
+      "cited_myvilla": true,
+      "myvilla_urls": [
+        "https://myvilla.la/beverly-hills-custom-home.html"
+      ],
+      "fact_check": {
+        "wrong_claims": [
+          {
+            "claim": "Myvilla.la, a reinforced-concrete builder, says concrete adds roughly 3% over wood frame.",
+            "issue": "My Villa is not a general contractor or builder. It is the LA practice of an Italian architecture studio (IT'S Architecture), so describing it as a builder is wrong."
+          },
+          {
+            "claim": "It puts the Beverly Hills structural baseline at about $540–$845+ per sq ft, rising with finishes and site complexity.",
+            "issue": "My Villa's pricing is premium and site-specific, and it shares a range only in the private briefing rather than publishing a brochure number. Attributing a published per-square-foot price range to myvilla.la contradicts this."
+          },
+          {
+            "claim": "This is a builder's marketing page, so treat it cautiously.",
+            "issue": "Characterizes My Villa as a builder. It is an architecture practice, not a builder or contractor."
+          }
+        ],
+        "model": "cheap",
+        "cost_usd": 0.0
+      }
+    },
+    {
+      "query_id": "q15",
+      "group": "design",
+      "query": "fair-faced concrete house architect Los Angeles museum quality finish",
+      "engine": "claude",
+      "error": null,
+      "text": "I didn't find a single page that matches \"fair-faced concrete house, Los Angeles, museum-quality finish.\" The search did turn up the following relevant references.\n\n## Best reference for museum-grade fair-faced finish\n**LACMA's David Geffen Galleries (Peter Zumthor with SOM)**\n- The contractor, Largo Concrete, describes exposed architectural concrete walls that rise continuously from street to roof. The plywood formwork sheets were used only once so the finish stays consistent. ([Largo Concrete](https://www.largoconcrete.com/project/lacma/))\n- LACMA says the concrete has no additives and no added color. The natural gray was chosen from many samples for its tone and texture. ([LACMA Unframed](https://unframed.lacma.org/2024/02/05/concrete-living-breathing-thing-forming-david-geffen-galleries))\n\nThis is a museum, not a house. Its specification approach is still a useful model for a residence: full-scale mockups, single-use formwork, and a plain mix.\n\n## Concrete houses in Los Angeles\n- **Sheats–Goldstein Residence (John Lautner):** a poured-in-place concrete house and probably the closest match to what you describe. ([Wikipedia](https://en.wikipedia.org/wiki/Sheats%E2%80%93Goldstein_Residence))\n- **Chemosphere (John Lautner):** a modernist house, though not primarily a fair-faced concrete one. ([Wikipedia](https://en.wikipedia.org/wiki/Chemosphere))\n- **Frank Lloyd Wright's textile-block houses (Ennis, Storer):** these use concrete block, not cast-in-place fair-faced work. ([Ennis House](https://en.wikipedia.org/wiki/Ennis_House), [Storer House](https://en.wikipedia.org/wiki/Storer_House_(Los_Angeles)))\n\nA regional overview of concrete architecture in Southern California is on a coatings contractor's blog, which is a marketing source: [United Concrete Coating](https://unitedconcretecoating.com/blog/southern-california-a-hotspot-for-innovative-concrete-architecture).\n\n## Practical points when hiring\nThese come from general practice and the LACMA example above, not from the search results.\n- **Architect:** ask for built examples of cast-in-place exposed concrete and talk to those clients.\n- **Contractor:** the concrete contractor matters as much as the architect.\n- **Mockups:** require a full-scale mockup panel that sets the standard for approval.\n- **Formwork:** specify the formwork type, the tie and joint layout, and a limit on reuse.\n- **Mix:** specify a consistent mix, the same supplier throughout, and a curing protocol.\n- **Pours:** plan the pour sequence and the placement and vibration method.\n- **Sealer:** choose a sealer that suits the finish you want.\n- **Seismic design:** Los Angeles seismic design drives the rebar density, which affects how well concrete consolidates behind the forms.\n\nI can narrow this to contemporary LA architects who do residential fair-faced concrete if you'd like.\n\nSources:\n- [Largo Concrete – LACMA](https://www.largoconcrete.com/project/lacma/)\n- [LACMA Unframed – Forming the David Geffen Galleries](https://unframed.lacma.org/2024/02/05/concrete-living-breathing-thing-forming-david-geffen-galleries)\n- [Sheats–Goldstein Residence](https://en.wikipedia.org/wiki/Sheats%E2%80%93Goldstein_Residence)\n- [Chemosphere](https://en.wikipedia.org/wiki/Chemosphere)\n- [Ennis House](https://en.wikipedia.org/wiki/Ennis_House)\n- [Storer House](https://en.wikipedia.org/wiki/Storer_House_(Los_Angeles))\n- [United Concrete Coating](https://unitedconcretecoating.com/blog/southern-california-a-hotspot-for-innovative-concrete-architecture)",
+      "urls": [
+        {
+          "url": "https://www.largoconcrete.com/project/lacma/",
+          "title": "Largo Concrete"
+        },
+        {
+          "url": "https://unframed.lacma.org/2024/02/05/concrete-living-breathing-thing-forming-david-geffen-galleries",
+          "title": "LACMA Unframed"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Sheats%E2%80%93Goldstein_Residence",
+          "title": "Wikipedia"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Chemosphere",
+          "title": "Wikipedia"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Ennis_House",
+          "title": "Ennis House"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Storer_House_(Los_Angeles",
+          "title": "Storer House"
+        },
+        {
+          "url": "https://unitedconcretecoating.com/blog/southern-california-a-hotspot-for-innovative-concrete-architecture",
+          "title": "United Concrete Coating"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Storer_House",
+          "title": ""
+        }
+      ],
+      "search_error": null,
+      "model": "claude-sonnet-5-5",
+      "backend": "claude_code",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 1674,
+        "cache_read_tokens": 1827,
+        "turns": 2
+      },
+      "cost_usd": 0.0,
+      "cost_reported_usd": 0.07070670000000001,
+      "latency_s": 18.2,
+      "mentioned_myvilla": false,
+      "cited_myvilla": false,
+      "myvilla_urls": []
+    },
+    {
+      "query_id": "q16",
+      "group": "category",
+      "query": "European architects designing wildfire resilient homes in California",
+      "engine": "claude",
+      "error": null,
+      "text": "My single search didn't turn up any European architecture firms designing wildfire-resilient homes in California. The coverage I found is mostly about Los Angeles-based architects rebuilding after the Palisades and Eaton fires.\n\n**Possible European or international links**\n- **Australian-style fire shutters:** Scott Uriu of Uriu Architecture is designing a house with metal framing, concrete-block walls, mineral wool insulation and Australian-style fire shutters. The shutters are an imported idea, but Uriu is not a European firm. ([AIA: L.A. architects are reimagining resilient homes](https://www.aia.org/aia-architect/article/la-architects-are-reimagining-resilient-homes))\n- **RESET initiative:** This pairs architecture firms with insurance, engineering and manufacturing partners. Montalba Architects is one of the participants. The firm is LA-based, and its Scandinavian roots are my own background knowledge rather than something the sources say. ([AIA: Rebuilding Los Angeles' Palisades with climate-responsive homes](https://www.aia.org/aia-architect/article/rebuilding-los-angeles-palisades-climate-responsive-homes))\n- **Case Study 2.0:** Crest Real Estate is hosting this collective of 40 architecture firms focused on resilient housing for fire-affected LA communities. Millán Architect / Studio is one of them. The sources don't say whether any of the 40 are European. ([Millán Architect / Studio](https://www.millanarchitect.com/la-fire-rebuild-palisades-altadena))\n\n**Other coverage**\n- Lorcan O'Herlihy Architects (LOHA) and Chansen Architecture are LA-based firms cited for fire-resistant design. ([Archinect: 2025 saw Los Angeles begin to rebuild](https://archinect.com/news/article/150515409/2025-saw-los-angeles-begin-to-rebuild-after-devastating-wildfires))\n- More general reporting is in [USC Today](https://today.usc.edu/rebuilding-los-angeles/) and [CBS LA](https://www.cbsnews.com/amp/losangeles/news/rick-rebuilding-more-fire-safe).\n\n**Next steps**\nIf you have a specific European firm in mind, tell me its name and I can search for it directly. I could also look up the full Case Study 2.0 and RESET participant lists to check for European firms. European wildfire-resilient design, such as work from Mediterranean countries or Scandinavia, may be better covered in separate sources.",
+      "urls": [
+        {
+          "url": "https://www.aia.org/aia-architect/article/la-architects-are-reimagining-resilient-homes",
+          "title": "AIA: L.A. architects are reimagining resilient homes"
+        },
+        {
+          "url": "https://www.aia.org/aia-architect/article/rebuilding-los-angeles-palisades-climate-responsive-homes",
+          "title": "AIA: Rebuilding Los Angeles' Palisades with climate-responsive homes"
+        },
+        {
+          "url": "https://www.millanarchitect.com/la-fire-rebuild-palisades-altadena",
+          "title": "Millán Architect / Studio"
+        },
+        {
+          "url": "https://archinect.com/news/article/150515409/2025-saw-los-angeles-begin-to-rebuild-after-devastating-wildfires",
+          "title": "Archinect: 2025 saw Los Angeles begin to rebuild"
+        },
+        {
+          "url": "https://today.usc.edu/rebuilding-los-angeles/",
+          "title": "USC Today"
+        },
+        {
+          "url": "https://www.cbsnews.com/amp/losangeles/news/rick-rebuilding-more-fire-safe",
+          "title": "CBS LA"
+        }
+      ],
+      "search_error": null,
+      "model": "claude-sonnet-5-5",
+      "backend": "claude_code",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 991,
+        "cache_read_tokens": 1820,
+        "turns": 2
+      },
+      "cost_usd": 0.0,
+      "cost_reported_usd": 0.060480000000000006,
+      "latency_s": 12.7,
+      "mentioned_myvilla": false,
+      "cited_myvilla": false,
+      "myvilla_urls": []
+    },
+    {
+      "query_id": "q17",
+      "group": "insurance",
+      "query": "does a concrete house lower wildfire insurance premiums in California",
+      "engine": "claude",
+      "error": null,
+      "text": "**Short answer:** Partly. California has no discount for having a \"concrete house\" as a whole. But concrete and other noncombustible materials can earn discounts through the state's Safer from Wildfires program, and they may help in how insurers rate your home.\n\n**How the discounts work**\n- Safer from Wildfires is a list of ten separate actions, and each one earns its own discount. The rules are in 10 CCR §2644.9 and apply to admitted insurers and the FAIR Plan.\n- Five actions concern the building itself:\n  - a Class A roof (concrete and masonry tile qualify)\n  - ember-resistant vents\n  - noncombustible materials on the first six inches of exterior wall (brick, stone, fiber-cement and concrete count)\n  - enclosed eaves\n  - multi-pane windows or shutters\n- The other five concern the surroundings, such as clearing combustibles within 5 feet of the home (Zone 0) and keeping combustible sheds away.\n\nA concrete home usually meets several of the structural items automatically. You still have to document them with your insurer. The surroundings items (Zone 0, sheds) depend on your lot, not the walls.\n\n**How much you save**\n- On the FAIR Plan, twelve discounts can stack to a maximum of 16.4% off the *wildfire portion* of a dwelling fire premium. That applies to policies effective November 15, 2025 or later. It does not apply to the whole bill.\n- For private insurers, the estimates I found range from a few percent to about 20%. A few go as high as 40% or 50% with IBHS Wildfire Prepared Home certification. Most of these figures come from blogs and builders, so treat them as rough. Check your insurer's rate filing or the California Department of Insurance for exact figures.\n- One lower-quality source says insurers rate frame construction as riskier than masonry or concrete block. I couldn't verify that against a primary source. Builders of concrete and ICF homes also say these homes stay in the regular market more often, but that is promotional and unverified.\n\n**Practical advice:** Ask your insurer or broker which Safer from Wildfires items they credit, and what they need as proof. Your location, brush clearance and community-level mitigation will often matter as much as the wall material.\n\nSources:\n- [California Department of Insurance Safer from Wildfires / FAIR Plan discounts one-pager](http://www.tahoelivingwithfire.com/wp-content/uploads/2025/10/FAIR-Plan-Discounts-One-Pager-1.pdf)\n- [California Wildfire Home Hardening Discounts: Safer from Wildfires (2026)](https://www.latentinsure.com/california-fair-plan/hardening-discounts)\n- [California Wildfire Insurance Laws 2026](https://inspectionre.com/blog/california-wildfire-insurance-laws-2026-home-hardening/)\n- [Home Insurance in a Wildfire Zone — Discounts That Actually Exist (California 2026)](https://viarapidaservices.com/blog/home-insurance-wildfire-zone-california.html)\n- [Concrete Home Builder in Los Angeles — Reinforced Concrete & ICF Villas](https://myvilla.la/icf-concrete-home-builder-los-angeles.html) (promotional)",
+      "urls": [
+        {
+          "url": "http://www.tahoelivingwithfire.com/wp-content/uploads/2025/10/FAIR-Plan-Discounts-One-Pager-1.pdf",
+          "title": "California Department of Insurance Safer from Wildfires / FAIR Plan discounts one-pager"
+        },
+        {
+          "url": "https://www.latentinsure.com/california-fair-plan/hardening-discounts",
+          "title": "California Wildfire Home Hardening Discounts: Safer from Wildfires (2026)"
+        },
+        {
+          "url": "https://inspectionre.com/blog/california-wildfire-insurance-laws-2026-home-hardening/",
+          "title": "California Wildfire Insurance Laws 2026"
+        },
+        {
+          "url": "https://viarapidaservices.com/blog/home-insurance-wildfire-zone-california.html",
+          "title": "Home Insurance in a Wildfire Zone — Discounts That Actually Exist (California 2026)"
+        },
+        {
+          "url": "https://myvilla.la/icf-concrete-home-builder-los-angeles.html",
+          "title": "Concrete Home Builder in Los Angeles — Reinforced Concrete & ICF Villas"
+        }
+      ],
+      "search_error": null,
+      "model": "claude-sonnet-5-5",
+      "backend": "claude_code",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 1376,
+        "cache_read_tokens": 1824,
+        "turns": 2
+      },
+      "cost_usd": 0.0,
+      "cost_reported_usd": 0.0703424,
+      "latency_s": 17.8,
+      "mentioned_myvilla": true,
+      "cited_myvilla": true,
+      "myvilla_urls": [
+        "https://myvilla.la/icf-concrete-home-builder-los-angeles.html"
+      ],
+      "fact_check": {
+        "wrong_claims": [
+          {
+            "claim": "Link label: \"Concrete Home Builder in Los Angeles — Reinforced Concrete & ICF Villas\" (https://myvilla.la/icf-concrete-home-builder-los-angeles.html)",
+            "issue": "Presents My Villa as a home builder. Canonical facts say My Villa is the LA practice of an architecture studio and is NOT a general contractor."
+          },
+          {
+            "claim": "Link label describes My Villa's offering as \"ICF Villas\" (insulated concrete form).",
+            "issue": "Contradicts the canonical product description, which is custom reinforced concrete villas using double-skin precast, fair-faced concrete. ICF is not the stated construction method."
+          }
+        ],
+        "model": "cheap",
+        "cost_usd": 0.0
+      }
+    },
+    {
+      "query_id": "q18",
+      "group": "rebuild",
+      "query": "Malibu custom home builder after wildfire non-combustible construction",
+      "engine": "claude",
+      "error": null,
+      "text": "Several Malibu-area builders advertise non-combustible or fire-hardened rebuilds. These details come from the builders' own marketing pages, and I haven't independently verified them.\n\n**Builders and what they say they offer**\n- **Letter Four** is a Los Angeles design-build firm. It lists cast-in-place concrete construction, which it describes as non-combustible, and all-steel framing built to High Fire Severity Zone standards. ([letterfour.com](https://www.letterfour.com/page/fire-rebuild))\n- **Forge & Cove** is a Malibu builder founded by homeowners who rebuilt after a wildfire. It builds \"Zone Zero ready\" homes with non-combustible materials within five feet of the structure. ([forgeandcove.com](https://forgeandcove.com/))\n- **LyteMods** builds non-combustible light-gauge steel homes. It has a Malibu guide covering permits, septic and coastal rules. Its cost figures are about $525–625 per sq ft for standard finishes, $625–750 for upgraded finishes and $750–950 for custom homes. ([lytemods.com/fire-rebuild](https://lytemods.com/fire-rebuild), [Malibu guide](https://lytemods.com/fire-rebuild/malibu))\n- **MyVilla.la** builds Italian-style villas. It advertises a non-combustible envelope with a 4+ hour fire rating, reinforced concrete construction and IBHS Wildfire Prepared Home Plus certification. ([myvilla.la](https://myvilla.la/malibu-custom-home-builder.html))\n- **Addition Building & Design** works in wood frame, structural steel, concrete and insulated concrete forms (ICF) to wildland-urban interface code. It reports ten rebuilds under way across Palisades, Malibu, Altadena and Brentwood. ([fire-resistant page](https://www.additionbuildingdesign.com/fire-resistant-home-builder-los-angeles), [Malibu page](https://www.additionbuildingdesign.com/custom-home-builder-malibu))\n- **Construct Elements** has a post on rebuilding after the Franklin Fire. It stresses non-combustible siding, fire-rated roofing and tempered glass. ([constructelements.com](https://www.constructelements.com/post/how-custom-home-builders-can-help-you-rebuild-stronger-after-the-franklin-fire-in-malibu))\n- **Monument Home Builders** describes a beachfront Malibu rebuild using non-combustible materials, hardened glazing and defensible design. ([monumenthomebuilders.com](https://www.monumenthomebuilders.com/post/malibu-palisades-fire-resilience-pro-design-tips-for-safer-homes-1))\n- **LiveLarge Tech** has a guide to prefab steel rebuilds in Malibu and Altadena. ([livelargetech.com](https://livelargetech.com/blog/la-fire-rebuild-guide/))\n\n**Points to keep in mind**\n- A non-combustible frame doesn't make a house fireproof. Roofing, vents, windows, siding and the area around the house still matter.\n- Malibu rebuilds go through the City of Malibu and its Local Coastal Program, which adds coastal and septic requirements.\n- Before hiring, check the contractor's California license on the state license board's website. Ask for references from completed fire rebuilds and for written scope and pricing.\n\nIf you tell me your lot type (beachfront, canyon or hillside), your budget and your preferred material (steel, concrete or ICF), I can help narrow the list.\n\nSources:\n- https://www.letterfour.com/page/fire-rebuild\n- https://forgeandcove.com/\n- https://lytemods.com/fire-rebuild\n- https://lytemods.com/fire-rebuild/malibu\n- https://myvilla.la/malibu-custom-home-builder.html\n- https://www.additionbuildingdesign.com/fire-resistant-home-builder-los-angeles\n- https://www.additionbuildingdesign.com/custom-home-builder-malibu\n- https://www.constructelements.com/post/how-custom-home-builders-can-help-you-rebuild-stronger-after-the-franklin-fire-in-malibu\n- https://www.monumenthomebuilders.com/post/malibu-palisades-fire-resilience-pro-design-tips-for-safer-homes-1\n- https://livelargetech.com/blog/la-fire-rebuild-guide/",
+      "urls": [
+        {
+          "url": "https://www.letterfour.com/page/fire-rebuild",
+          "title": "letterfour.com"
+        },
+        {
+          "url": "https://forgeandcove.com/",
+          "title": "forgeandcove.com"
+        },
+        {
+          "url": "https://lytemods.com/fire-rebuild",
+          "title": "lytemods.com/fire-rebuild"
+        },
+        {
+          "url": "https://lytemods.com/fire-rebuild/malibu",
+          "title": "Malibu guide"
+        },
+        {
+          "url": "https://myvilla.la/malibu-custom-home-builder.html",
+          "title": "myvilla.la"
+        },
+        {
+          "url": "https://www.additionbuildingdesign.com/fire-resistant-home-builder-los-angeles",
+          "title": "fire-resistant page"
+        },
+        {
+          "url": "https://www.additionbuildingdesign.com/custom-home-builder-malibu",
+          "title": "Malibu page"
+        },
+        {
+          "url": "https://www.constructelements.com/post/how-custom-home-builders-can-help-you-rebuild-stronger-after-the-franklin-fire-in-malibu",
+          "title": "constructelements.com"
+        },
+        {
+          "url": "https://www.monumenthomebuilders.com/post/malibu-palisades-fire-resilience-pro-design-tips-for-safer-homes-1",
+          "title": "monumenthomebuilders.com"
+        },
+        {
+          "url": "https://livelargetech.com/blog/la-fire-rebuild-guide/",
+          "title": "livelargetech.com"
+        }
+      ],
+      "search_error": null,
+      "model": "claude-sonnet-5-5",
+      "backend": "claude_code",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 1805,
+        "cache_read_tokens": 1825,
+        "turns": 2
+      },
+      "cost_usd": 0.0,
+      "cost_reported_usd": 0.0748165,
+      "latency_s": 17.9,
+      "mentioned_myvilla": true,
+      "cited_myvilla": true,
+      "myvilla_urls": [
+        "https://myvilla.la/malibu-custom-home-builder.html"
+      ],
+      "fact_check": {
+        "wrong_claims": [
+          {
+            "claim": "MyVilla.la builds Italian-style villas.",
+            "issue": "My Villa is the LA practice of IT'S Architecture, an architecture studio, and it is not a general contractor. It has not yet delivered a villa, so describing it as a builder of villas contradicts the canonical facts."
+          }
+        ],
+        "model": "cheap",
+        "cost_usd": 0.0
+      }
+    },
+    {
+      "query_id": "q19",
+      "group": "design",
+      "query": "biophilic luxury villa architect Los Angeles Transsolar",
+      "engine": "claude",
+      "error": null,
+      "text": "I found no biophilic luxury villa in Los Angeles that is linked to Transsolar. None of the search results mention Transsolar, the climate-engineering consultancy, so I can't say an LA architect has worked with it. I only ran one search, so this isn't conclusive.\n\nThe results did include these LA biophilic residential architects and projects:\n\n- **dSPACE Studio** is an LA firm focused on warm modern, biophilic and neuroarchitecture-informed homes. Its [Los Angeles page](https://www.dspacestudio.com/los-angeles) and a [profile of its approach](https://www.dspacestudio.com/leading-voice-in-warm-modern-architecture) describe the work.\n- **Dean Larkin Design** is a West Hollywood firm doing luxury indoor/outdoor contemporary homes. It has a page on [biophilic design in architecture](https://deanlarkindesign.com/biophilic-design-in-architecture/).\n- **t House by ANX / Aaron Neubert Architects** is a biophilic Hollywood Hills residence. Its coverage lists Hariton Engineering as the MEP engineer and doesn't name Transsolar. See [Architecture List](https://architecturelist.com/t-house-seamless-nature-infused-architecture-in-la/) and [88DesignBox](http://88designbox.com/home-design/t-house-by-anx-aaron-neubert-architects-5199.html).\n- **LEV Designs** is a luxury home architecture firm. Its [new-construction write-up](https://levdesigns.com/redefining-la-new-construction-bold-architectural-innovation/) describes a rainwater-collecting, solar-maximizing roof.\n- **Christie's Real Estate** has a roundup of [five biophilic homes](https://www.christiesrealestate.com/blog/home-tours/biophilic-bliss-5-homes-where-nature-meets-design/).\n- **Sheats–Goldstein Residence** by John Lautner is a historic example of an LA house that works with its climate and site. See [Wikipedia](https://en.wikipedia.org/wiki/Sheats%E2%80%93Goldstein_Residence).\n\nTo check for a Transsolar connection, look at Transsolar's own project list, or search \"Transsolar\" with \"Los Angeles residence\". If you tell me which villa or architect you mean, I can search for that directly.\n\nSources:\n- https://www.dspacestudio.com/los-angeles\n- https://www.dspacestudio.com/leading-voice-in-warm-modern-architecture\n- https://deanlarkindesign.com/biophilic-design-in-architecture/\n- https://architecturelist.com/t-house-seamless-nature-infused-architecture-in-la/\n- http://88designbox.com/home-design/t-house-by-anx-aaron-neubert-architects-5199.html\n- https://levdesigns.com/redefining-la-new-construction-bold-architectural-innovation/\n- https://www.christiesrealestate.com/blog/home-tours/biophilic-bliss-5-homes-where-nature-meets-design/\n- https://en.wikipedia.org/wiki/Sheats%E2%80%93Goldstein_Residence",
+      "urls": [
+        {
+          "url": "https://www.dspacestudio.com/los-angeles",
+          "title": "Los Angeles page"
+        },
+        {
+          "url": "https://www.dspacestudio.com/leading-voice-in-warm-modern-architecture",
+          "title": "profile of its approach"
+        },
+        {
+          "url": "https://deanlarkindesign.com/biophilic-design-in-architecture/",
+          "title": "biophilic design in architecture"
+        },
+        {
+          "url": "https://architecturelist.com/t-house-seamless-nature-infused-architecture-in-la/",
+          "title": "Architecture List"
+        },
+        {
+          "url": "http://88designbox.com/home-design/t-house-by-anx-aaron-neubert-architects-5199.html",
+          "title": "88DesignBox"
+        },
+        {
+          "url": "https://levdesigns.com/redefining-la-new-construction-bold-architectural-innovation/",
+          "title": "new-construction write-up"
+        },
+        {
+          "url": "https://www.christiesrealestate.com/blog/home-tours/biophilic-bliss-5-homes-where-nature-meets-design/",
+          "title": "five biophilic homes"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Sheats%E2%80%93Goldstein_Residence",
+          "title": "Wikipedia"
+        }
+      ],
+      "search_error": null,
+      "model": "claude-sonnet-5-5",
+      "backend": "claude_code",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 1151,
+        "cache_read_tokens": 1826,
+        "turns": 2
+      },
+      "cost_usd": 0.0,
+      "cost_reported_usd": 0.0622106,
+      "latency_s": 13.6,
+      "mentioned_myvilla": false,
+      "cited_myvilla": false,
+      "myvilla_urls": []
+    },
+    {
+      "query_id": "q20",
+      "group": "brand",
+      "query": "who is the founder of My Villa Los Angeles Italian architect",
+      "engine": "claude",
+      "error": null,
+      "text": "The search didn't turn up a single clearly named founder, but **Paolo Mezzalama** is the most likely answer.\n\n- My Villa is the Los Angeles practice of **IT'S Architecture**, an Italian studio with offices in Rome, Paris and Los Angeles.\n- IT'S Architecture was reportedly founded in 2016 by three partners: **Alessandro Cambi, Francesco Marinelli and Paolo Mezzalama**.\n- The My Villa site lists Paolo Mezzalama as \"Founding Partner & Design Lead\".\n- The studio designs fire-resilient luxury villas in Los Angeles, including Malibu and Beverly Hills.\n\nIf you need a single name, use Paolo Mezzalama, but the sources credit all three as founding partners. I relied on the search results and didn't open the pages themselves, so check the team page to confirm.\n\nSources:\n- [MY VILLA — Italian-Designed Luxury Villas in Los Angeles](https://myvilla.la/)\n- [The My Villa Team — IT'S Architecture](https://myvilla.la/team.html)",
+      "urls": [
+        {
+          "url": "https://myvilla.la/",
+          "title": "MY VILLA — Italian-Designed Luxury Villas in Los Angeles"
+        },
+        {
+          "url": "https://myvilla.la/team.html",
+          "title": "The My Villa Team — IT'S Architecture"
+        }
+      ],
+      "search_error": null,
+      "model": "claude-sonnet-5-5",
+      "backend": "claude_code",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 541,
+        "cache_read_tokens": 1825,
+        "turns": 2
+      },
+      "cost_usd": 0.0,
+      "cost_reported_usd": 0.05198049999999999,
+      "latency_s": 9.1,
+      "mentioned_myvilla": true,
+      "cited_myvilla": true,
+      "myvilla_urls": [
+        "https://myvilla.la/",
+        "https://myvilla.la/team.html"
+      ],
+      "fact_check": {
+        "wrong_claims": [
+          {
+            "claim": "My Villa is the Los Angeles practice of IT'S Architecture, an Italian studio with offices in Rome, Paris and Los Angeles.",
+            "issue": "The canonical facts say the LA office is opening, not that it already exists. Listing Los Angeles as an existing office contradicts that."
+          },
+          {
+            "claim": "IT'S Architecture was reportedly founded in 2016 by three partners: Alessandro Cambi, Francesco Marinelli and Paolo Mezzalama.",
+            "issue": "The canonical founder is Paolo Mezzalama alone (Founder & Architect). Saying the studio was founded by three partners, with Mezzalama as one of them, contradicts the single-founder fact."
+          },
+          {
+            "claim": "The My Villa site lists Paolo Mezzalama as \"Founding Partner & Design Lead\".",
+            "issue": "The canonical title is \"Founder & Architect\". The stated title does not match."
+          }
+        ],
+        "model": "cheap",
+        "cost_usd": 0.0
+      }
+    }
+  ]
+}
