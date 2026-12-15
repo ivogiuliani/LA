@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T18:42:48+00:00",
+  "updated_at": "2026-12-15T00:51:11+00:00",
   "mentions": {
     "https://villahomedecor.com/": {
       "first_seen": "2026-09-16",
@@ -296,6 +296,42 @@
       "via": "brave",
       "query": "\"My Villa\" Malibu concrete",
       "last_checked": "2026-12-07T18:42:48+00:00",
+      "http": 200,
+      "about_us": false,
+      "linked": false,
+      "rel": null,
+      "anchor": null
+    },
+    "https://www.agoda.com/myvilla-langkawi-hotel_2/hotel/langkawi-my.html?ds=PCQGyQGh3m4msWW9": {
+      "first_seen": "2026-12-15",
+      "title": "MyVilla Langkawi Hotel, Langkawi | 2026 Updated Prices, Deals",
+      "via": "brave",
+      "query": "\"myvilla.la\"",
+      "last_checked": "2026-12-15T00:51:08+00:00",
+      "http": 200,
+      "about_us": false,
+      "linked": false,
+      "rel": null,
+      "anchor": null
+    },
+    "https://www.lastminute.com/hotels/malaysia/langkawi/myvilla-langkawi-hotel_hid-4400732": {
+      "first_seen": "2026-12-15",
+      "title": "Myvilla Langkawi Hotel, Langkawi | Best deals | lastminute.com",
+      "via": "brave",
+      "query": "\"myvilla.la\"",
+      "last_checked": "2026-12-15T00:51:08+00:00",
+      "http": 403,
+      "about_us": false,
+      "linked": false,
+      "rel": null,
+      "anchor": null
+    },
+    "https://primroseweddingphotography.com/villa-antonia-wedding/": {
+      "first_seen": "2026-12-15",
+      "title": "Villa Antonia: A Dreamy Venue For Your Big Day - primroseweddingphotography.com",
+      "via": "brave",
+      "query": "\"My Villa\" \"IT'S Architecture\"",
+      "last_checked": "2026-12-15T00:51:11+00:00",
       "http": 200,
       "about_us": false,
       "linked": false,
