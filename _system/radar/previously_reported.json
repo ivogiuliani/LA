@@ -9018,6 +9018,36 @@
       "action_type": "user_dismissed",
       "url": "https://palibuilds.com/allstate-in-californias-high-fire-risk-areas-a-homeowner-and-community-guide/",
       "note": "auto-sent pitch to frank@palibuilds.com"
+    },
+    {
+      "date_first_reported": "2026-12-15",
+      "source": "user_dismissed",
+      "title": "8 best L.A. architecture projects of 2026 - Los Angeles Times",
+      "score": null,
+      "cluster": null,
+      "action_type": "user_dismissed",
+      "url": "https://www.latimes.com/entertainment-arts/list/8-best-la-architecture-projects-of-2026",
+      "note": "auto-sent pitch to queued:sam.lubell@latimes.com"
+    },
+    {
+      "date_first_reported": "2026-12-15",
+      "source": "user_dismissed",
+      "title": "News from California, across the nation and world - Los Angeles Times",
+      "score": null,
+      "cluster": null,
+      "action_type": "user_dismissed",
+      "url": "https://www.latimes.com/",
+      "note": "auto-sent pitch to queued:daily.crossword@latimes.com"
+    },
+    {
+      "date_first_reported": "2026-12-15",
+      "source": "user_dismissed",
+      "title": "Kanye West has a geodesic dome on his Beverly Hills property - Los Angeles Times",
+      "score": null,
+      "cluster": null,
+      "action_type": "user_dismissed",
+      "url": "https://www.latimes.com/entertainment-arts/music/story/2026-12-14/kanye-west-erects-dome-beverly-hills-property",
+      "note": "auto-sent pitch to deborah.day@latimes.com"
     }
   ],
   "reported": [
