@@ -5,10 +5,19 @@
   <link href="https://myvilla.la/blog/" rel="alternate" type="text/html"/>
   <link href="https://myvilla.la/feed.xml" rel="self" type="application/atom+xml"/>
   <id>https://myvilla.la/blog/</id>
-  <updated>2026-12-14T00:00:00Z</updated>
+  <updated>2026-12-16T00:00:00Z</updated>
   <author><name>My Villa</name><uri>https://myvilla.la</uri></author>
   <icon>https://myvilla.la/img/logos/apple-touch-icon.png</icon>
   <rights>© My Villa</rights>
+  <entry>
+    <title>Mediterranean Villa Design in Los Angeles: Home, Not Museum</title>
+    <link href="https://myvilla.la/blog/mediterranean-villa-design-los-angeles-home-not-museum.html" rel="alternate" type="text/html"/>
+    <id>https://myvilla.la/blog/mediterranean-villa-design-los-angeles-home-not-museum.html</id>
+    <published>2026-12-16T00:00:00Z</published>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <summary>Building new but dreading a cold, gallery-like house? Mediterranean villa design in Los Angeles, read through one LA teardown: color, marble, light and craft.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://myvilla.la/blog/assets/img/mediterranean-villa-design-los-angeles-home-not-museum-hero.jpg"/>
+  </entry>
   <entry>
     <title>Malibu Luxury Home Transformation: From 'Ugliest' to $16.5M</title>
     <link href="https://myvilla.la/blog/malibu-luxury-home-transformation-ugliest-house-16-5m.html" rel="alternate" type="text/html"/>
@@ -269,14 +278,5 @@
     <updated>2026-10-06T00:00:00Z</updated>
     <summary>What makes luxury custom home design in California endure? Tom Marble's design pairs a double-hexagon plan with a prefab steel-and-concrete frame.</summary>
     <link rel="enclosure" type="image/jpeg" href="https://myvilla.la/blog/assets/img/luxury-custom-home-design-california-double-hexagon-plan-hero.jpg"/>
-  </entry>
-  <entry>
-    <title>Luxury New Construction in Malibu: Anacapa Heads to Auction</title>
-    <link href="https://myvilla.la/blog/luxury-new-construction-malibu-anacapa-auction.html" rel="alternate" type="text/html"/>
-    <id>https://myvilla.la/blog/luxury-new-construction-malibu-anacapa-auction.html</id>
-    <published>2026-10-05T00:00:00Z</published>
-    <updated>2026-10-05T00:00:00Z</updated>
-    <summary>How is luxury new construction in Malibu priced when it goes to auction? Anacapa tests it: an architect's read on its knoll siting and natural finishes.</summary>
-    <link rel="enclosure" type="image/jpeg" href="https://myvilla.la/blog/assets/img/luxury-new-construction-malibu-anacapa-auction-hero.jpg"/>
   </entry>
 </feed>

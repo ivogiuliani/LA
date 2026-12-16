@@ -9048,6 +9048,66 @@
       "action_type": "user_dismissed",
       "url": "https://www.latimes.com/entertainment-arts/music/story/2026-12-14/kanye-west-erects-dome-beverly-hills-property",
       "note": "auto-sent pitch to deborah.day@latimes.com"
+    },
+    {
+      "date_first_reported": "2026-12-16",
+      "source": "user_dismissed",
+      "title": "“I've Never Liked a House That Feels Like a Museum” — She Tore Down Her Own Los Angeles Home to Build One With Mediterranean Soul",
+      "score": null,
+      "cluster": null,
+      "action_type": "user_dismissed",
+      "url": "https://www.livingetc.com/features/mediterranean-inspired-los-angeles-home",
+      "note": "auto-published journal: mediterranean-villa-design-los-angeles-home-not-museum"
+    },
+    {
+      "date_first_reported": "2026-12-16",
+      "source": "user_dismissed",
+      "title": "The quest to make a century-old SoCal home safer against wildfires | LAist",
+      "score": null,
+      "cluster": null,
+      "action_type": "user_dismissed",
+      "url": "https://laist.com/news/climate-environment/making-homes-safer-against-wildfires-home-hardening",
+      "note": "auto-sent pitch to cwells@scpr.org"
+    },
+    {
+      "date_first_reported": "2026-12-16",
+      "source": "user_dismissed",
+      "title": "Eleven 30-year-old UK structures now eligible for heritage listing",
+      "score": null,
+      "cluster": null,
+      "action_type": "user_dismissed",
+      "url": "https://www.dezeen.com/2026/12/16/twentieth-century-society-coming-of-age",
+      "note": "auto-sent pitch to editorial@dezeen.com"
+    },
+    {
+      "date_first_reported": "2026-12-16",
+      "source": "user_dismissed",
+      "title": "The Color Palettes Five AD100 Designers Swear By | KhanList",
+      "score": null,
+      "cluster": null,
+      "action_type": "user_dismissed",
+      "url": "https://khanlist.com/story/the-color-palettes-five-ad100-designers-swear-by-107fe3ae",
+      "note": "auto-sent pitch to contact@khanlist.com"
+    },
+    {
+      "date_first_reported": "2026-12-16",
+      "source": "user_dismissed",
+      "title": "A 16th-Century monastery to a tobacco factory: Five unusual buildings converted ",
+      "score": null,
+      "cluster": null,
+      "action_type": "user_dismissed",
+      "url": "https://www.bbc.com/culture/article/20261211-remarkable-homes-converted-from-unusual-buildings",
+      "note": "auto-sent pitch to queued:hannah.newton@bbc.com"
+    },
+    {
+      "date_first_reported": "2026-12-16",
+      "source": "user_dismissed",
+      "title": "Bathroom Tile Is Entering a Bold New Era | KhanList",
+      "score": null,
+      "cluster": null,
+      "action_type": "user_dismissed",
+      "url": "https://khanlist.com/story/bathroom-tile-is-entering-a-bold-new-era-37cbb501",
+      "note": "auto-sent pitch to contact@khanlist.com"
     }
   ],
   "reported": [

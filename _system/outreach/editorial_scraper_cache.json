@@ -30,7 +30,7 @@
     "result": null
   },
   "dezeen.com": {
-    "cached_at": 1794099128.500322,
+    "cached_at": 1797413778.3456573,
     "result": null
   },
   "archdaily.com": {
@@ -703,7 +703,7 @@
     }
   },
   "laist.com": {
-    "cached_at": 1787897411.650457,
+    "cached_at": 1797413777.9930747,
     "result": {
       "email": "tips@laist.com",
       "source": "contact_page",
@@ -729,7 +729,7 @@
     "result": null
   },
   "bbc.com": {
-    "cached_at": 1787638227.1431234,
+    "cached_at": 1797413793.1186247,
     "result": null
   },
   "calsociety.com": {
@@ -1465,7 +1465,7 @@
     }
   },
   "designboom.com": {
-    "cached_at": 1794888473.5227494,
+    "cached_at": 1797413788.6813724,
     "result": null
   },
   "archidust.com": {
@@ -3052,6 +3052,22 @@
   },
   "msn.com": {
     "cached_at": 1797348703.143817,
+    "result": null
+  },
+  "livingetc.com": {
+    "cached_at": 1797413742.877357,
+    "result": null
+  },
+  "hauteliving.com": {
+    "cached_at": 1797413743.3064387,
+    "result": null
+  },
+  "nssmag.com": {
+    "cached_at": 1797413750.8875484,
+    "result": null
+  },
+  "compassesworld.com": {
+    "cached_at": 1797413777.0907366,
     "result": null
   }
 }
