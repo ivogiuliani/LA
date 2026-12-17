@@ -263,6 +263,15 @@
       ],
       "last_bounced_at": "2026-12-08T07:18:18+00:00",
       "reason": "550 Requested action not taken: mailbox unavailable For explanation visit https://postmaster.mail.com/en/case?c=r1601&i=ip&v=209.85.215.169&r=1MfIUn-1y6s1R0dnX-00fJ"
+    },
+    "cwells@scpr.org": {
+      "first_bounced_at": "2026-12-16T09:38:18+00:00",
+      "bounce_count": 1,
+      "source_threads": [
+        "1a27e37806fab8a0"
+      ],
+      "last_bounced_at": "2026-12-16T09:38:18+00:00",
+      "reason": "550 5.4.1 Recipient address rejected: Access denied. For more information see https://aka.ms/EXOSmtpErrors [BY1PEPF000264B4.namprd02.prod.outlook.com 2026-12-16T09:"
     }
   }
 }

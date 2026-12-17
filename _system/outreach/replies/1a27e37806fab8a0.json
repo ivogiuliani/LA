@@ -1,0 +1,33 @@
+{
+  "thread_id": "1a27e37806fab8a0",
+  "outreach_message_id": "1a27e37806fab8a0",
+  "outreach_subject": "A European angle on your The quest to make a century-old SoCal home safer against wil piece",
+  "outreach_to": "cwells@scpr.org",
+  "outreach_sent_at": "2026-12-16T09:38:16+00:00",
+  "replies": [
+    {
+      "thread_id": "1a27e37806fab8a0",
+      "gmail_message_id": "1a27e378bd1ce960",
+      "rfc822_message_id": "<6b225c0a.47ee24ba.2b6813.1959.GMR@mx.google.com>",
+      "from_address": "mailer-daemon@googlemail.com",
+      "from_name": "Mail Delivery Subsystem",
+      "subject": "Delivery Status Notification (Failure)",
+      "body": "** Messaggio bloccato **\r\n\r\nIl messaggio che hai inviato a cwells@scpr.org è stato bloccato. Per ulteriori informazioni, vedi i dettagli tecnici riportati di seguito.\r\n\r\nUlteriori informazioni: https://aka.ms/EXOSmtpErrors\r\n(attenzione: questo link indirizza a un sito di terze parti)\r\n\r\nLa risposta del server remoto è:\r\n550 5.4.1 Recipient address rejected: Access denied. For more information see https://aka.ms/EXOSmtpErrors [BY1PEPF000264B4.namprd02.prod.outlook.com 2026-12-16T09:38:18.559Z 08DF5854B8179739]",
+      "snippet": "Messaggio bloccato Il messaggio che hai inviato a cwells@scpr.org è stato bloccato. Per ulteriori informazioni, vedi i dettagli tecnici riportati di seguito. ULTERIORI INFORMAZIONI Questo link ti",
+      "received_at": "2026-12-16T09:38:18+00:00",
+      "kind": "bounce",
+      "kind_reason": "Sender local part 'mailer-daemon' matches bounce pattern",
+      "label_ids": [
+        "UNREAD",
+        "IMPORTANT",
+        "CATEGORY_UPDATES",
+        "INBOX"
+      ],
+      "outreach_message_id": "1a27e37806fab8a0",
+      "outreach_subject": "A European angle on your The quest to make a century-old SoCal home safer against wil piece",
+      "outreach_to": "cwells@scpr.org",
+      "outreach_sent_at": "2026-12-16T09:38:16+00:00"
+    }
+  ],
+  "last_checked_at": "2026-12-17T01:53:11+00:00"
+}
