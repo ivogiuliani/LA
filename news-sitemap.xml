@@ -1,6 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://myvilla.la/blog/fire-resistant-home-design-los-angeles-palisades-ranch-lesson.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>My Villa Journal</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18</news:publication_date>
+      <news:title>Fire-Resistant Home Design in Los Angeles: A Palisades Ranch Lesson</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://myvilla.la/blog/mediterranean-villa-design-los-angeles-home-not-museum.html</loc>
     <news:news>
       <news:publication>
@@ -9,17 +20,6 @@
       </news:publication>
       <news:publication_date>2026-12-16</news:publication_date>
       <news:title>Mediterranean Villa Design in Los Angeles: Home, Not Museum</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://myvilla.la/blog/malibu-luxury-home-transformation-ugliest-house-16-5m.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>My Villa Journal</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>Malibu Luxury Home Transformation: From 'Ugliest' to $16.5M</news:title>
     </news:news>
   </url>
 </urlset>

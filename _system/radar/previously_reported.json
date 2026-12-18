@@ -9108,6 +9108,26 @@
       "action_type": "user_dismissed",
       "url": "https://khanlist.com/story/bathroom-tile-is-entering-a-bold-new-era-37cbb501",
       "note": "auto-sent pitch to contact@khanlist.com"
+    },
+    {
+      "date_first_reported": "2026-12-18",
+      "source": "user_dismissed",
+      "title": "A Music Executive Renovated Her Entire House—Six Months Later, It Withstood the Pacific Palisades Fire",
+      "score": null,
+      "cluster": null,
+      "action_type": "user_dismissed",
+      "url": "https://www.mansionglobal.com/articles/a-music-executive-renovated-her-entire-housesix-months-later-it-withstood-the-pacific-palisades-fire-7423b30e",
+      "note": "auto-published journal: fire-resistant-home-design-los-angeles-palisades-ranch-lesson"
+    },
+    {
+      "date_first_reported": "2026-12-18",
+      "source": "user_dismissed",
+      "title": "Is this Frank Lloyd Wright home on an L.A. hillside in real danger? - Los Angele",
+      "score": null,
+      "cluster": null,
+      "action_type": "user_dismissed",
+      "url": "https://www.latimes.com/lifestyle/story/2026-12-16/frank-lloyd-wright-home-la-hillside-brentwood-sturges-house-repairs",
+      "note": "auto-sent pitch to myung.chun@latimes.com"
     }
   ],
   "reported": [
