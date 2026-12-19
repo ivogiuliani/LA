@@ -9128,6 +9128,36 @@
       "action_type": "user_dismissed",
       "url": "https://www.latimes.com/lifestyle/story/2026-12-16/frank-lloyd-wright-home-la-hillside-brentwood-sturges-house-repairs",
       "note": "auto-sent pitch to myung.chun@latimes.com"
+    },
+    {
+      "date_first_reported": "2026-12-19",
+      "source": "user_dismissed",
+      "title": "Corinthia Plans New Hotel, Luxury Homes in Beverly Hills",
+      "score": null,
+      "cluster": null,
+      "action_type": "user_dismissed",
+      "url": "https://therealdeal.com/la/2026/12/18/corinthia-plans-new-hotel-luxury-homes-in-beverly-hills/",
+      "note": "auto-sent pitch to la-news@therealdeal.com"
+    },
+    {
+      "date_first_reported": "2026-12-19",
+      "source": "user_dismissed",
+      "title": "Think California’s property insurance is a mess? Wait until the state runs it.",
+      "score": null,
+      "cluster": null,
+      "action_type": "user_dismissed",
+      "url": "https://reason.com/2026/12/18/think-californias-property-insurance-is-a-mess-wait-until-the-state-runs-it/",
+      "note": "auto-sent pitch to queued:steven.greenhut@reason.com"
+    },
+    {
+      "date_first_reported": "2026-12-19",
+      "source": "user_dismissed",
+      "title": "LA Luxury Contracts Centered Sub-$10 Million Homes",
+      "score": null,
+      "cluster": null,
+      "action_type": "user_dismissed",
+      "url": "https://therealdeal.com/la/2026/12/16/la-luxury-contracts-centered-sub-10-million-homes/",
+      "note": "auto-sent pitch to la-news@therealdeal.com"
     }
   ],
   "reported": [
