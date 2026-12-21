@@ -2,7 +2,7 @@
  "meta": {
   "title": "Westside Rebuild Tracker: LADBS Permits Since the 2025 Fires",
   "page": "https://myvilla.la/research/westside-rebuild-tracker.html",
-  "retrieved": "2026-12-14",
+  "retrieved": "2026-12-21",
   "source": {
    "publisher": "City of Los Angeles, Department of Building and Safety (LADBS)",
    "portal": "https://data.lacity.org",
@@ -297,7 +297,7 @@
     "median_days_submitted_to_issued": 103.0,
     "median_sqft_single_family": 3544.0,
     "median_declared_valuation_single_family_usd": 600000.0,
-    "issued_last_30_days": 69
+    "issued_last_30_days": 47
    },
    "Brentwood": {
     "permits_total": 151,
@@ -320,7 +320,7 @@
     "median_days_submitted_to_issued": 134,
     "median_sqft_single_family": 5134.0,
     "median_declared_valuation_single_family_usd": 770000.0,
-    "issued_last_30_days": 2
+    "issued_last_30_days": 0
    },
    "Bel Air / Beverly Crest": {
     "permits_total": 123,
@@ -366,7 +366,7 @@
     "median_days_submitted_to_issued": 131.5,
     "median_sqft_single_family": 4167.4,
     "median_declared_valuation_single_family_usd": 464169.0,
-    "issued_last_30_days": 9
+    "issued_last_30_days": 8
    }
   },
   "totals": {
