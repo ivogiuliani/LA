@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-07T18:44:22+00:00",
+  "generated_at": "2026-12-21T14:31:46+00:00",
   "pages": 31,
-  "pages_with_broken": 17,
-  "drafts": 17,
+  "pages_with_broken": 18,
+  "drafts": 18,
   "results": [
     {
       "id": "lacounty-recovers-rebuilding",
@@ -13,7 +13,7 @@
       "external_links": 16,
       "tested": 16,
       "broken": [],
-      "checked_at": "2026-12-07T18:42:48+00:00",
+      "checked_at": "2026-12-21T14:30:10+00:00",
       "final_url": "https://recovery.lacounty.gov/rebuilding/"
     },
     {
@@ -25,7 +25,7 @@
       "external_links": 20,
       "tested": 20,
       "broken": [],
-      "checked_at": "2026-12-07T18:42:48+00:00",
+      "checked_at": "2026-12-21T14:30:10+00:00",
       "final_url": "https://recovery.lacounty.gov/disasters/palisades-fire/"
     },
     {
@@ -52,6 +52,13 @@
           "confidence": "check"
         },
         {
+          "href": "https://mayor.lacity.gov/news/mayor-bass-issues-sweeping-executive-order-clear-way-angelenos-rebuild-their-homes-fast",
+          "anchor": "sweeping order",
+          "status": 404,
+          "reason": "404",
+          "confidence": "high"
+        },
+        {
           "href": "https://www.spectrum.com/",
           "anchor": "https://www.spectrum.com/",
           "status": 403,
@@ -66,7 +73,7 @@
           "confidence": "check"
         }
       ],
-      "checked_at": "2026-12-07T18:42:48+00:00",
+      "checked_at": "2026-12-21T14:30:10+00:00",
       "final_url": "https://recovery.lacounty.gov/city-of-los-angeles-palisades-fire-recovery-information-resources/"
     },
     {
@@ -93,7 +100,7 @@
           "confidence": "check"
         }
       ],
-      "checked_at": "2026-12-07T18:42:48+00:00",
+      "checked_at": "2026-12-21T14:30:10+00:00",
       "final_url": "https://recovery.lacounty.gov/malibu-fire-recovery-information-resources/"
     },
     {
@@ -113,7 +120,7 @@
           "confidence": "high"
         }
       ],
-      "checked_at": "2026-12-07T18:42:49+00:00",
+      "checked_at": "2026-12-21T14:30:13+00:00",
       "final_url": "https://recovery.lacounty.gov/altadena/"
     },
     {
@@ -125,7 +132,7 @@
       "external_links": 19,
       "tested": 19,
       "broken": [],
-      "checked_at": "2026-12-07T18:42:49+00:00",
+      "checked_at": "2026-12-21T14:30:16+00:00",
       "final_url": "https://recovery.lacounty.gov/disasters/eaton-fire/"
     },
     {
@@ -137,7 +144,7 @@
       "external_links": 0,
       "tested": 0,
       "broken": [],
-      "checked_at": "2026-12-07T18:42:50+00:00",
+      "checked_at": "2026-12-21T14:30:18+00:00",
       "final_url": "https://cd11.lacity.gov/palisades-recovery-updates",
       "error": "HTTP 403"
     },
@@ -158,7 +165,7 @@
           "confidence": "check"
         }
       ],
-      "checked_at": "2026-12-07T18:42:50+00:00",
+      "checked_at": "2026-12-21T14:30:18+00:00",
       "final_url": "https://www.ca.gov/LAfires/"
     },
     {
@@ -170,7 +177,7 @@
       "external_links": 1,
       "tested": 1,
       "broken": [],
-      "checked_at": "2026-12-07T18:42:50+00:00",
+      "checked_at": "2026-12-21T14:30:18+00:00",
       "final_url": "https://www.ca.gov/lafires/rebuilding-la/"
     },
     {
@@ -182,7 +189,7 @@
       "external_links": 3,
       "tested": 3,
       "broken": [],
-      "checked_at": "2026-12-07T18:42:51+00:00",
+      "checked_at": "2026-12-21T14:30:19+00:00",
       "final_url": "https://www.ca.gov/lafires/track-progress/"
     },
     {
@@ -191,12 +198,19 @@
       "org": "CA Dept. of Financial Protection & Innovation",
       "gift": "checklist",
       "http": 200,
-      "external_links": 30,
-      "tested": 30,
+      "external_links": 13,
+      "tested": 13,
       "broken": [
         {
           "href": "https://franses.dfpi.ca.gov/franses",
           "anchor": "FRANSES (Franchise & Securities filing system)",
+          "status": 403,
+          "reason": "403",
+          "confidence": "check"
+        },
+        {
+          "href": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1847",
+          "anchor": "Assembly Bill (AB) 1847",
           "status": 403,
           "reason": "403",
           "confidence": "check"
@@ -209,28 +223,21 @@
           "confidence": "check"
         },
         {
-          "href": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1847",
-          "anchor": "AB 1847",
+          "href": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB238",
+          "anchor": "AB 238",
           "status": 403,
           "reason": "403",
           "confidence": "check"
         },
         {
           "href": "https://web.archive.org/web/20260821182727/https:/www.gov.ca.gov/2025/01/18/governor-newsom-announces-commitments-from-major-lenders-to-provide-firestorm-survivors-with-mortgage-relief/",
-          "anchor": "January 2025 agreement",
+          "anchor": "January 2025 Agreement facilitated by Governor Newsom",
           "status": 429,
           "reason": "429",
           "confidence": "check"
-        },
-        {
-          "href": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB238",
-          "anchor": "AB 238",
-          "status": 403,
-          "reason": "403",
-          "confidence": "check"
         }
       ],
-      "checked_at": "2026-12-07T18:42:51+00:00",
+      "checked_at": "2026-12-21T14:30:19+00:00",
       "final_url": "https://dfpi.ca.gov/lafires/"
     },
     {
@@ -257,7 +264,7 @@
           "confidence": "check"
         }
       ],
-      "checked_at": "2026-12-07T18:42:52+00:00",
+      "checked_at": "2026-12-21T14:30:19+00:00",
       "final_url": "https://scag.ca.gov/news/resources-near-and-long-term-fire-recovery"
     },
     {
@@ -312,6 +319,13 @@
           "confidence": "check"
         },
         {
+          "href": "https://bit.ly/DUA-Info",
+          "anchor": "https://bit.ly/DUA-Info",
+          "status": 403,
+          "reason": "403",
+          "confidence": "check"
+        },
+        {
           "href": "https://www.fema.gov/disaster/recover/languages",
           "anchor": "https://www.fema.gov/disaster/recover/languages",
           "status": 403,
@@ -326,6 +340,13 @@
           "confidence": "check"
         },
         {
+          "href": "https://www.laparks.org/reccenter",
+          "anchor": "https://www.laparks.org/reccenter",
+          "status": 403,
+          "reason": "403",
+          "confidence": "check"
+        },
+        {
           "href": "https://www.fema.gov/fact-sheet/transitional-sheltering-assistance",
           "anchor": "Transitional Sheltering Assistance (TSA)",
           "status": 403,
@@ -335,8 +356,8 @@
         {
           "href": "https://www.insurance.ca.gov/0250-insurers/0300-insurers/0200-bulletins/bulletin-notices-commiss-opinion/upload/Bulletin-2025-1-One-Year-Moratorium-Updated-ZIP-Codes-ADA.pdf",
           "anchor": "bulletin",
-          "status": 200,
-          "reason": "200 soft-404 (body says 'not found')",
+          "status": 0,
+          "reason": "network error: <urlopen error timed out>",
           "confidence": "high"
         },
         {
@@ -361,7 +382,7 @@
           "confidence": "check"
         }
       ],
-      "checked_at": "2026-12-07T18:42:52+00:00",
+      "checked_at": "2026-12-21T14:30:20+00:00",
       "final_url": "https://sd33.senate.ca.gov/resource-corner/windstorm-wildfire-resources"
     },
     {
@@ -400,16 +421,9 @@
           "status": 403,
           "reason": "403",
           "confidence": "check"
-        },
-        {
-          "href": "https://www.governmentjobs.com/careers/malibucity",
-          "anchor": "Employment",
-          "status": 0,
-          "reason": "network error: <urlopen error timed out>",
-          "confidence": "high"
         }
       ],
-      "checked_at": "2026-12-07T18:42:58+00:00",
+      "checked_at": "2026-12-21T14:30:22+00:00",
       "final_url": "https://www.malibucity.org/firesafety"
     },
     {
@@ -427,16 +441,9 @@
           "status": 403,
           "reason": "403",
           "confidence": "check"
-        },
-        {
-          "href": "https://www.governmentjobs.com/careers/malibucity",
-          "anchor": "Employment",
-          "status": 0,
-          "reason": "network error: <urlopen error timed out>",
-          "confidence": "high"
         }
       ],
-      "checked_at": "2026-12-07T18:43:10+00:00",
+      "checked_at": "2026-12-21T14:30:26+00:00",
       "final_url": "https://www.malibucity.org/1056/Home-Fire-Safety"
     },
     {
@@ -448,6 +455,13 @@
       "external_links": 88,
       "tested": 80,
       "broken": [
+        {
+          "href": "https://restaurantscare.org/help/",
+          "anchor": "Grants for Food and Beverage Workers: Restaurants Café,",
+          "status": 502,
+          "reason": "502",
+          "confidence": "check"
+        },
         {
           "href": "https://www.fema.gov/business-industry/doing-business",
           "anchor": "Doing Business with FEMA",
@@ -477,6 +491,13 @@
           "confidence": "check"
         },
         {
+          "href": "https://www.cityofpasadena.net/eaton-fire/recovery-resources/",
+          "anchor": "Disaster Recovery Resources",
+          "status": 0,
+          "reason": "network",
+          "confidence": "check"
+        },
+        {
           "href": "https://altadenatowncouncil.org/2025/01/statement-from-the-altadena-town-council-eaton-fire-statement-resources/",
           "anchor": "Eaton Fire Statement/Resources",
           "status": 404,
@@ -484,11 +505,53 @@
           "confidence": "high"
         },
         {
+          "href": "https://lachamber.com/",
+          "anchor": "Los Angeles Chamber of Commerce",
+          "status": 502,
+          "reason": "502",
+          "confidence": "check"
+        },
+        {
           "href": "https://www.fema.gov/press-release/20250109/president-joseph-r-biden-jr-approves-major-disaster-declaration-california",
           "anchor": "Presidential Major Disaster Declaration",
           "status": 403,
           "reason": "403",
           "confidence": "check"
+        },
+        {
+          "href": "https://neweconomicsforwomen.org/",
+          "anchor": "New Economics for Women",
+          "status": 520,
+          "reason": "520",
+          "confidence": "check"
+        },
+        {
+          "href": "https://vsedc.org/wbc/",
+          "anchor": "Vermont Slauson Women’s Business Center",
+          "status": 0,
+          "reason": "network",
+          "confidence": "check"
+        },
+        {
+          "href": "https://thevalley.net/disaster-relief/",
+          "anchor": "Disaster Relief – The Los Angeles Fires",
+          "status": 0,
+          "reason": "network",
+          "confidence": "check"
+        },
+        {
+          "href": "https://lalegalhelp.org/",
+          "anchor": "LA Regional Small Business Owners Legal Aid Program",
+          "status": 0,
+          "reason": "network",
+          "confidence": "check"
+        },
+        {
+          "href": "https://business.ca.gov/resources/permit-and-regulatory-assistance/",
+          "anchor": "Permit and Regulatory Assistance",
+          "status": 0,
+          "reason": "network error: The read operation timed out",
+          "confidence": "high"
         },
         {
           "href": "https://www.treasurer.ca.gov/pdfs/STO-Wildfire-Recovery-Resources-Guide.pdf",
@@ -512,6 +575,34 @@
           "confidence": "high"
         },
         {
+          "href": "https://edd.ca.gov/en/about_edd/news_releases_and_announcements/disaster-unemployment-assistance-dua-now-available-to-los-angeles-county-workers-impacted-by-california-wildfires-and-severe-winds/",
+          "anchor": "Disaster Unemployment Assistance",
+          "status": 403,
+          "reason": "403",
+          "confidence": "check"
+        },
+        {
+          "href": "https://edd.ca.gov/en/jobs_and_training/Information_Notices/wsin23-56/",
+          "anchor": "Layoff Aversion",
+          "status": 403,
+          "reason": "403",
+          "confidence": "check"
+        },
+        {
+          "href": "https://edd.ca.gov/en/about_edd/news_releases_and_announcements/california-supports-southern-california-communities-impacted-by-the-state-of-emergency-and-provides-relief-for-workers-and-businesses/",
+          "anchor": "Emergency Relief for Workers and Businesses",
+          "status": 403,
+          "reason": "403",
+          "confidence": "check"
+        },
+        {
+          "href": "https://edd.ca.gov/en/payroll_taxes/emergency_and_disaster_assistance_for_employers",
+          "anchor": "Emergency and Disaster Assistance for Employers",
+          "status": 403,
+          "reason": "403",
+          "confidence": "check"
+        },
+        {
           "href": "https://www.etp.ca.gov/wp-content/uploads/sites/70/2018/11/05-21-2020RESPONDPilotSummary.pdf",
           "anchor": "Rapid Employment Strategies Pilot on Natural Disasters (RESPOND)",
           "status": 403,
@@ -526,13 +617,6 @@
           "confidence": "check"
         },
         {
-          "href": "https://forms.office.com/Pages/ResponsePage.aspx?id=HVTWlRl3TEu7zdIdCxDOCu9ORnpftD9AsKmKuG_C20NUQTBLSjQ4T0VIS1lXQUs3NkpVVVdNREpQVy4u",
-          "anchor": "Speaker Request Form",
-          "status": 503,
-          "reason": "503",
-          "confidence": "check"
-        },
-        {
           "href": "https://gobiz.zendesk.com/hc/en-us/requests/new",
           "anchor": "Ask CalOSBA",
           "status": 403,
@@ -540,7 +624,7 @@
           "confidence": "check"
         }
       ],
-      "checked_at": "2026-12-07T18:43:24+00:00",
+      "checked_at": "2026-12-21T14:30:27+00:00",
       "final_url": "https://outsmartdisaster.calosba.ca.gov/support-and-resources-for-los-angeles-area-wildfire-recovery/"
     },
     {
@@ -552,7 +636,7 @@
       "external_links": 0,
       "tested": 0,
       "broken": [],
-      "checked_at": "2026-12-07T18:43:26+00:00",
+      "checked_at": "2026-12-21T14:30:39+00:00",
       "final_url": "https://www.sandiegocounty.gov/content/sdc/sdcfa/crr-main-menu/CommunityRiskReduction.html",
       "error": "__error__:TimeoutError:The read operation timed out"
     },
@@ -573,7 +657,7 @@
           "confidence": "high"
         }
       ],
-      "checked_at": "2026-12-07T18:43:34+00:00",
+      "checked_at": "2026-12-21T14:30:48+00:00",
       "final_url": "https://ucanr.edu/program/uc-anr-fire-network/prepare-your-home"
     },
     {
@@ -581,13 +665,20 @@
       "url": "https://ucanr.edu/program/uc-anr-fire-network/wildfire-preparedness",
       "org": "UC ANR Fire Network",
       "gift": "checklist",
-      "http": 403,
-      "external_links": 0,
-      "tested": 0,
-      "broken": [],
-      "checked_at": "2026-12-07T18:43:39+00:00",
-      "final_url": "https://ucanr.edu/program/uc-anr-fire-network/wildfire-preparedness",
-      "error": "HTTP 403"
+      "http": 200,
+      "external_links": 3,
+      "tested": 3,
+      "broken": [
+        {
+          "href": "https://bsky.app/profile/did:plc:afzcvofyfbzhlu77wsmy7r3w",
+          "anchor": "",
+          "status": 404,
+          "reason": "404",
+          "confidence": "high"
+        }
+      ],
+      "checked_at": "2026-12-21T14:30:54+00:00",
+      "final_url": "https://ucanr.edu/program/uc-anr-fire-network/wildfire-preparedness"
     },
     {
       "id": "ucanr-central-sierra-fire-resistant",
@@ -598,7 +689,7 @@
       "external_links": 0,
       "tested": 0,
       "broken": [],
-      "checked_at": "2026-12-07T18:43:39+00:00",
+      "checked_at": "2026-12-21T14:30:58+00:00",
       "final_url": "https://ucanr.edu/site/ucce-central-sierra-living-fire/fire-resistant-home-construction",
       "error": "HTTP 403"
     },
@@ -611,7 +702,7 @@
       "external_links": 0,
       "tested": 0,
       "broken": [],
-      "checked_at": "2026-12-07T18:43:39+00:00",
+      "checked_at": "2026-12-21T14:30:58+00:00",
       "final_url": "https://ucanr.edu/county/ucce-central-sierra/central-sierra-fire-safety-resources",
       "error": "HTTP 403"
     },
@@ -624,7 +715,7 @@
       "external_links": 0,
       "tested": 0,
       "broken": [],
-      "checked_at": "2026-12-07T18:43:39+00:00",
+      "checked_at": "2026-12-21T14:30:58+00:00",
       "final_url": "https://celosangeles.ucanr.edu/Natural_Resources/Fire",
       "error": "HTTP 403"
     },
@@ -634,9 +725,16 @@
       "org": "Pacific Palisades Community Council",
       "gift": "tracker",
       "http": 200,
-      "external_links": 99,
+      "external_links": 100,
       "tested": 80,
       "broken": [
+        {
+          "href": "https://mayor.lacity.gov/news/mayor-bass-issues-new-executive-order-further-streamline-rebuilding-businesses-and-commercial",
+          "anchor": "Mayor’s EO10",
+          "status": 404,
+          "reason": "404",
+          "confidence": "high"
+        },
         {
           "href": "https://na01.safelinks.protection.outlook.com/?url=https%3A%2F%2Flacity.us13.list-manage.com%2Ftrack%2Fclick%3Fu%3Db7c40956d1b3e052342a14337%26id%3D003c54a459%26e%3De5f2b2e443&data=05%7C02%7C%7C868ec89116fe4c9dc08808de71875a95%7C84df9e7fe9f640afb435aaaaaaaaaaaa%7C1%7C0%7C639073023324107502%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=dqrGCb6SrG5hOEeCqwdaBw6LQVnlLzjA6sBTQLHM1E8%3D&reserved=0",
           "anchor": "Public Infrastructure Restoration",
@@ -652,7 +750,7 @@
           "confidence": "check"
         }
       ],
-      "checked_at": "2026-12-07T18:43:39+00:00",
+      "checked_at": "2026-12-21T14:30:58+00:00",
       "final_url": "https://pacpalicc.org/index.php/palisades-fire-information-updates-2026/"
     },
     {
@@ -686,6 +784,13 @@
           "confidence": "check"
         },
         {
+          "href": "https://restaurantscare.org/",
+          "anchor": "restaurantscare.org/",
+          "status": 502,
+          "reason": "502",
+          "confidence": "check"
+        },
+        {
           "href": "https://ewdd.lacity.gov/index.php/2025-los-angeles-wild-fires-resources",
           "anchor": "EWDD Wildfire Resources",
           "status": 403,
@@ -693,7 +798,7 @@
           "confidence": "check"
         }
       ],
-      "checked_at": "2026-12-07T18:43:41+00:00",
+      "checked_at": "2026-12-21T14:30:59+00:00",
       "final_url": "https://maliburebuilds.org/community-resources/"
     },
     {
@@ -713,7 +818,7 @@
           "confidence": "check"
         }
       ],
-      "checked_at": "2026-12-07T18:43:42+00:00",
+      "checked_at": "2026-12-21T14:30:59+00:00",
       "final_url": "https://www.altadenacollective.org/homeowners"
     },
     {
@@ -747,11 +852,25 @@
           "confidence": "high"
         },
         {
+          "href": "https://didihirsch.org/treatment/wildfire-recovery/?utm_source=didihirsch&utm_medium=redirect&utm_campaign=wildfire",
+          "anchor": "",
+          "status": 520,
+          "reason": "520",
+          "confidence": "check"
+        },
+        {
           "href": "https://www.sba.gov/funding-programs/disaster-assistance/economic-injury-disaster-loans?utm_content=&utm_medium=email&utm_name=&utm_source=govdelivery&utm_term=",
           "anchor": "Economic Injury Disaster Loan - SBA",
           "status": 404,
           "reason": "404",
           "confidence": "high"
+        },
+        {
+          "href": "https://edd.ca.gov/en/unemployment/Disaster_Unemployment_Assistance/",
+          "anchor": "Disaster Unemployment Assistance",
+          "status": 403,
+          "reason": "403",
+          "confidence": "check"
         },
         {
           "href": "https://www.fema.gov/press-release/20250201/houses-worship-and-other-nonprofits-may-apply-federal-public-assistance?utm_content=&utm_medium=email&utm_name=&utm_source=govdelivery&utm_term=",
@@ -773,6 +892,13 @@
           "status": 404,
           "reason": "404",
           "confidence": "high"
+        },
+        {
+          "href": "https://restaurantscare.org/help/?utm_campaign=website&utm_medium=email&utm_source=sendgrid.com",
+          "anchor": "Grants for Food and Beverage Workers - Restaurants Care Program",
+          "status": 502,
+          "reason": "502",
+          "confidence": "check"
         },
         {
           "href": "https://pacelabdc.org/disaster-express-loan-program/?utm_campaign=website&utm_medium=email&utm_source=sendgrid.com",
@@ -803,6 +929,20 @@
           "confidence": "check"
         },
         {
+          "href": "https://mayor.lacity.gov/news/mayor-karen-bass-expands-tax-relief-efforts-businesses-affected-fires?utm_campaign=website&utm_medium=email&utm_source=sendgrid.com",
+          "anchor": "Business tax relief efforts - City of LA",
+          "status": 404,
+          "reason": "404",
+          "confidence": "high"
+        },
+        {
+          "href": "https://thevalley.net/",
+          "anchor": "The Valley Economic Alliance",
+          "status": 0,
+          "reason": "network",
+          "confidence": "check"
+        },
+        {
           "href": "https://www.iqair.com/us/air-quality-map/usa/california/los-angeles?srsltid=AfmBOopID6Wg4ynke2x83TWAm3qwxwPJtKBSjdsPKDvPkrNYXnuk6PUb",
           "anchor": "Air Quality",
           "status": 429,
@@ -817,7 +957,7 @@
           "confidence": "check"
         }
       ],
-      "checked_at": "2026-12-07T18:43:47+00:00",
+      "checked_at": "2026-12-21T14:31:05+00:00",
       "final_url": "https://www.altadenachamber.org/en/wildfire-recovery"
     },
     {
@@ -829,7 +969,7 @@
       "external_links": 0,
       "tested": 0,
       "broken": [],
-      "checked_at": "2026-12-07T18:43:50+00:00",
+      "checked_at": "2026-12-21T14:31:14+00:00",
       "final_url": "https://www.eatonfirecollaborative.org/trustedcommunityresources",
       "error": "HTTP 404"
     },
@@ -839,9 +979,16 @@
       "org": "LA Rises",
       "gift": "tracker",
       "http": 200,
-      "external_links": 58,
-      "tested": 58,
+      "external_links": 57,
+      "tested": 57,
       "broken": [
+        {
+          "href": "https://amegllc.com/what-we-do/modular-home-building/",
+          "anchor": "Factory Built Factory Built --> AMEG Pre-fab housing manufacturer focused on disaster recovery. Visit Website",
+          "status": 520,
+          "reason": "520",
+          "confidence": "check"
+        },
         {
           "href": "https://www.eatonfirecollaborative.org/thecollaboratory",
           "anchor": "The Collaboratory",
@@ -857,7 +1004,7 @@
           "confidence": "check"
         }
       ],
-      "checked_at": "2026-12-07T18:43:50+00:00",
+      "checked_at": "2026-12-21T14:31:14+00:00",
       "final_url": "https://larises.org/rebuild/"
     },
     {
@@ -869,7 +1016,7 @@
       "external_links": 4,
       "tested": 4,
       "broken": [],
-      "checked_at": "2026-12-07T18:43:56+00:00",
+      "checked_at": "2026-12-21T14:31:20+00:00",
       "final_url": "https://cafiresafecouncil.org/resources/map-of-fire-safe-councils/"
     },
     {
@@ -882,6 +1029,13 @@
       "tested": 13,
       "broken": [
         {
+          "href": "https://www.statefarm.com/insurance/home-and-property/homeowners",
+          "anchor": "",
+          "status": 401,
+          "reason": "401",
+          "confidence": "check"
+        },
+        {
           "href": "https://farmers.com",
           "anchor": "",
           "status": 0,
@@ -889,7 +1043,7 @@
           "confidence": "high"
         }
       ],
-      "checked_at": "2026-12-07T18:43:58+00:00",
+      "checked_at": "2026-12-21T14:31:22+00:00",
       "final_url": "https://wildfireprepared.org/"
     },
     {
@@ -901,7 +1055,7 @@
       "external_links": 1,
       "tested": 1,
       "broken": [],
-      "checked_at": "2026-12-07T18:43:59+00:00",
+      "checked_at": "2026-12-21T14:31:22+00:00",
       "final_url": "https://malibulakeside.com/fire-safety/"
     }
   ]
