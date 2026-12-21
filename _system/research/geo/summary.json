@@ -405,19 +405,48 @@
       },
       "cost_est_usd": 0.0,
       "queries": 20
+    },
+    {
+      "date": "2026-12-21",
+      "engines": {
+        "claude": {
+          "answered": 20,
+          "errors": 0,
+          "cited": 10,
+          "mentioned": 10,
+          "citation_share": 0.5,
+          "mention_share": 0.5,
+          "wrong_claims": 16,
+          "brand_queries_cited": 3,
+          "brand_queries": 3
+        },
+        "gemini": {
+          "answered": 0,
+          "errors": 0,
+          "cited": 0,
+          "mentioned": 0,
+          "citation_share": null,
+          "mention_share": null,
+          "wrong_claims": 0,
+          "brand_queries_cited": 0,
+          "brand_queries": 0
+        }
+      },
+      "cost_est_usd": 0.0,
+      "queries": 20
     }
   ],
   "latest": {
-    "date": "2026-12-14",
+    "date": "2026-12-21",
     "engines": {
       "claude": {
         "answered": 20,
         "errors": 0,
-        "cited": 11,
-        "mentioned": 11,
-        "citation_share": 0.55,
-        "mention_share": 0.55,
-        "wrong_claims": 19,
+        "cited": 10,
+        "mentioned": 10,
+        "citation_share": 0.5,
+        "mention_share": 0.5,
+        "wrong_claims": 16,
         "brand_queries_cited": 3,
         "brand_queries": 3
       },
@@ -436,5 +465,5 @@
     "cost_est_usd": 0.0,
     "queries": 20
   },
-  "updated_at": "2026-12-14T09:53:54+00:00"
+  "updated_at": "2026-12-21T00:58:31+00:00"
 }
