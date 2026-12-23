@@ -9158,6 +9158,26 @@
       "action_type": "user_dismissed",
       "url": "https://therealdeal.com/la/2026/12/16/la-luxury-contracts-centered-sub-10-million-homes/",
       "note": "auto-sent pitch to la-news@therealdeal.com"
+    },
+    {
+      "date_first_reported": "2026-12-23",
+      "source": "user_dismissed",
+      "title": "Don’t Worry Baby: Brian Wilson’s Longtime Beverly Hills Home Can Be Yours for $11.4 Million",
+      "score": null,
+      "cluster": null,
+      "action_type": "user_dismissed",
+      "url": "https://robbreport.com/shelter/celebrity-homes/brian-wilson-house-beverly-hills-1238920185/",
+      "note": "auto-published journal: mediterranean-villa-beverly-hills-brian-wilson-mulholland-estates"
+    },
+    {
+      "date_first_reported": "2026-12-23",
+      "source": "user_dismissed",
+      "title": "Hotel Figueroa Review 2026: A Historic Stay Rich in Spanish Colonial Design",
+      "score": null,
+      "cluster": null,
+      "action_type": "user_dismissed",
+      "url": "https://www.architecturaldigest.com/story/hotel-figueroa-review",
+      "note": "auto-sent pitch to queued:alexis.berger@architecturaldigest.com"
     }
   ],
   "reported": [

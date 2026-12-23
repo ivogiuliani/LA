@@ -5,10 +5,19 @@
   <link href="https://myvilla.la/blog/" rel="alternate" type="text/html"/>
   <link href="https://myvilla.la/feed.xml" rel="self" type="application/atom+xml"/>
   <id>https://myvilla.la/blog/</id>
-  <updated>2026-12-18T00:00:00Z</updated>
+  <updated>2026-12-23T00:00:00Z</updated>
   <author><name>My Villa</name><uri>https://myvilla.la</uri></author>
   <icon>https://myvilla.la/img/logos/apple-touch-icon.png</icon>
   <rights>© My Villa</rights>
+  <entry>
+    <title>Mediterranean Villa in Beverly Hills: Brian Wilson's $11.4M Home</title>
+    <link href="https://myvilla.la/blog/mediterranean-villa-beverly-hills-brian-wilson-mulholland-estates.html" rel="alternate" type="text/html"/>
+    <id>https://myvilla.la/blog/mediterranean-villa-beverly-hills-brian-wilson-mulholland-estates.html</id>
+    <published>2026-12-23T00:00:00Z</published>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>What should a Mediterranean villa in Beverly Hills offer beyond style? Brian Wilson's $11.4M listing is a case for judging plan, shade and wall depth.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://myvilla.la/blog/assets/img/mediterranean-villa-beverly-hills-brian-wilson-mulholland-estates-hero.jpg"/>
+  </entry>
   <entry>
     <title>Fire-Resistant Home Design in Los Angeles: A Palisades Ranch Lesson</title>
     <link href="https://myvilla.la/blog/fire-resistant-home-design-los-angeles-palisades-ranch-lesson.html" rel="alternate" type="text/html"/>
@@ -269,14 +278,5 @@
     <updated>2026-10-07T00:00:00Z</updated>
     <summary>Want a curved luxury home in California without exotic tech? Curved concrete villa design by OOA shows conventional reinforcement is enough. Here's why.</summary>
     <link rel="enclosure" type="image/jpeg" href="https://myvilla.la/blog/assets/img/curved-concrete-villa-design-california-custom-homes-hero.jpg"/>
-  </entry>
-  <entry>
-    <title>Italian Villa Design in California: Lessons from a Genoa Garden</title>
-    <link href="https://myvilla.la/blog/italian-villa-design-california-genoa-garden-bougainvillea.html" rel="alternate" type="text/html"/>
-    <id>https://myvilla.la/blog/italian-villa-design-california-genoa-garden-bougainvillea.html</id>
-    <published>2026-10-06T00:00:00Z</published>
-    <updated>2026-10-06T00:00:00Z</updated>
-    <summary>Planning Italian villa design in California? A Genoa villa where a 150-year-old bougainvillea outranks the house shows why landscape leads the plan.</summary>
-    <link rel="enclosure" type="image/jpeg" href="https://myvilla.la/blog/assets/img/italian-villa-design-california-genoa-garden-bougainvillea-hero.jpg"/>
   </entry>
 </feed>
