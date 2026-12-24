@@ -9178,6 +9178,16 @@
       "action_type": "user_dismissed",
       "url": "https://www.architecturaldigest.com/story/hotel-figueroa-review",
       "note": "auto-sent pitch to queued:alexis.berger@architecturaldigest.com"
+    },
+    {
+      "date_first_reported": "2026-12-24",
+      "source": "user_dismissed",
+      "title": "Corinthia Group proposes a hotel and condo project in Beverly Hills",
+      "score": null,
+      "cluster": null,
+      "action_type": "user_dismissed",
+      "url": "https://www.latimes.com/business/story/2026-12-23/corinthia-group-proposes-hotel-condo-project-in-beverly-hills",
+      "note": "auto-sent pitch to roger.vincent@latimes.com"
     }
   ],
   "reported": [
