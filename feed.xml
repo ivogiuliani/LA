@@ -5,10 +5,19 @@
   <link href="https://myvilla.la/blog/" rel="alternate" type="text/html"/>
   <link href="https://myvilla.la/feed.xml" rel="self" type="application/atom+xml"/>
   <id>https://myvilla.la/blog/</id>
-  <updated>2026-12-23T00:00:00Z</updated>
+  <updated>2026-12-25T00:00:00Z</updated>
   <author><name>My Villa</name><uri>https://myvilla.la</uri></author>
   <icon>https://myvilla.la/img/logos/apple-touch-icon.png</icon>
   <rights>© My Villa</rights>
+  <entry>
+    <title>California Fire Insurance Payouts: $15M Fines and Luxury Rebuilds</title>
+    <link href="https://myvilla.la/blog/california-fire-insurance-payouts-mortgage-lender-fines-luxury-rebuild.html" rel="alternate" type="text/html"/>
+    <id>https://myvilla.la/blog/california-fire-insurance-payouts-mortgage-lender-fines-luxury-rebuild.html</id>
+    <published>2026-12-25T00:00:00Z</published>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <summary>Who controls the money after a loss? California fire insurance payouts can pass through your lender. What $15M+ in 2026 fines means for a luxury rebuild.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://myvilla.la/blog/assets/img/california-fire-insurance-payouts-mortgage-lender-fines-luxury-rebuild-hero.jpg"/>
+  </entry>
   <entry>
     <title>Mediterranean Villa in Beverly Hills: Brian Wilson's $11.4M Home</title>
     <link href="https://myvilla.la/blog/mediterranean-villa-beverly-hills-brian-wilson-mulholland-estates.html" rel="alternate" type="text/html"/>
@@ -269,14 +278,5 @@
     <updated>2026-10-07T00:00:00Z</updated>
     <summary>Is concrete a luxury material? Peter Zumthor's £110m Basel gallery makes the case—and shows what rammed concrete means for luxury homes in California.</summary>
     <link rel="enclosure" type="image/jpeg" href="https://myvilla.la/blog/assets/img/concrete-luxury-material-zumthor-beyeler-california-hero.jpg"/>
-  </entry>
-  <entry>
-    <title>Curved Concrete Villa Design: Lessons for California Custom Homes</title>
-    <link href="https://myvilla.la/blog/curved-concrete-villa-design-california-custom-homes.html" rel="alternate" type="text/html"/>
-    <id>https://myvilla.la/blog/curved-concrete-villa-design-california-custom-homes.html</id>
-    <published>2026-10-07T00:00:00Z</published>
-    <updated>2026-10-07T00:00:00Z</updated>
-    <summary>Want a curved luxury home in California without exotic tech? Curved concrete villa design by OOA shows conventional reinforcement is enough. Here's why.</summary>
-    <link rel="enclosure" type="image/jpeg" href="https://myvilla.la/blog/assets/img/curved-concrete-villa-design-california-custom-homes-hero.jpg"/>
   </entry>
 </feed>
