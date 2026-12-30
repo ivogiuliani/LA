@@ -1,0 +1,86 @@
+{
+  "slug": "reinforced-concrete-vs-timber-california-inspire-la-defense",
+  "title": "Reinforced Concrete vs Timber in California: Lessons from Paris",
+  "subtitle": "At the entrance to La Défense, a timber frame takes the place of a concrete-and-steel tower, and reopens the question of what a structure is for.",
+  "section": "concrete_arch",
+  "tag_label": "Concrete Architecture",
+  "meta_description": "Choosing a frame for a custom home? Reinforced concrete vs timber in California, read through a new La Défense office: the 6:1 weight gap, char and carbon.",
+  "meta_keywords": "reinforced concrete vs timber California, fire resistant home California, concrete home builder Los Angeles, insurable home California, custom home Beverly Hills, architect luxury home Malibu, mass timber architecture, INSPIRE La Défense, Bechu & Associés",
+  "quick_answer": "Timber suits buildings where low weight and low embodied carbon lead the brief; reinforced concrete suits California homes where mass, permanence and a non-combustible structure matter most. The physical gap is large: under Eurocode 1 design values, reinforced concrete weighs about 25 kN/m³ against 4.2 kN/m³ for common C24 softwood, roughly six to one.",
+  "faq": [
+    {
+      "q": "What is the INSPIRE building at La Défense?",
+      "a": "INSPIRE is an office building by Agence d'Architecture Bechu & Associés at the entrance to La Défense, the business district west of Paris. According to ArchDaily, it replaces a concrete-and-steel tower with a timber-frame structure and is presented as a low-carbon path for the district."
+    },
+    {
+      "q": "Is timber or reinforced concrete better for a custom home in California?",
+      "a": "It depends on the site and the brief. Timber is light, quick to assemble and stores carbon; reinforced concrete is non-combustible and brings thermal mass. In a Fire Hazard Severity Zone, either structure needs an exterior envelope that meets the 2026 WUI Code."
+    },
+    {
+      "q": "How does mass timber behave in fire?",
+      "a": "Large timber sections char at a predictable rate, and engineers size them with sacrificial depth. Eurocode 5 gives a one-dimensional design charring rate of 0.65 mm per minute for softwood, or about 39 mm over an hour. Concrete does not burn, so its fire design centers on section size and the cover protecting the steel."
+    }
+  ],
+  "sources": [
+    {
+      "name": "ArchDaily",
+      "title": "Inspire / Agence d’Architecture Bechu & Associés",
+      "url": "https://www.archdaily.com/1190295/inspire-agence-darchitecture-bechu-and-associes",
+      "type": "article",
+      "excerpt": "Project publication for INSPIRE, a timber-frame office building replacing a concrete-and-steel tower at the entrance to La Défense."
+    }
+  ],
+  "key_data": [
+    {
+      "number": "6:1",
+      "label": "Approximate weight ratio, reinforced\nconcrete to C24 softwood (Eurocode 1)"
+    },
+    {
+      "number": "0.65 mm",
+      "label": "Design charring per minute,\nsoftwood (Eurocode 5)"
+    },
+    {
+      "number": "2026",
+      "label": "California WUI Code in force\nfrom January 1"
+    }
+  ],
+  "our_perspective": "We work in reinforced concrete, and we read INSPIRE with respect. A frame should answer its brief, and a low-carbon office at La Défense is a different brief from a house on a Malibu hillside. For the villas we design, we choose concrete because one material can carry the load, hold the finish, store the day's heat and remain non-combustible. That choice carries a responsibility. Our approach favors on-site production to cut transport emissions, recycling of production waste, and durability that reduces the need for later renovation. With Transsolar, we treat thermal mass as part of the climate design. Material is the first architectural decision, and it deserves an honest argument.",
+  "body_html": "<p class=\"reveal\">At the entrance to La Défense, the business district west of Paris, a concrete-and-steel tower has given way to a timber-frame office building. The project is INSPIRE, by Agence d'Architecture Bechu &amp; Associés, and <a href=\"https://www.archdaily.com/1190295/inspire-agence-darchitecture-bechu-and-associes\" target=\"_blank\" rel=\"noopener\">ArchDaily presents it</a> as opening a new low-carbon path for the district.</p><p class=\"reveal\">The location gives the choice its weight. La Défense is a landscape of towers, glass and mineral ground, and its founding monument, the CNIT hall of 1958, is a vast concrete shell. To put timber at the threshold of that place is to make an argument about structure in public. It is an argument worth following from Los Angeles, where the question of what a house should be made of is just as open.</p><h2 class=\"reveal\">What does INSPIRE change at La Défense?</h2><p class=\"reveal\">INSPIRE changes the material premise of its site: a timber frame stands where a concrete-and-steel tower stood. That moves the conversation from the skyline to the structure, and from the image of a building to the carbon embodied in it. <span class=\"source-citation\">Source: <a href=\"https://www.archdaily.com/1190295/inspire-agence-darchitecture-bechu-and-associes\" target=\"_blank\" rel=\"noopener\">ArchDaily</a></span></p><p class=\"reveal\">Timber also carries an architectural discipline. Frames of this kind tend to favor regular bays, legible joints and a clear hierarchy of post, beam and floor. When the structure is left visible, the grain and the connection do work that applied finishes do elsewhere.</p><p class=\"reveal\">Replacement raises a harder question. A full carbon account includes what was removed as well as what was built, so any low-carbon claim is best read over the whole life of the site. We have not seen a published whole-life figure for INSPIRE, and we do not assume one here.</p><h2 class=\"reveal\">How do reinforced concrete and timber compare?</h2><p class=\"reveal\">Weight is the clearest difference. Eurocode design values put reinforced concrete at about 25 kN/m³ and common C24 softwood at 4.2 kN/m³, a ratio of roughly six to one. Lightness favors timber in foundations, transport and assembly; mass favors concrete in thermal storage and acoustic separation.</p><div class=\"key-data\"><p><strong>6:1</strong> approximate weight ratio, reinforced concrete to C24 softwood (Eurocode 1)</p><p><strong>0.65 mm/min</strong> design charring rate for softwood (Eurocode 5)</p></div><table class=\"key-table\"><caption>Reinforced concrete and structural timber: reference design values</caption><thead><tr><th>Property</th><th>Reinforced concrete</th><th>Structural softwood</th><th>Reference</th></tr></thead><tbody><tr><td>Unit weight</td><td>About 25 kN/m³</td><td>4.2 kN/m³ (C24)</td><td>Eurocode 1, EN 1991-1-1</td></tr><tr><td>Reaction to fire</td><td>Non-combustible</td><td>Combustible, with predictable charring</td><td>General material classification</td></tr><tr><td>One-dimensional charring rate</td><td>Not applicable</td><td>0.65 mm per minute</td><td>Eurocode 5, EN 1995-1-2</td></tr></tbody></table><p class=\"reveal\">Fire engineering follows from these properties. A large timber section is given sacrificial depth, about 39 mm for an hour of one-sided exposure at the Eurocode 5 rate. A concrete section relies on its dimensions and on the cover protecting its steel. Both are established methods, and they lead to different details.</p><p class=\"pullquote\">Timber expresses how a building is joined. Concrete expresses how it is formed.</p><h2 class=\"reveal\">Which structure suits a custom home in California?</h2><p class=\"reveal\">For a custom home in a California fire zone, reinforced concrete has a structural advantage: the frame itself is non-combustible. Timber remains a serious option, provided the exterior envelope is designed to the state's wildland-urban interface code, Title 24, Part 7, in force since January 1, 2026.</p><p class=\"reveal\">Los Angeles knows timber well. Light wood framing built most of its houses, and post-and-beam modernism gave the city some of its finest rooms. INSPIRE belongs to a different conversation, in which wood is an engineered primary structure with a declared environmental purpose. The two should not be confused.</p><p class=\"reveal\">The brief separates the cases. An office building at La Défense works by repetition, with stacked floors and a regular grid. A villa in Beverly Hills or Malibu works by exception: a long opening toward the view, a deep reveal against western sun, a wall that is structure and finish at once. Concrete is unusually good at those moments, because it can span, shade and hold light on a single continuous surface.</p><p class=\"reveal\">Its obligation is carbon. Cement is emissions-intensive, so a concrete house earns its place through economy and longevity:</p><ul><li>sections sized for the load, with no mass added for effect;</li><li>mixes specified early, with embodied carbon as a stated criterion;</li><li>exposed surfaces that remove the need for additional cladding;</li><li>plans generous enough to be adapted rather than demolished.</li></ul><p class=\"reveal\">That last point is the quiet lesson of the Paris site. A structure can be durable and still be replaced if the building around it stops being useful. Permanence depends on proportion and plan as much as on material.</p><p class=\"reveal\">The next decade of serious architecture is unlikely to be settled by one material. Timber will keep moving into programs once reserved for concrete and steel, and concrete will be asked to justify its carbon with greater precision. California should welcome both pressures. The most convincing houses will be those whose structure can be explained in a sentence, and whose rooms make the explanation unnecessary.</p>",
+  "excerpt": "At the entrance to La Défense, Bechu & Associés' INSPIRE replaces a concrete-and-steel tower with a timber-frame office building. We read the project with an architect's eye and ask what it means for the choice between reinforced concrete and timber in a California custom home.",
+  "image_prompt": "Architectural photography of a contemporary interior threshold where a fair-faced concrete wall meets an exposed engineered timber post-and-beam frame, precise joinery, deep window reveal, low late-afternoon sunlight grazing both surfaces, muted warm tones of sand, honey and pale grey, quiet composition, no people, no text, medium format look",
+  "topic_tags": [
+    "reinforced-concrete",
+    "mass-timber",
+    "la-defense",
+    "embodied-carbon",
+    "california-custom-home"
+  ],
+  "data_points_cited": [
+    "Reinforced concrete about 25 kN/m³ vs C24 softwood 4.2 kN/m³ (Eurocode 1)",
+    "Softwood one-dimensional charring rate 0.65 mm per minute (Eurocode 5)",
+    "California WUI Code, Title 24, Part 7, in force since January 1, 2026",
+    "CNIT hall at La Défense, 1958"
+  ],
+  "read_time_min": 4,
+  "hero_image": {
+    "local_path": "/home/runner/work/LA/LA/blog/assets/img/reinforced-concrete-vs-timber-california-inspire-la-defense-hero.jpg",
+    "web_path": "assets/img/reinforced-concrete-vs-timber-california-inspire-la-defense-hero.jpg",
+    "photo_id": "src-0",
+    "author_name": "Publication",
+    "author_url": "https://www.archdaily.com/1190295/inspire-agence-darchitecture-bechu-and-associes",
+    "unsplash_url": "https://www.archdaily.com/1190295/inspire-agence-darchitecture-bechu-and-associes",
+    "alt_description": "",
+    "color": "#3e2f2b",
+    "source": "cited_source",
+    "origin": "source"
+  },
+  "_date": "2026-12-30",
+  "_section_id": "concrete_arch",
+  "_section_name": "Concrete Architecture",
+  "_source_item": {
+    "title": "Inspire / Agence d’Architecture Bechu & Associés",
+    "url": "https://www.archdaily.com/1190295/inspire-agence-darchitecture-bechu-and-associes",
+    "publication": "ArchDaily Global",
+    "cluster": "architecture_blogs"
+  }
+}

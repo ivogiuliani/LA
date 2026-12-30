@@ -5,10 +5,19 @@
   <link href="https://myvilla.la/blog/" rel="alternate" type="text/html"/>
   <link href="https://myvilla.la/feed.xml" rel="self" type="application/atom+xml"/>
   <id>https://myvilla.la/blog/</id>
-  <updated>2026-12-25T00:00:00Z</updated>
+  <updated>2026-12-30T00:00:00Z</updated>
   <author><name>My Villa</name><uri>https://myvilla.la</uri></author>
   <icon>https://myvilla.la/img/logos/apple-touch-icon.png</icon>
   <rights>© My Villa</rights>
+  <entry>
+    <title>Reinforced Concrete vs Timber in California: Lessons from Paris</title>
+    <link href="https://myvilla.la/blog/reinforced-concrete-vs-timber-california-inspire-la-defense.html" rel="alternate" type="text/html"/>
+    <id>https://myvilla.la/blog/reinforced-concrete-vs-timber-california-inspire-la-defense.html</id>
+    <published>2026-12-30T00:00:00Z</published>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <summary>Choosing a frame for a custom home? Reinforced concrete vs timber in California, read through a new La Défense office: the 6:1 weight gap, char and carbon.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://myvilla.la/blog/assets/img/reinforced-concrete-vs-timber-california-inspire-la-defense-hero.jpg"/>
+  </entry>
   <entry>
     <title>California Fire Insurance Payouts: $15M Fines and Luxury Rebuilds</title>
     <link href="https://myvilla.la/blog/california-fire-insurance-payouts-mortgage-lender-fines-luxury-rebuild.html" rel="alternate" type="text/html"/>
@@ -269,14 +278,5 @@
     <updated>2026-10-07T00:00:00Z</updated>
     <summary>Does concrete belong in a luxury home? A $6.2M Connecticut estate says yes — and concrete luxury homes in California turn that same choice into a resilience dividend.</summary>
     <link rel="enclosure" type="image/jpeg" href="https://myvilla.la/blog/assets/img/concrete-luxury-homes-california-connecticut-pond-signal-hero.jpg"/>
-  </entry>
-  <entry>
-    <title>Concrete as Luxury Material: Zumthor's Gallery and California</title>
-    <link href="https://myvilla.la/blog/concrete-luxury-material-zumthor-beyeler-california.html" rel="alternate" type="text/html"/>
-    <id>https://myvilla.la/blog/concrete-luxury-material-zumthor-beyeler-california.html</id>
-    <published>2026-10-07T00:00:00Z</published>
-    <updated>2026-10-07T00:00:00Z</updated>
-    <summary>Is concrete a luxury material? Peter Zumthor's £110m Basel gallery makes the case—and shows what rammed concrete means for luxury homes in California.</summary>
-    <link rel="enclosure" type="image/jpeg" href="https://myvilla.la/blog/assets/img/concrete-luxury-material-zumthor-beyeler-california-hero.jpg"/>
   </entry>
 </feed>

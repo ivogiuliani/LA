@@ -9208,6 +9208,16 @@
       "action_type": "user_dismissed",
       "url": "https://robbreport.com/shelter/homes-for-sale/noah-walker-carla-house-beverly-hills-lists-1238924558/",
       "note": "auto-sent pitch to queued:demetrius.simms@robbreport.com"
+    },
+    {
+      "date_first_reported": "2026-12-30",
+      "source": "user_dismissed",
+      "title": "Inspire / Agence d’Architecture Bechu & Associés",
+      "score": null,
+      "cluster": null,
+      "action_type": "user_dismissed",
+      "url": "https://www.archdaily.com/1190295/inspire-agence-darchitecture-bechu-and-associes",
+      "note": "auto-published journal: reinforced-concrete-vs-timber-california-inspire-la-defense"
     }
   ],
   "reported": [
