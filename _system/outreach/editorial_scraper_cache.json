@@ -18,7 +18,7 @@
     }
   },
   "wallpaper.com": {
-    "cached_at": 1796359236.743101,
+    "cached_at": 1798768851.3798225,
     "result": null
   },
   "prnewswire.com": {
@@ -234,11 +234,11 @@
     }
   },
   "insurancejournal.com": {
-    "cached_at": 1794620231.6794317,
+    "cached_at": 1798768932.6791465,
     "result": {
       "email": "newsdesk@insurancejournal.com",
       "source": "article_scraped",
-      "path": "/news/west/2026/11/13/892491.htm",
+      "path": "/news/west/2026/12/30/897230.htm",
       "score": 7,
       "in_mailto": true
     }
@@ -486,7 +486,7 @@
     "result": null
   },
   "yahoo.com": {
-    "cached_at": 1796986854.3091435,
+    "cached_at": 1798768853.981083,
     "result": null
   },
   "oakviewins.com": {
@@ -1009,7 +1009,7 @@
     "result": null
   },
   "homesandgardens.com": {
-    "cached_at": 1796381563.2899709,
+    "cached_at": 1798768960.6090322,
     "result": null
   },
   "travelbinger.com": {
@@ -1039,7 +1039,7 @@
     "result": null
   },
   "architecturalrecord.com": {
-    "cached_at": 1792200686.1435392,
+    "cached_at": 1798768882.2674024,
     "result": null
   },
   "hindustantimes.com": {
@@ -1465,7 +1465,7 @@
     }
   },
   "designboom.com": {
-    "cached_at": 1797413788.6813724,
+    "cached_at": 1798768861.4242175,
     "result": null
   },
   "archidust.com": {
@@ -1949,7 +1949,7 @@
     "result": null
   },
   "freeyork.org": {
-    "cached_at": 1796986861.519433,
+    "cached_at": 1798768964.8951125,
     "result": null
   },
   "starwestinsurance.com": {
@@ -1995,7 +1995,7 @@
     }
   },
   "headtopics.com": {
-    "cached_at": 1792028717.7547038,
+    "cached_at": 1798768936.9293733,
     "result": {
       "email": "editor@headtopics.com",
       "source": "contact_page",
@@ -2917,7 +2917,7 @@
     "result": null
   },
   "outlookindia.com": {
-    "cached_at": 1796796216.7395074,
+    "cached_at": 1798768922.6092498,
     "result": null
   },
   "gltjp.com": {
@@ -3089,6 +3089,70 @@
       "source": "contact_page",
       "path": "/contact",
       "score": 20,
+      "in_mailto": true
+    }
+  },
+  "cascadebusnews.com": {
+    "cached_at": 1798768870.0951045,
+    "result": {
+      "email": "jeff@cascadebusnews.com",
+      "source": "contact_page",
+      "path": "/contact-us",
+      "score": 7,
+      "in_mailto": true
+    }
+  },
+  "occasionaldigest.com": {
+    "cached_at": 1798768877.9938805,
+    "result": {
+      "email": "contact@occasionaldigest.com",
+      "source": "article_scraped",
+      "path": "/8-best-l-a-architecture-projects-of-2026/",
+      "score": 9,
+      "in_mailto": false
+    }
+  },
+  "hellomagazine.com": {
+    "cached_at": 1798768885.8192399,
+    "result": {
+      "email": "u003e@hellomagazine.com",
+      "source": "contact_page",
+      "path": "/contact",
+      "score": 2,
+      "in_mailto": false
+    }
+  },
+  "beverlypress.com": {
+    "cached_at": 1798768898.0691447,
+    "result": {
+      "email": "editor@beverlypress.com",
+      "source": "contact_page",
+      "path": "/contact",
+      "score": 13,
+      "in_mailto": false
+    }
+  },
+  "thisispaper.com": {
+    "cached_at": 1798768900.6659677,
+    "result": {
+      "email": "studio@thisispaper.com",
+      "source": "about_page",
+      "path": "/about",
+      "score": 2,
+      "in_mailto": false
+    }
+  },
+  "archive.li": {
+    "cached_at": 1798768946.082143,
+    "result": null
+  },
+  "pasadenanow.com": {
+    "cached_at": 1798768965.184355,
+    "result": {
+      "email": "editor@pasadenanow.com",
+      "source": "article_scraped",
+      "path": "/business/fair-plan-must-tell-altadena-pasadena-customers-each-year-to-shop-for-other-insurance/",
+      "score": 18,
       "in_mailto": true
     }
   }

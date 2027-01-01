@@ -5,10 +5,19 @@
   <link href="https://myvilla.la/blog/" rel="alternate" type="text/html"/>
   <link href="https://myvilla.la/feed.xml" rel="self" type="application/atom+xml"/>
   <id>https://myvilla.la/blog/</id>
-  <updated>2026-12-30T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <author><name>My Villa</name><uri>https://myvilla.la</uri></author>
   <icon>https://myvilla.la/img/logos/apple-touch-icon.png</icon>
   <rights>© My Villa</rights>
+  <entry>
+    <title>Reinforced Concrete in California: Lessons From the BUDA Pavilion</title>
+    <link href="https://myvilla.la/blog/reinforced-concrete-california-lessons-buda-pavilion.html" rel="alternate" type="text/html"/>
+    <id>https://myvilla.la/blog/reinforced-concrete-california-lessons-buda-pavilion.html</id>
+    <published>2027-01-01T00:00:00Z</published>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <summary>Considering reinforced concrete in California? The BUDA pavilion by Pezo von Ellrichshausen shows how one material, one garden and one pergola make a room.</summary>
+    <link rel="enclosure" type="image/jpeg" href="https://myvilla.la/blog/assets/img/reinforced-concrete-california-lessons-buda-pavilion-hero.jpg"/>
+  </entry>
   <entry>
     <title>Reinforced Concrete vs Timber in California: Lessons from Paris</title>
     <link href="https://myvilla.la/blog/reinforced-concrete-vs-timber-california-inspire-la-defense.html" rel="alternate" type="text/html"/>
@@ -269,14 +278,5 @@
     <updated>2026-10-11T00:00:00Z</updated>
     <summary>What makes a Beverly Hills luxury home worth keeping for 85 years? Karloff's 1941 estate, once Gregory Peck's, returns at $6.5M after a $2.8M purchase in 2003.</summary>
     <link rel="enclosure" type="image/jpeg" href="https://myvilla.la/blog/assets/img/beverly-hills-luxury-home-karloff-1941-estate-6-5m-hero.jpg"/>
-  </entry>
-  <entry>
-    <title>Concrete Luxury Homes in California: A $6.2M Connecticut Signal</title>
-    <link href="https://myvilla.la/blog/concrete-luxury-homes-california-connecticut-pond-signal.html" rel="alternate" type="text/html"/>
-    <id>https://myvilla.la/blog/concrete-luxury-homes-california-connecticut-pond-signal.html</id>
-    <published>2026-10-07T00:00:00Z</published>
-    <updated>2026-10-07T00:00:00Z</updated>
-    <summary>Does concrete belong in a luxury home? A $6.2M Connecticut estate says yes — and concrete luxury homes in California turn that same choice into a resilience dividend.</summary>
-    <link rel="enclosure" type="image/jpeg" href="https://myvilla.la/blog/assets/img/concrete-luxury-homes-california-connecticut-pond-signal-hero.jpg"/>
   </entry>
 </feed>
